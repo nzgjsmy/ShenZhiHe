@@ -2306,4 +2306,4 @@ python _expl_coverage.py --check      # 校驗：過短、缺 explSource、整�
 - 高度連動：`；`→換行後最長 7 行，198px 會擠到內部捲動 → `.kc` 198→**216px**（手機 186→196）、
   `.kc-a` 13.5px/1.75 → **13px/1.65**；390／768／1280 實測 overflow 0（`.kc-a` scrollHeight == clientHeight）
 - ⚠️ 以後改卡片內容（尤其加長答案）要重跑 `mk_cards.py` 並重測高度，否則又會出現內部捲動
-- 部署：部署包 `4a09d5a`、source 見下，線上 SW `V0.25.27.4-6f8024b4`
+- 部署：部署包 `4a09d5a`、source `38f6fcd`，線上 SW `V0.25.27.4-6f8024b4`；線上實測 157 張無分號、overflow 0、零 JS 錯誤
