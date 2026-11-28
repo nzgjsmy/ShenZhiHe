@@ -2300,6 +2300,86 @@ html[data-theme="dark"] .kc-a{color:#c9cdd6}
   .kc,.kc-in{transition:none}
 }
 
+/* ---------- ④d 已會標記：印章／勾選框／進度 ----------
+   印章依賴 .kc／.kc-in／.kc-f 三層都保持 overflow:visible（章會探出紙邊 5–9px），
+   不要給這三層加 overflow:hidden。
+   章只用 border + opacity + transform，**不要加 filter／backdrop-filter／mix-blend-mode**：
+   .kc 是 3D 容器（perspective），iOS／微信 WebView 會出合成層毛刺。 */
+/* 正面底部一列：勾選框 + 原本的「點一下 · 翻面」 */
+.kc-foot{display:flex;align-items:center;gap:10px;margin-top:8px;min-height:24px}
+.kc-foot .kc-hint{margin-top:0}
+
+/* 手繪勾選框（沿用 .hn-cb 的語言，但要能吃點擊態，所以另寫一份） */
+.kc-tick{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;
+  margin:0;padding:3px 9px 3px 6px;min-height:24px;border:1px dashed var(--hn-edge);
+  border-radius:6px;background:transparent;font-family:inherit;font-size:10.5px;
+  letter-spacing:.08em;line-height:1.5;color:var(--hn-muted);cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:color var(--dur-base),border-color var(--dur-base),background var(--dur-base)}
+.kc-tick:hover{border-color:var(--green);color:var(--green)}
+.kc-tick.on{border-style:solid;border-color:var(--green);color:var(--green);background:var(--green-soft)}
+.kc-cb{width:13px;height:13px;flex:0 0 auto;position:relative;
+  border:1.4px solid var(--hn-edge);border-radius:2px}
+.kc-tick.on .kc-cb{background:var(--green-soft);border-color:var(--green)}
+.kc-tick.on .kc-cb::after{content:"✓";position:absolute;inset:-2px 0 0;
+  display:flex;align-items:center;justify-content:center;font-size:10px;line-height:1;
+  color:var(--green)}
+
+/* 正面已會：淡綠描邊（濃度用 opacity，深淺主題各自正確） */
+.kc-f::after{content:"";position:absolute;inset:0;border-radius:4px;
+  border:1.5px solid var(--green);opacity:0;pointer-events:none;
+  transition:opacity .3s var(--ease-ios)}
+.kc.bang .kc-f::after{opacity:.35}
+
+/* 印章：正面右上角（.kc-tag 靠左、膠帶在正中，右上恆為空白區），略探出紙邊 */
+.kc-stamp{--st-r:-7deg;--st-r0:-18deg;--st-o:.92;
+  position:absolute;top:-9px;right:-5px;width:68px;height:68px;z-index:3;
+  display:flex;align-items:center;justify-content:center;
+  border:1.8px solid var(--green);border-radius:50%;
+  font-size:16px;font-weight:700;letter-spacing:.1em;line-height:1;text-indent:.1em;
+  color:var(--green);opacity:0;pointer-events:none;
+  transform:rotate(var(--st-r0)) scale(1.7);transform-origin:50% 50%;
+  transition:opacity .14s var(--ease-ios)}
+.kc-stamp::before{content:"";position:absolute;inset:4px;
+  border:1px solid var(--green);border-radius:50%;opacity:.55}
+.kc.bang .kc-stamp{opacity:var(--st-o);transform:rotate(var(--st-r)) scale(1);
+  animation:kc-stamp .26s var(--ease-ios) both}
+/* 末幀讀 --st-o：fill:both 會永久蓋過普通 opacity 宣告，深色要調淡只能改變數 */
+@keyframes kc-stamp{
+  0%{opacity:0;transform:rotate(var(--st-r0)) scale(1.75)}
+  62%{opacity:.92;transform:rotate(calc(var(--st-r) + 1deg)) scale(.93)}
+  100%{opacity:var(--st-o);transform:rotate(var(--st-r)) scale(1)}}
+
+/* 頁首掌握進度（復用 .hn-prog 的紙面軌道）；限寬，否則寬螢幕上兩端文字會被拉太開 */
+.kc-prog{margin:0 0 12px;max-width:620px}
+.kc-prog .pbar{height:6px}
+.kc-prog .pmeta{font-size:11.5px;margin-top:6px}
+.kc-prog .pmeta b{color:var(--hn-title);font-variant-numeric:tabular-nums}
+
+/* 分組標題右側「已會 n/m」 */
+.kc-gh .kcg{margin-left:auto;font-size:11.5px;letter-spacing:.06em;
+  color:var(--hn-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kc-gh .kcg b{color:var(--hn-title);font-weight:600}
+.kc-gh .kcg.ok{color:var(--green)}
+.kc-gh .kcg.ok b{color:var(--green)}
+.kc-gh .kcg.ok::before{content:"✓ "}
+
+.ppchip.kconly{margin-left:auto}
+.kc-hide{display:none!important}
+
+html[data-theme="dark"] .kc.bang .kc-f::after{opacity:.42}
+html[data-theme="dark"] .kc-stamp{--st-o:.78}
+html[data-theme="dark"] .kc-tick.on{background:var(--accent-tint)}
+
+@media (max-width:640px){
+  .kc-stamp{width:58px;height:58px;font-size:13.5px;top:-8px;right:-4px}
+  .kc-tick{min-height:28px;font-size:11px}
+  .ppchip.kconly{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .kc-stamp{animation:none!important;transition:none}
+}
+
 /* ---------- ⑤ 課題卡 → 手帳卡（膠帶 + 固定傾斜） ---------- */
 .grid{gap:20px}
 .tcard{
@@ -6204,6 +6284,7 @@ function viewLQ(){
    單擊與雙擊衝突：反面單擊要延後 300ms 才翻回正面，雙擊會先取消那個計時器。
    另外「剛翻面的 KC_DBL_MS 內」的雙擊只當翻面，避免連點兩下就把卡片標綠。 */
 let KC_SCOPE='';
+let KC_HIDE=false;      // 只看未會（記憶體狀態，不寫 localStorage：重進頁面回到「全部」）
 const KC_DBL_MS=420;
 function kcGroups(){ return (SUB&&SUB._cards&&SUB._cards.groups)||[]; }
 function kcTotal(){ return kcGroups().reduce((a,g)=>a+((g.cards||[]).length),0); }
@@ -6225,21 +6306,39 @@ function kcScopes(){
 function kcKey(){ return 'f6note.cards.'+((SUB&&SUB.id)||''); }
 function kcMarks(){ try{ return new Set(JSON.parse(localStorage.getItem(kcKey())||'[]')); }catch(e){ return new Set(); } }
 function kcSaveMarks(set){ try{ localStorage.setItem(kcKey(),JSON.stringify(Array.from(set))); }catch(e){} }
+/* 全科統計：只算「資料裡真的存在」的卡。
+   老用戶的 localStorage 可能殘留已刪卡的 id，用資料口徑才不會讓進度條永遠差幾張到不了 100%。 */
+function kcStats(){
+  const m=kcMarks(); let total=0,marked=0;
+  kcGroups().forEach(g=>{(g.cards||[]).forEach(c=>{ total++; if(m.has(c.id))marked++; });});
+  return {total:total,marked:marked,left:total-marked};
+}
 function kcSetScope(id){ KC_SCOPE=id; viewCards(); }
 function kcCardHTML(c,topic,marks){
   const got=marks.has(c.id);
   return `<div class="kc${got?' bang':''}" data-id="${esc(c.id)}" tabindex="0" role="button"
-      aria-label="${esc(c.q)}" onclick="kcTap(this)" ondblclick="kcDbl(this)"
+      aria-label="${esc(c.q)}" aria-pressed="${got?'true':'false'}"
+      onclick="kcTap(this)" ondblclick="kcDbl(this)"
       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();kcTap(this);}">
     <div class="kc-in">
       <div class="kc-f">
         <span class="kc-tag">${esc(kcTitle(topic))}</span>
         <div class="kc-q">${esc(c.q)}</div>
-        <span class="kc-hint">點一下 · 翻面</span>
+        <div class="kc-foot">
+          <button type="button" class="kc-tick${got?' on':''}" aria-pressed="${got?'true':'false'}"
+            onclick="event.stopPropagation();kcTick(this,event)"
+            ondblclick="event.stopPropagation()" onkeydown="event.stopPropagation()">
+            <span class="kc-cb" aria-hidden="true"></span>已會
+          </button>
+          <span class="kc-hint">點一下 · 翻面</span>
+        </div>
+        ${/* 印章只放正面：背面文字滿且 .kc-b 有 overflow:auto，章會被裁或壓字。
+             四角綠仍留在背面當第二層強化。 */''}
+        <span class="kc-stamp" aria-hidden="true">已會</span>
       </div>
       <div class="kc-b">
         <div class="kc-a">${esc(c.a)}</div>
-        <span class="kc-hint">${got?'四角已綠 · 再雙擊取消':'雙擊 · 四角標綠'}</span>
+        <span class="kc-hint">${got?'已會 · 再雙擊取消':'雙擊 · 標記已會'}</span>
       </div>
     </div>
   </div>`;
@@ -6283,24 +6382,82 @@ function kcTap(el){
   clearTimeout(kcTimer);
   kcTimer=setTimeout(function(){ kcTurn(el,false); },KC_FLIP_MS);
 }
-function kcDbl(el){
-  clearTimeout(kcTimer);
-  if(el.__kcBusy)return;
-  if(Date.now()-(+el.dataset.flipAt||0)<KC_DBL_MS)return;
-  el.classList.add('on');
-  const on=!el.classList.contains('bang');
+/* 標記狀態的唯一出口：class、勾選框、提示文字、localStorage、計數一次改完。
+   ⚠️ 不要在別處直接 classList.toggle('bang')，否則勾選框與計數會不同步。 */
+function kcMark(el,on){
+  on=!!on;
   el.classList.toggle('bang',on);
-  const h=el.querySelector('.kc-b .kc-hint');
-  if(h)h.textContent=on?'四角已綠 · 再雙擊取消':'雙擊 · 四角標綠';
+  el.setAttribute('aria-pressed',on?'true':'false');
+  const tk=el.querySelector('.kc-tick');
+  if(tk){ tk.classList.toggle('on',on); tk.setAttribute('aria-pressed',on?'true':'false'); }
+  const bh=el.querySelector('.kc-b .kc-hint');
+  if(bh)bh.textContent=on?'已會 · 再雙擊取消':'雙擊 · 標記已會';
   const m=kcMarks();
   if(on)m.add(el.dataset.id); else m.delete(el.dataset.id);
   kcSaveMarks(m);
   kcRefreshCount();
 }
+function kcDbl(el){
+  clearTimeout(kcTimer);
+  if(el.__kcBusy)return;
+  if(Date.now()-(+el.dataset.flipAt||0)<KC_DBL_MS)return;
+  el.classList.add('on');
+  kcMark(el,!el.classList.contains('bang'));
+}
+/* 勾選框：只切標記、絕不翻面。click / dblclick / keydown 都在 inline 擋掉冒泡。
+   ev.detail>1 是連點的第二下（雙擊），直接忽略 —— 否則連點會切兩次再被父層切一次。 */
+function kcTick(btn,ev){
+  if(ev&&ev.detail>1)return;
+  const el=btn.closest('.kc');
+  if(!el||el.__kcBusy)return;
+  kcMark(el,!el.classList.contains('bang'));
+}
 function kcRefreshCount(){
-  const box=document.getElementById('kc-marked');
-  if(!box)return;
-  box.textContent=document.querySelectorAll('#app .kc.bang').length+' / '+document.querySelectorAll('#app .kc').length;
+  /* 三個數字三種口徑，不要混：
+       頭部      = 全科（資料口徑，切篩選時不跳）
+       每組 n/m  = 本組（以目前渲染出的卡片為準）
+       chip 剩餘 = 當前顯示範圍內未標記數 */
+  const st=kcStats();
+  const pct=st.total?Math.round(st.marked*100/st.total):0;
+  const bar=document.getElementById('kc-bar');
+  if(bar)bar.style.width=pct+'%';
+  const mk=document.getElementById('kc-marked');
+  if(mk)mk.textContent=st.marked+' / '+st.total;
+  const left=document.getElementById('kc-left');
+  if(left)left.textContent=st.left?('還有 '+st.left+' 張未標記'):'全部標記完成 🎉';
+  document.querySelectorAll('#app .kc-group').forEach(function(g){
+    const all=g.querySelectorAll('.kc'), n=all.length;
+    let gm=0; all.forEach(function(c){ if(c.classList.contains('bang'))gm++; });
+    const e=g.querySelector('.kcg');
+    if(e){ e.classList.toggle('ok',n>0&&gm===n); e.innerHTML='已會 <b>'+gm+'</b>/'+n; }
+  });
+  const hid=document.getElementById('kc-hide');
+  if(hid){
+    const sp=hid.querySelector('span');
+    if(sp)sp.textContent=document.querySelectorAll('#app .kc:not(.bang):not(.kc-hide)').length;
+  }
+}
+/* 只看未會：只切顯示、不重繪 → 已翻開的卡保持翻開。
+   標記一張後「刻意」不立即隱藏它（避免頁面塌陷、移動端誤點），切換範圍或重進頁面才消失。 */
+function kcApplyFilter(){
+  const m=kcMarks();
+  document.querySelectorAll('#app .kc').forEach(function(c){
+    c.classList.toggle('kc-hide',KC_HIDE&&m.has(c.dataset.id));
+  });
+  document.querySelectorAll('#app .kc-group').forEach(function(g){
+    g.classList.toggle('kc-hide',!g.querySelector('.kc:not(.kc-hide)'));
+  });
+  const em=document.getElementById('kc-empty');
+  if(em)em.hidden=!!document.querySelector('#app .kc-group:not(.kc-hide)');
+  const sh=document.getElementById('kc-shown');
+  if(sh)sh.textContent=document.querySelectorAll('#app .kc:not(.kc-hide)').length;
+}
+function kcSetHide(v){
+  KC_HIDE=(v===undefined)?!KC_HIDE:!!v;
+  const b=document.getElementById('kc-hide');
+  if(b){ b.classList.toggle('on',KC_HIDE); b.setAttribute('aria-pressed',KC_HIDE?'true':'false'); }
+  kcApplyFilter();
+  kcRefreshCount();
 }
 function kcTilt(){
   if(window.matchMedia('(max-width:860px)').matches)return;
@@ -6311,6 +6468,7 @@ function kcTilt(){
 function viewCards(){
   navOn('pastpaper');
   if(needsContent())return;
+  clearTimeout(kcTimer);      // 換頁／換範圍時清掉遺留的延遲翻面，別打到已卸載的節點
   const gs=kcGroups();
   const back=`<button class="back" onclick="go('#/home')">← 返回首頁</button>`;
   if(!gs.length){
@@ -6323,21 +6481,40 @@ function viewCards(){
   const scope=scopes.find(s=>s.id===KC_SCOPE);
   const shown=gs.filter(g=>!scope||scope.tids.indexOf(g.topic)>=0);
   const total=kcTotal();
+  const st=kcStats();
+  const pct=st.total?Math.round(st.marked*100/st.total):0;
   const nShown=shown.reduce((a,g)=>a+g.cards.length,0);
   const chips=[`<button class="ppchip${scope?'':' on'}" onclick="kcSetScope('')">全部 <span>${total}</span></button>`]
     .concat(scopes.map(s=>`<button class="ppchip${KC_SCOPE===s.id?' on':''}" onclick="kcSetScope('${esc(s.id)}')">${esc(s.title)} <span>${s.n}</span></button>`)).join('');
-  const groups=shown.map(g=>`<div class="kc-group">
-      <div class="kc-gh"><h3>${esc(kcTitle(g.topic))}</h3><span class="n">${g.cards.length} 張</span></div>
+  const groups=shown.map(g=>{
+    const n=g.cards.length, gm=g.cards.filter(c=>marks.has(c.id)).length;
+    return `<div class="kc-group">
+      <div class="kc-gh"><h3>${esc(kcTitle(g.topic))}</h3>
+        <span class="kcg${n>0&&gm===n?' ok':''}">已會 <b>${gm}</b>/${n}</span></div>
       <div class="kc-grid">${g.cards.map(c=>kcCardHTML(c,g.topic,marks)).join('')}</div>
-    </div>`).join('');
+    </div>`;
+  }).join('');
   app.innerHTML=`<div class="view">
     <div class="thead">${back}<h2>🃏 知識點小卡片</h2></div>
     <div class="tmeta">共 <b>${total}</b> 張卡、${gs.length} 個課題 —— 把同一課題裡相近的知識點收成一張卡的兩面。
-      點卡片翻面看內容；翻面後<b>雙擊</b>，四角會標綠表示已掌握（記錄在這台裝置）。</div>
-    <div class="ppchips">${chips}</div>
-    <div class="tmeta" style="margin:2px 0 0">目前顯示 ${nShown} 張 · 已標記 <b id="kc-marked">0 / 0</b></div>
+      點卡片翻面看內容；按卡片上的「已會」勾選框（或在卡片上<b>雙擊</b>）標記，會蓋上印章（記錄在這台裝置）。</div>
+    <div class="kc-prog hn-prog">
+      <div class="pbar"><i id="kc-bar" style="width:${pct}%;background:var(--green)"></i></div>
+      <div class="pmeta">
+        <span>已會 <b id="kc-marked">${st.marked} / ${st.total}</b></span>
+        <span id="kc-left">${st.left?('還有 '+st.left+' 張未標記'):'全部標記完成 🎉'}</span>
+      </div>
+    </div>
+    <div class="ppchips">${chips}
+      <button class="ppchip kconly${KC_HIDE?' on':''}" id="kc-hide" aria-pressed="${KC_HIDE?'true':'false'}"
+        onclick="kcSetHide()">✓ 只看未會 <span>0</span></button>
+    </div>
+    <div class="tmeta" style="margin:2px 0 0">目前顯示 <b id="kc-shown">${nShown}</b> 張</div>
     ${groups||'<div class="emptybox"><p>此篩選下沒有卡片。</p></div>'}
+    <div class="emptybox kc-empty" id="kc-empty" hidden>
+      <p>這範圍的卡片都標成「已會」了 🎉　切換上面的範圍，或關掉「只看未會」即可再看。</p></div>
   </div>`;
+  kcApplyFilter();
   kcRefreshCount();
   kcTilt();
 }

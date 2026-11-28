@@ -91,3 +91,22 @@ schema：
 3. 正反面都貼在 z=0，`.kc-b` 不再 `rotateY(180)`
 
 副作用處理：`data-anim="off"` 或 `prefers-reduced-motion` 時直接換面，不等動畫。
+
+## 追加：已會標記視覺強化（V0.25.27.2）
+
+四角標綠只在背面、且太弱 —— 正面完全看不出狀態。改成三件一起：
+
+1. **正面印章** `.kc-stamp`：右上角 68px 綠墨圓章（雙環、`rotate(-7deg)`），標記時 260ms 壓章動畫。
+   位置依據：`.kc-tag` 靠左、膠帶在正中，右上 0–60px 恆空；章底 59px，提問最多 2 行、頂部約 77px。
+2. **正面勾選框** `.kc-tick`：`.hn-cb` 風格方框 + 「已會」，點一下即標記且**不翻面**。
+   三個冒泡都要擋：`click` / `dblclick` / `keydown`；`ev.detail>1` 忽略連點第二下。
+3. **進度與篩選**：頁首 `.kc-prog` 進度條（全科口徑）、每課題 `.kcg`「已會 n/m」、`只看未會` chip。
+
+關鍵實作：
+- `kcMark(el,on)` 是唯一出口（class / 勾選框 / 提示文字 / localStorage / 計數），別處直接 toggle `.bang` 會不同步。
+- `kcRefreshCount()` 改用 `kcStats()` 資料口徑：頭部＝全科、組內＝本組 DOM、chip＝當前範圍未標記。
+  舊版用 `#app .kc.bang` 當分子，一旦渲染期過濾就恒為 0；分母也會隨篩選變小。
+- `kcApplyFilter()` 只加 `.kc-hide`、不重繪 → 已翻開的卡保持翻開；標記後刻意不立即隱藏（防塌陷跳位）。
+- 背面不放章（`overflow:auto` 會裁），四角綠留著當第二層。
+
+驗收：1280／390 × 淺色／深色、鍵盤 Space/Enter、連點勾選框、全部標記後空態、`data-anim=off`。

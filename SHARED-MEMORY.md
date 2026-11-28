@@ -52,7 +52,7 @@
 
 | 项目 | 值 |
 |---|---|
-| 站点版本 | V0.25.27.1 |
+| 站点版本 | V0.25.27.2 |
 | **數學真題（卷二 MC）** | **14 個年份 630 題全齊**（2012–2025，缺 PP 練習卷卷二——素材本身沒有），`data/math/_pastpaper.json`（191 KB）。數學 P2 幾乎全是掃描件（只有 2015 有文字層）、分式與圖形密集，**逐題轉文字必然失真**，所以走「原卷題圖」路線：`qImg` 指向 `site/img/pp/math/<年>/qNN.webp`（630 張，每題一張），前端只給 A/B/C/D 字母按鈕，答案與答對率照樣可對。課題用 `ma1`（甲部 Q1–30）／`ma2`（乙部 Q31–45），由 `PP_TOPIC_EXTRA` 給名稱，`ppChTag` 對它們回空字串（否則會顯示成 Ch01）。✅ **2026-11-28 已全數補齊**（2012／2015／2018／2021／2022）：關鍵是題號偵測要多檔條帶寬度重試、左邊距用行首眾數、相鄰題號跳躍上限 3、第 1 題可用「2 題上方行首貼邊那一行」反推；2018 這種四周帶黑色掃描邊框的 PDF 要先 `MATHPP_TRIM=0.015` 裁邊框。**2024 是特例**：官方 `2024 MS+CP.pdf` 只有卷一評卷參考，卷二答案表由用戶 2026-11-27 提供截圖補入；該年原卷解像度是其他年份的 1.8 倍（1096×1548 pt），200dpi 整頁 OCR 會把「1.」當噪聲丟掉，要指定左邊界條帶才有 1–3 題：`MATHPP_STRIP="230,420" python scripts/pastpaper/math_p2_build.py 2024`。答案表 14 年 630 題另存於 `_pastpaper.json` 的 `answers` 欄。 |
 | **數學答案表（額外資訊）** | `extras/math/answerkey.json`（type=`answerkey`）→ `viewAnswerKey()` 讀 `SUB._pastpaper.answers`，按年份＋題號排列、按答對率四級上色（≥80 綠／60–79 黃／40–59 橙／<40 紅），點格可跳到該題。**沒有另存一份資料**，避免與題庫不同步；題庫未收錄的年份標「題庫整理中」，點格會提示不跳空白頁。 |
 | **化學筆記** | **14 個課題 · 194 章 · 738 知識點**。原有 12 份教師版講義（1A–4B、6、8），2026-11-21 新增 **2C 微觀世界 II**（`data/chem/2c.json`，13 章 54 點）與 **5 化學世界中的規律**（`data/chem/5.json`，11 章 31 點）——這兩份沒有教師版講義，是依 06 微觀世界II、16 分子的形狀、17 氫鍵、12 化學世界中的規律、BK5 歷屆試題**自行撰寫**的整合筆記，`pdf` 欄標明「（自製整合）」。課題標籤由 `ppChTag()` 從 pdf 檔名取（1A／1B／1C／2A…／4B／5／6／8）。配套測驗：2C 73 題（`quiz/chem/2c.json`）、5 53 題（`quiz/chem/5.json`），覆蓋 54/54 與 31/31 知識點，全為自編題（非搬錄練習原題） |
@@ -70,7 +70,7 @@
 | 线上体积 | index.html 4.34 MB（图片外置，img/ 1097 个文件） |
 | **视觉风格** | **手帳風**（V0.25.0）：整站＝「攤在桌上的方格紙」。紙面頁頭、黃色便利貼儀表盤、紙緣書籤導航（7 項）、手帳卡片（膠帶／圖釘／emoji 貼紙，**按索引隨機傾斜**）。淺色象牙紙 `#f6f2e4`（亮度 0.887）、卡片 `#fbf8ee`（0.938）。配色全走 `--hn-*` 語義變數 |
 | **每日小知識** | 三科各 20 條、按「今天第幾天 % 條數」輪換，**20 天不重複**。資料 `data/<科目>/_daily.json`，無檔案則整塊不渲染 |
-| **知識點小卡片** | 生物 **157 張**（34 課題）／化學 **84 張**（14 課題），`data/<sid>/_cards.json`（`groups:[{topic,cards:[{id,q,a,k}]}]`，`topic` 用課題 id、標題由前端反查，不重複存）。首頁 MC／LQ 下方整行入口（`grid-column:1/-1`＝MC+LQ 寬度，高度由 `syncCardsEntry()` 對齊 MC）→ `#/<sid>/cards`。正面關鍵詞提問、點擊 3D 翻面（620ms）、反面雙擊四角標綠（存 `f6note.cards.<sid>`）。篩選：有單元用單元（生物 9）、否則用課題（化學 14）。內容由 `scratch/mk_cards.py` 生成。⚠️ 卡片 `id` 是 localStorage 鍵，必須唯一，`verify_build.py` 第 13–14 項已驗 |
+| **知識點小卡片** | 生物 **157 張**（34 課題）／化學 **84 張**（14 課題），`data/<sid>/_cards.json`（`groups:[{topic,cards:[{id,q,a,k}]}]`，`topic` 用課題 id、標題由前端反查，不重複存）。首頁 MC／LQ 下方整行入口（`grid-column:1/-1`＝MC+LQ 寬度，高度由 `syncCardsEntry()` 對齊 MC）→ `#/<sid>/cards`。正面關鍵詞提問、點擊翻面（兩段式 rotateY，不依賴 backface）；已會標記＝正面右上角綠墨圓章（260ms 壓章動畫）＋正面底部手繪勾選框（點一下即標記、不翻面）＋背面四角綠；頁首掌握進度條、每課題「已會 n/m」、「只看未會」篩選（`KC_HIDE`，記憶體狀態）。狀態存 `f6note.cards.<sid>`。篩選：有單元用單元（生物 9）、否則用課題（化學 14）。內容由 `scratch/mk_cards.py` 生成。⚠️ 卡片 `id` 是 localStorage 鍵，必須唯一，`verify_build.py` 第 13–14 項已驗 |
 | **科研時事** | 泛科學（繁中）＋ ScienceDaily（英文自動翻譯）。**每科最多 3 條、共 9 條**，皆附原始連結。資料 `data/_news.json`，由 `scripts/fetch_news.py` 抓取 |
 | 原卷工具 | `scripts/pastpaper/`（PDF→頁圖→OCR→題號定位→墨跡包絡裁圖→拼圖目檢，見該目錄 README） |
 | 协作文档 | `docs/贡献指南.md`（给人看）、`AGENTS.md`（给 AI 看）、`docs/journal/`（各自的日志）、`docs/团队工作空间接入指南.md`（团队协作怎么接） |
@@ -2282,3 +2282,12 @@ python _expl_coverage.py --check      # 校驗：過短、缺 explSource、整�
 - ⚠️ 教訓：3D 翻牌在測試機（Chromium）永遠正常，**iOS／微信 WebView 必須避免依賴 backface-visibility**；`overflow` + 3D 子層是已知地雷
 - 驗證：build 7.22 MB、verify 14 項全綠、node --check；線上（iPad 尺寸 + touch）靜置顯示正面、tap 後顯示反面，零 JS 錯誤
 - 部署：部署包 `4fcbc5f`、source `bf4c6a9`，線上 SW `V0.25.27.1-8cfd4195`
+
+### [2026-11-28 22:05] WorkBuddy · V0.25.27.2 卡片「已會」標記強化
+- 起因：用戶反映「四角標綠不夠明顯」，看不出哪些卡已掌握（正面完全沒有狀態）
+- 新增：正面右上角綠墨圓章（雙環、略歪、260ms 壓章；只用 border+opacity，**不碰 filter / backface**）、正面底部手繪勾選框（`kcTick`，`click`/`dblclick`/`keydown` 全部 stopPropagation，`ev.detail>1` 忽略連點第二下）、正面 35% 綠描邊
+- 頁首：掌握進度條（全科口徑）、每課題「已會 n/m」、「只看未會」chip（只切 `.kc-hide`，不重繪 → 已翻開的卡保持翻開；標記後刻意不立即隱藏，避免塌陷跳位）
+- `kcMark()` 成為標記唯一出口；`kcRefreshCount()` 改資料口徑（`kcStats()`），修掉「切篩選分母跟著變、`#app .kc.bang` 恒為 0」的坑
+- ⚠️ 背面**不放章**：`.kc-b` 有 `overflow:auto`，章會被裁或壓字；四角綠留在背面當第二層
+- 驗收：build 7.23 MB、verify 14 項全綠、node --check；Edge 實測 1280／390 × 淺色／深色、鍵盤 Space/Enter、連點勾選框、全部標記後空態、`data-anim=off` 章瞬現
+- **只到本地驗收，未 commit／未部署**（source 一 push 就會被次日 06:17 定時任務帶上線）
