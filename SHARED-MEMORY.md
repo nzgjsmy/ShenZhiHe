@@ -2297,5 +2297,5 @@ python _expl_coverage.py --check      # 校驗：過短、缺 explSource、整�
 - ⚠️ **沒有用純關鍵詞匹配**：實測兩頭都錯 —— VSEPR／金屬鍵／有機測試這類卡片題幹根本不出現該詞（漏），而「心」「酶」這種單字關鍵詞在解釋裡滿天飛（誤）。所以「哪張卡常考」由人工挑選，只挑課題 MC ≥ 8 題的、每課題 1–3 張
 - 資料：`data/<sid>/_cards_dse.json`（`{basis, topicQ:{課題:{n,yrs}}, cards:[id]}`），由 `scripts/mk_cards_dse.py` 產生；題庫補年份後重跑即更新，**題數不寫死**
 - 前端：卡片頂部課題標籤後加紅墨虛線「DSE 常考」小標（`title` 顯示「此課題歷屆卷一共 N 題（2012–2020＋PP／SP）」）；新增「★ DSE 常考」chip，與「只看未會」是 AND；`data-dse="1"` 供篩選
-- 驗收：build 7.24 MB、verify **16 項**（新增 2 項 DSE 標記檢查）、node --check；線上手機實測 chip 47／37、篩選後 47 張、tooltip 年份正確
-- 部署：部署包 `0b1b431`、source 見下，線上 SW `V0.25.27.3-4b31a9c0`
+- 驗收：build 7.24 MB、verify **16 項**（新增 2 項 DSE 標記檢查）、node --check；線上手機實測 bio 47 張帶標、chip 47、篩選後 47 張、tooltip「2013–2020＋PP／SP」正確、零 JS 錯誤
+- 部署：部署包 `0b1b431`、source `4a18077`，線上 SW `V0.25.27.3-4b31a9c0`
