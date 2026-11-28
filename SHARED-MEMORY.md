@@ -2290,4 +2290,4 @@ python _expl_coverage.py --check      # 校驗：過短、缺 explSource、整�
 - `kcMark()` 成為標記唯一出口；`kcRefreshCount()` 改資料口徑（`kcStats()`），修掉「切篩選分母跟著變、`#app .kc.bang` 恒為 0」的坑
 - ⚠️ 背面**不放章**：`.kc-b` 有 `overflow:auto`，章會被裁或壓字；四角綠留在背面當第二層
 - 驗收：build 7.23 MB、verify 14 項全綠、node --check；Edge 實測 1280／390 × 淺色／深色、鍵盤 Space/Enter、連點勾選框、全部標記後空態、`data-anim=off` 章瞬現
-- **只到本地驗收，未 commit／未部署**（source 一 push 就會被次日 06:17 定時任務帶上線）
+- 已部署：部署包 `6e9d553`、source `7ec0a35`，線上 SW `V0.25.27.2-8cfd4195`；手機觸屏實測 157 張、點勾選框不翻面即蓋章、進度 1%、零 JS 錯誤。⚠️ 本次 `img/` 與 `manifest.json` 無變動（2624 檔雜湊一致），部署時未重拷 img；下次有換圖仍必須「先清後拷」
