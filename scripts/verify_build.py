@@ -123,6 +123,15 @@ def main():
                   bool(groups) and not bad and dups == 0,
                   "；".join(bad[:3]) + ("；%d 個重複 id" % dups if dups else ""))
 
+            # 「DSE 常考」標記：每張都必須帶到課題題數（tq>0），
+            # 否則 tooltip 會顯示「共 0 題」，等於沒有依據還敢標常考。
+            dse_cards = [c for g in groups for c in (g.get("cards") or []) if c.get("dse")]
+            dse_bad = [c.get("id") for c in dse_cards
+                       if not ((c.get("dse") or {}).get("tq") or 0) > 0]
+            check("%s._cards DSE 常考標記（%d 張）" % (sid, len(dse_cards)),
+                  bool(dse_cards) and not dse_bad,
+                  "；".join(dse_bad[:3]) if dse_bad else "")
+
         site = payload.get("site") or {}
         check("site.copyright 存在", bool(site.get("copyright")),
               "" if site.get("copyright") else "页脚「版權與免責聲明」会空")

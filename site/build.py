@@ -277,6 +277,32 @@ def load_subject(sid):
         else:
             print("  warning: %s/_cards.json 格式不對（需為 {groups:[…]}），已跳過" % sid)
 
+    # 「DSE 常考」標記（_cards_dse.json）：可選檔，沒有就不顯示標籤。
+    # 卡片 id 清單由 scripts/mk_cards_dse.py 產生（人工挑選 + 該課題真題題數現算），
+    # 這裡只把 dse 掛到卡片上，並附上「該課題歷屆 MC 題數」供前端 tooltip 顯示。
+    # ⚠️ 刻意不把題數寫死在清單裡：題庫補年份後重跑腳本就會更新。
+    if cards:
+        dse_path = os.path.join(sdir, "_cards_dse.json")
+        if os.path.exists(dse_path):
+            dd = load(dse_path, None)
+            if isinstance(dd, dict) and isinstance(dd.get("cards"), list):
+                ids = set(dd["cards"])
+                tq = dd.get("topicQ") or {}
+                hit = 0
+                for g in cards["groups"]:
+                    info = tq.get(g["topic"]) or {}
+                    raw = [str(y) for y in (info.get("yrs") or [])]
+                    yrs = sorted(y for y in raw if y.isdigit())
+                    extra = [y for y in raw if not y.isdigit()]   # PP／SP 這種非年份卷
+                    for c in g["cards"]:
+                        if c.get("id") in ids:
+                            c["dse"] = {"tq": info.get("n", 0), "yrs": yrs, "extra": extra}
+                            hit += 1
+                cards["basis"] = dd.get("basis") or ""
+                print("  note: %s 標記 DSE 常考 %d 張（清單 %d）" % (sid, hit, len(ids)))
+            else:
+                print("  warning: %s/_cards_dse.json 格式不對（需為 {cards:[…]}），已跳過" % sid)
+
     # 額外資訊：extras/<科目>/*.json（元素週期表、速查表…），依 order 排序
     extras = []
     edir = os.path.join(EXTRAS, sid)

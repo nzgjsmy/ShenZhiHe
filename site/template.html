@@ -2264,6 +2264,14 @@ html[data-theme="dark"] .dse-duo .dse-cards{background:#25242c}
 .kc-tag{align-self:flex-start;font-size:10.5px;letter-spacing:.08em;
   color:var(--hn-accent);background:var(--accent-tint);border:1px solid var(--hn-edge);
   border-radius:999px;padding:0 8px;line-height:1.7}
+/* 頂部一行：課題標籤 + 可選的「DSE 常考」小標。
+   小標放左邊、印章在右上（絕對定位），兩者不會撞；標籤太長時容許換行。 */
+.kc-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;align-self:flex-start}
+.kc-top .kc-tag{align-self:auto}
+.kc-dse{font-size:10px;font-weight:600;letter-spacing:.06em;line-height:1.7;
+  padding:0 6px;white-space:nowrap;border-radius:2px;
+  color:var(--hn-red);border:1px dashed var(--hn-red);background:rgba(194,91,63,.06)}
+html[data-theme="dark"] .kc-dse{background:rgba(224,137,110,.12)}
 /* 正面提問垂直居中：背面是長文，正面多是一兩行關鍵詞，靠上會留一大片空白 */
 .kc-q{margin:9px 0 0;flex:1;display:flex;align-items:center;
   font-family:var(--hn-serif);font-size:16.5px;line-height:1.55;
@@ -6285,6 +6293,7 @@ function viewLQ(){
    另外「剛翻面的 KC_DBL_MS 內」的雙擊只當翻面，避免連點兩下就把卡片標綠。 */
 let KC_SCOPE='';
 let KC_HIDE=false;      // 只看未會（記憶體狀態，不寫 localStorage：重進頁面回到「全部」）
+let KC_DSE=false;       // 只看 DSE 常考
 const KC_DBL_MS=420;
 function kcGroups(){ return (SUB&&SUB._cards&&SUB._cards.groups)||[]; }
 function kcTotal(){ return kcGroups().reduce((a,g)=>a+((g.cards||[]).length),0); }
@@ -6316,13 +6325,23 @@ function kcStats(){
 function kcSetScope(id){ KC_SCOPE=id; viewCards(); }
 function kcCardHTML(c,topic,marks){
   const got=marks.has(c.id);
-  return `<div class="kc${got?' bang':''}" data-id="${esc(c.id)}" tabindex="0" role="button"
+  /* DSE 常考標記由 build.py 從 _cards_dse.json 掛上（dse:{tq,yrs}）。
+     tooltip 顯示的是「該課題歷屆 MC 題數」——課題口徑的真實數字，不是卡片次數。 */
+  const dse=!!c.dse;
+  const dy=c.dse&&c.dse.yrs||[];
+  const de=c.dse&&c.dse.extra||[];
+  const dseTip=dse?`DSE 常考考點 · 此課題歷屆卷一共 ${c.dse.tq} 題`
+      +(dy.length?`（${dy[0]}–${dy[dy.length-1]}${de.length?'＋'+de.join('／'):''}）`:'') : '';
+  return `<div class="kc${got?' bang':''}" data-id="${esc(c.id)}" data-dse="${dse?'1':'0'}" tabindex="0" role="button"
       aria-label="${esc(c.q)}" aria-pressed="${got?'true':'false'}"
       onclick="kcTap(this)" ondblclick="kcDbl(this)"
       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();kcTap(this);}">
     <div class="kc-in">
       <div class="kc-f">
-        <span class="kc-tag">${esc(kcTitle(topic))}</span>
+        <div class="kc-top">
+          <span class="kc-tag">${esc(kcTitle(topic))}</span>
+          ${dse?`<span class="kc-dse" title="${esc(dseTip)}">DSE 常考</span>`:''}
+        </div>
         <div class="kc-q">${esc(c.q)}</div>
         <div class="kc-foot">
           <button type="button" class="kc-tick${got?' on':''}" aria-pressed="${got?'true':'false'}"
@@ -6442,7 +6461,9 @@ function kcRefreshCount(){
 function kcApplyFilter(){
   const m=kcMarks();
   document.querySelectorAll('#app .kc').forEach(function(c){
-    c.classList.toggle('kc-hide',KC_HIDE&&m.has(c.dataset.id));
+    /* 兩個篩選是 AND 關係：只看未會（且未標記）＋ 只看 DSE 常考（且非常考）都要隱藏 */
+    const hide=(KC_HIDE&&m.has(c.dataset.id))||(KC_DSE&&c.dataset.dse!=='1');
+    c.classList.toggle('kc-hide',hide);
   });
   document.querySelectorAll('#app .kc-group').forEach(function(g){
     g.classList.toggle('kc-hide',!g.querySelector('.kc:not(.kc-hide)'));
@@ -6456,6 +6477,13 @@ function kcSetHide(v){
   KC_HIDE=(v===undefined)?!KC_HIDE:!!v;
   const b=document.getElementById('kc-hide');
   if(b){ b.classList.toggle('on',KC_HIDE); b.setAttribute('aria-pressed',KC_HIDE?'true':'false'); }
+  kcApplyFilter();
+  kcRefreshCount();
+}
+function kcSetDse(v){
+  KC_DSE=(v===undefined)?!KC_DSE:!!v;
+  const b=document.getElementById('kc-dse');
+  if(b){ b.classList.toggle('on',KC_DSE); b.setAttribute('aria-pressed',KC_DSE?'true':'false'); }
   kcApplyFilter();
   kcRefreshCount();
 }
@@ -6484,6 +6512,8 @@ function viewCards(){
   const st=kcStats();
   const pct=st.total?Math.round(st.marked*100/st.total):0;
   const nShown=shown.reduce((a,g)=>a+g.cards.length,0);
+  const nDse=shown.reduce((a,g)=>a+g.cards.filter(c=>c.dse).length,0);
+  const basis=(SUB&&SUB._cards&&SUB._cards.basis)||'';
   const chips=[`<button class="ppchip${scope?'':' on'}" onclick="kcSetScope('')">全部 <span>${total}</span></button>`]
     .concat(scopes.map(s=>`<button class="ppchip${KC_SCOPE===s.id?' on':''}" onclick="kcSetScope('${esc(s.id)}')">${esc(s.title)} <span>${s.n}</span></button>`)).join('');
   const groups=shown.map(g=>{
@@ -6497,7 +6527,8 @@ function viewCards(){
   app.innerHTML=`<div class="view">
     <div class="thead">${back}<h2>🃏 知識點小卡片</h2></div>
     <div class="tmeta">共 <b>${total}</b> 張卡、${gs.length} 個課題 —— 把同一課題裡相近的知識點收成一張卡的兩面。
-      點卡片翻面看內容；按卡片上的「已會」勾選框（或在卡片上<b>雙擊</b>）標記，會蓋上印章（記錄在這台裝置）。</div>
+      點卡片翻面看內容；按卡片上的「已會」勾選框（或在卡片上<b>雙擊</b>）標記，會蓋上印章（記錄在這台裝置）。
+      ${nDse?`<br>標有 <span class="kc-dse" style="vertical-align:1px">DSE 常考</span> 的卡片，是依 ${esc(basis||'DSE 卷一歷屆題庫')} 的課題分佈與高頻考點整理（游標移上去可看該課題歷屆題數）。`:''}</div>
     <div class="kc-prog hn-prog">
       <div class="pbar"><i id="kc-bar" style="width:${pct}%;background:var(--green)"></i></div>
       <div class="pmeta">
@@ -6506,10 +6537,12 @@ function viewCards(){
       </div>
     </div>
     <div class="ppchips">${chips}
+      ${nDse?`<button class="ppchip${KC_DSE?' on':''}" id="kc-dse" aria-pressed="${KC_DSE?'true':'false'}"
+        onclick="kcSetDse()">★ DSE 常考 <span>${nDse}</span></button>`:''}
       <button class="ppchip kconly${KC_HIDE?' on':''}" id="kc-hide" aria-pressed="${KC_HIDE?'true':'false'}"
         onclick="kcSetHide()">✓ 只看未會 <span>0</span></button>
     </div>
-    <div class="tmeta" style="margin:2px 0 0">目前顯示 <b id="kc-shown">${nShown}</b> 張</div>
+    <div class="tmeta" style="margin:2px 0 0">目前顯示 <b id="kc-shown">${nShown}</b> 張${nDse?` · 其中 DSE 常考 <b>${nDse}</b> 張`:''}</div>
     ${groups||'<div class="emptybox"><p>此篩選下沒有卡片。</p></div>'}
     <div class="emptybox kc-empty" id="kc-empty" hidden>
       <p>這範圍的卡片都標成「已會」了 🎉　切換上面的範圍，或關掉「只看未會」即可再看。</p></div>
