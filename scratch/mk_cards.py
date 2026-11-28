@@ -368,6 +368,9 @@ def fmt_a(a):
     a = a.replace("。", "。\n")
     a = re.sub(r"[ \t]*\n[ \t]*", "\n", a)
     a = re.sub(r"\n{2,}", "\n", a)
+    # 項目符號化：每行結尾的句號去掉，清單才不會「最後一行有句號、上面幾行沒有」。
+    # 只在行尾去，句中的「。」早已被斷成換行，不會誤傷。
+    a = "\n".join(ln.rstrip("。").rstrip() for ln in a.split("\n"))
     return a.strip()
 
 
