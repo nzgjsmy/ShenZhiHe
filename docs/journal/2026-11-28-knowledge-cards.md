@@ -1,0 +1,78 @@
+# 知識點小卡片（生物／化學）
+
+2026-11-28 · WorkBuddy
+
+## 需求
+
+- 生物、化學兩科的 MC／LQ 按鈕**下方**加「知識點小卡片」入口。
+- 入口沿用現有按鈕風格，寬度 = MC + LQ（整行），高度 = 單張 MC／LQ。
+- 進入卡片頁：多張卡片，正面關鍵詞式提問、點擊翻到反面顯示內容；
+  **翻面後雙擊**，卡片四角變綠。
+- 翻轉動畫要貼合神智核的手帳風。
+- 卡片內容按同一課題內相近、相關的知識點歸納，參考筆記與 DSE 真題。
+
+## 資料（新增兩個檔）
+
+```
+data/bio/_cards.json   34 組 · 157 張
+data/chem/_cards.json  14 組 · 84 張
+```
+
+schema：
+
+```json
+{"sid":"bio","note":"…","groups":[
+  {"topic":"bio02","cards":[{"id":"bio02-c1","q":"正面提問","a":"反面內容","k":["關鍵詞"]}]}
+]}
+```
+
+- `topic` 必須是該科 `subject.json` 的課題 id，前端用 `TOPICS` 反查中文標題（不重複存標題，避免漂移）。
+- `id` 是 localStorage 的鍵，**必須唯一**；`verify_build.py` 已加檢查。
+- 內容由 `scratch/mk_cards.py` 生成（改內容改那個檔再重跑）。每課題 4–7 張，取該課題最高頻的考點群。
+
+## 建置管線
+
+- `site/build.py`：新增讀 `_cards.json`（跟 `_daily`／`_lq` 同一個模式），掛 `SUB._cards`；
+  `stats.cards` 也一併算好。
+- `scripts/verify_build.py`：新增兩項（`bio._cards`／`chem._cards` 結構合法），
+  檢查 topic 存在、q/a 非空、id 不重複 → 現在共 14 項。
+
+## 前端（site/template.html）
+
+1. **入口**：放在 `.dse-duo` 內第三個孩子，`grid-column:1/-1` 自動取得「MC + LQ + gap」的寬度；
+   高度靠 `syncCardsEntry()` 量 `.dse-mc` 的 `offsetHeight` 寫 inline（CSS grid 無法讓第二列對齊第一列）。
+   `resize` 有 150ms 節流重算；≤760px（MC／LQ 上下堆疊）不需要同步，清掉 inline 高度。
+   圖釘改金色並置中（整行卡貼左上看起來像貼歪）。
+2. **路由**：`#/<sid>/cards` → `viewCards()`，`navOn('pastpaper')`（沿用「真題」導航高亮）。
+3. **篩選**：有 `units` 的科目（生物）用 9 個單元，否則（化學）用 14 個課題 ——
+   34 個課題的 chip 要排好幾行。沿用 `.ppchip`。
+4. **翻牌**：`.kc-in` `transform-style:preserve-3d`，`.kc.on` 時 `rotateY(180deg)`，
+   620ms `cubic-bezier(.32,.72,0,1)`；正反面 `backface-visibility:hidden`。
+5. **單擊 vs 雙擊**：反面單擊延後 300ms 才翻回正面，`dblclick` 先 `clearTimeout`；
+   另外「剛翻面 420ms 內」的雙擊只當翻面（防連點誤標）。
+6. **四角標綠**：`opacity` 過渡 8 條 `linear-gradient` 畫四個 L 形角標（不加 DOM）。
+   狀態存 `f6note.cards.<sid>`（Array of id），刷新後仍在。
+7. **手帳質感**：紙色 `--hn-paper`／反面黃便利貼 `--hn-note-y`、頂部膠帶 `::before`、
+   隨機傾斜 `--tilt`（±1.2°，≤860px 不傾斜）、虛線分組標題、`--hn-serif` 標題字。
+
+## 踩到的坑
+
+- `.kc` 雙擊會選中文字（藍底）→ 加 `user-select:none`。
+- 反面加 `translateZ(1px)` 避免 3D 反向面的鋸齒；實測文字仍比正面略軟，
+  屬 13.5px 灰字在紙色底上的正常觀感，不是渲染錯誤。
+- 手機若不固定高度，絕對定位的正反面會塌成 0 → 手機維持固定高度（186px），長答案靠內部捲動。
+- 入口高度用 `offsetHeight`（整數）而不是 `getBoundingClientRect`（受 rotate 影響會多 2px）。
+
+## 驗證
+
+- `python site/build.py` → 7.22 MB；`verify_build.py` **14 項全綠**（新增兩項卡片檢查）。
+- `node --check` 過主 script（207 KB）。
+- 無頭 Edge（playwright channel=msedge）實測：桌面 1280／手機 390、淺色＋深色、
+  生物 157 張與化學 84 張都正常；入口 `offsetWidth 1088 = 533+533+22`、`offsetHeight 99 = MC 99`。
+- 互動：點擊翻面 → 再點翻回；翻面 >420ms 後雙擊 → 四角綠＋提示改「再雙擊取消」，
+  再雙擊取消；剛翻面 420ms 內雙擊不標記。
+
+## 未做
+
+- 物理／數學沒有 `_cards.json`，入口自動隱藏（條件是 `KCC>0`）。
+- 卡片內容是靜態整理，沒有接「已掌握」到熟練度／複習排程（只記在本機 localStorage）。

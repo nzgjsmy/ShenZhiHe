@@ -2211,6 +2211,87 @@ html[data-theme="dark"] .hn-btn.ghost:hover{color:var(--hn-accent);border-color:
 html[data-theme="dark"] .dse-mc{background:#1f2b28}
 html[data-theme="dark"] .dse-lq{background:#2e2a1f}
 
+/* ---------- ④b 知識點小卡片入口（MC + LQ 的寬度，單張卡的高度） ----------
+   用戶指定：橫向總長＝MC＋LQ，高度＝單張 MC／LQ。
+   做法：仍是 .dse-duo 的第三個孩子，grid-column 撐滿兩欄（寬度自動等於兩張加 gap）；
+   高度由 syncCardsEntry() 量 MC 卡後寫入 inline（純 CSS 無法跨列對齊高度）。 */
+.dse-duo .dse-cards{grid-column:1/-1;min-height:96px;align-items:center;
+  background:var(--hn-paper)}
+/* 圖釘改金色、置中：它是一整行，沿用左上角會像貼歪了 */
+.dse-cards::before{
+  left:50%!important;transform:translateX(-50%);
+  background:radial-gradient(circle at 32% 28%,#f3d08a,#c99a3e 62%,#8a6520)!important;
+  box-shadow:0 3px 5px rgba(90,60,10,.34),inset -1px -1px 2px rgba(0,0,0,.2)!important;
+}
+html[data-theme="dark"] .dse-duo .dse-cards{background:#25242c}
+
+/* ---------- ④c 知識點小卡片頁（翻牌） ---------- */
+.kc-group{margin:22px 0 4px}
+.kc-gh{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;
+  border-bottom:1px dashed var(--hn-edge);padding-bottom:7px}
+.kc-gh h3{margin:0;font-family:var(--hn-serif);font-size:17px;font-weight:600;
+  color:var(--hn-title);letter-spacing:-.1px}
+.kc-gh .n{font-size:11.5px;letter-spacing:.1em;color:var(--hn-muted)}
+.kc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:20px}
+.kc{position:relative;height:198px;perspective:1200px;cursor:pointer;outline:none;
+  transform:rotate(var(--tilt,0deg));
+  -webkit-user-select:none;user-select:none;   /* 雙擊標記時不要選中文字 */
+  transition:transform .32s var(--ease-ios)}
+.kc:hover{transform:rotate(0deg) translateY(-3px)}
+.kc:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.kc-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;
+  transition:transform .62s cubic-bezier(.32,.72,0,1)}
+.kc.on .kc-in{transform:rotateY(180deg)}
+.kc-f,.kc-b{position:absolute;inset:0;display:flex;flex-direction:column;
+  border-radius:4px;padding:15px 17px 13px;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  box-shadow:0 2px 4px rgba(70,60,40,.10),0 12px 26px rgba(70,60,40,.08)}
+.kc-f{background:var(--hn-paper)}
+/* 正面頂部小膠帶：沿用課題卡的膠帶語言 */
+.kc-f::before{content:"";position:absolute;left:50%;top:-8px;width:52px;height:15px;
+  transform:translateX(-50%) rotate(-2deg);background:var(--hn-tape);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 3px,#000 calc(100% - 3px),transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 3px,#000 calc(100% - 3px),transparent)}
+.kc-b{transform:rotateY(180deg) translateZ(1px);background:var(--hn-note-y);overflow:auto}
+.kc-tag{align-self:flex-start;font-size:10.5px;letter-spacing:.08em;
+  color:var(--hn-accent);background:var(--accent-tint);border:1px solid var(--hn-edge);
+  border-radius:999px;padding:0 8px;line-height:1.7}
+/* 正面提問垂直居中：背面是長文，正面多是一兩行關鍵詞，靠上會留一大片空白 */
+.kc-q{margin:9px 0 0;flex:1;display:flex;align-items:center;
+  font-family:var(--hn-serif);font-size:16.5px;line-height:1.55;
+  font-weight:600;color:var(--hn-title);white-space:pre-line;overflow:auto}
+.kc-a{flex:1;font-size:13.5px;line-height:1.75;color:var(--text-soft);
+  white-space:pre-line;overflow:auto;padding-right:2px}
+.kc-hint{margin-top:8px;display:flex;align-items:center;gap:6px;
+  font-size:10.5px;letter-spacing:.06em;color:var(--hn-muted)}
+.kc-hint::before{content:"";width:14px;height:1px;background:var(--hn-edge)}
+/* 四角標綠：八條漸變畫四個 L 形角標，只加 opacity 過渡（不用額外 DOM） */
+.kc-b::after{content:"";position:absolute;inset:7px;opacity:0;pointer-events:none;
+  transition:opacity .3s var(--ease-ios);
+  background:
+    linear-gradient(var(--green),var(--green)) 0 0/20px 2px no-repeat,
+    linear-gradient(var(--green),var(--green)) 0 0/2px 20px no-repeat,
+    linear-gradient(var(--green),var(--green)) 100% 0/20px 2px no-repeat,
+    linear-gradient(var(--green),var(--green)) 100% 0/2px 20px no-repeat,
+    linear-gradient(var(--green),var(--green)) 0 100%/20px 2px no-repeat,
+    linear-gradient(var(--green),var(--green)) 0 100%/2px 20px no-repeat,
+    linear-gradient(var(--green),var(--green)) 100% 100%/20px 2px no-repeat,
+    linear-gradient(var(--green),var(--green)) 100% 100%/2px 20px no-repeat}
+.kc.bang .kc-b{box-shadow:0 0 0 1px rgba(21,128,61,.28),0 2px 4px rgba(70,60,40,.10),0 12px 26px rgba(70,60,40,.08)}
+.kc.bang .kc-b::after{opacity:1}
+html[data-theme="dark"] .kc-f{background:#25242c}
+html[data-theme="dark"] .kc-b{background:#2e2a1f}
+html[data-theme="dark"] .kc-q{color:#e8e5de}
+html[data-theme="dark"] .kc-a{color:#c9cdd6}
+@media (max-width:640px){
+  .kc-grid{grid-template-columns:1fr;gap:14px}
+  /* 手機改單欄後卡片變寬，文字行數減少 → 固定高度調低一點，兩面仍靠內部捲動相容 */
+  .kc{height:186px;transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .kc,.kc-in{transition:none}
+}
+
 /* ---------- ⑤ 課題卡 → 手帳卡（膠帶 + 固定傾斜） ---------- */
 .grid{gap:20px}
 .tcard{
@@ -4128,6 +4209,9 @@ function viewHome(){
   const _PP=(SUB&&SUB._pastpaper&&SUB._pastpaper.years)||{};
   const PPYRS=Object.keys(_PP).length;
   const PPN=Object.keys(_PP).reduce((a,y)=>a+(_PP[y]||[]).length,0);
+  // 知識點小卡片（_cards）：有資料才顯示入口，化學／生物之外（物理、數學）不顯示
+  const _KC=(SUB&&SUB._cards&&SUB._cards.groups)||[];
+  const KCC=_KC.reduce((a,g)=>a+((g.cards||[]).length),0);
   // 有沒有題解：數學卷二目前只有原卷圖＋答案（公式無法可靠轉文字），文案不能寫「附題解」
   const PPEX=Object.keys(_PP).some(y=>(_PP[y]||[]).some(q=>q.explanation));
   const freshCards=dueList().slice(0,3).map(x=>`<div class="rrow"><div class="rt"><b>${esc(x.o.p.title)}</b><span>${esc(x.o.t.title)} · ${esc(x.o.s.title)}${x.fresh?' · 還沒測過':''}</span></div><button class="go" onclick="jumpPoint('${x.pid}')">去看</button><button class="go" style="background:var(--ink)" onclick="startQuiz({mode:'point',id:'${x.pid}'})">測驗</button></div>`).join('');
@@ -4178,12 +4262,14 @@ function viewHome(){
       <div class="hn-daily-t">${esc(dailyItem.t||'')}</div>
       <div class="hn-daily-x">${esc(dailyItem.x||'')}</div>
     </div>`:''}
-    ${SUB&&PPN>0?`
+    ${SUB&&(PPN>0||KCC>0)?`
     ${/* DSE 真題分兩張卡：卷一（MC 選擇題）與卷二（LQ 長題目）**完全分開**。
          兩者題型、題號體系、答題方式都不同，混在一張卡裡用戶會以為是同一套。
          2026-10-30
          ⚠️ 入口條件必須看 PPN（有沒有 _pastpaper 資料），不能寫死 SUB.id==='bio' ——
-            化學 V0.25.24 起也有真題，寫死會讓用戶完全看不到入口（本次踩過）。 */''}
+            化學 V0.25.24 起也有真題，寫死會讓用戶完全看不到入口（本次踩過）。
+         2026-11-28：同一組下方加第三張「知識點小卡片」，橫跨整行（= MC+LQ 的寬度），
+         高度由 syncCardsEntry() 對齊 MC 卡。 */''}
     <div class="dse-duo">
       <div class="dse-hero dse-mc" role="button" tabindex="0" aria-label="進入 MC 選擇題真題"
            onclick="go('#/pastpaper')" onkeydown="dseCardKey(event)">
@@ -4197,6 +4283,13 @@ function viewHome(){
         <span class="ic">✍️</span>
         <span class="tx"><b>LQ</b>
           <span>${LQ_BOTH?`卷一乙部 ${LQN1} 道 · 卷二 ${LQN2} 道 · 原文與分項分值`:(LQ_P1_ONLY?`卷一乙部 ${LQN1} 道 · 原文與分項分值`:`${LQYRS} 個年份 · ${LQN} 道大題 · 原文與分項分值`)}</span></span>
+      </div>`:''}
+      ${KCC>0?`
+      <div class="dse-hero dse-cards" role="button" tabindex="0" aria-label="進入知識點小卡片"
+           onclick="go('#/cards')" onkeydown="dseCardKey(event)">
+        <span class="ic">🃏</span>
+        <span class="tx"><b>知識點小卡片</b>
+          <span>${_KC.length} 個課題 · ${KCC} 張卡 · 正面提問、翻面看答案</span></span>
       </div>`:''}
     </div>`:''}
     <div class="quick">
@@ -4232,6 +4325,18 @@ function viewHome(){
     <div class="grid">${cards}</div>
   </div>`;
   tiltCards();
+  syncCardsEntry();
+}
+/* 讓「知識點小卡片」入口的高度等於單張 MC 卡。
+   它橫跨整個 .dse-duo（寬度＝MC+LQ+gap 自動達成），但高度是另一列內容的高度，
+   CSS 的 grid 無法讓第二列對齊第一列，只能量一次寫 inline。
+   手機（≤760px）MC／LQ 上下堆疊，入口本來就是整行，不需要同步。 */
+function syncCardsEntry(){
+  const en=document.querySelector('#app .dse-duo .dse-cards');
+  const mc=document.querySelector('#app .dse-duo .dse-mc');
+  if(!en||!mc)return;
+  if(window.matchMedia('(max-width:760px)').matches){ en.style.height=''; return; }
+  en.style.height=mc.offsetHeight+'px';
 }
 /* 手账感：给首页/单元页的课题卡随机倾斜 −1.6° ~ +1.6°。
    每次渲染重新随机；通过 CSS 变量 --tilt 注入，不会覆盖 :hover 的位移。
@@ -6084,6 +6189,121 @@ function viewLQ(){
 }
 
 
+/* ---------------- 知識點小卡片 ---------------- */
+/* 資料在 data/<sid>/_cards.json（按課題歸組）。互動：
+     · 正面（關鍵詞式提問）→ 點一下翻到反面（歸納內容）
+     · 反面雙擊 → 四角變綠＝已掌握，記在 localStorage `f6note.cards.<sid>`
+   單擊與雙擊衝突：反面單擊要延後 300ms 才翻回正面，雙擊會先取消那個計時器。
+   另外「剛翻面的 KC_DBL_MS 內」的雙擊只當翻面，避免連點兩下就把卡片標綠。 */
+let KC_SCOPE='';
+const KC_DBL_MS=420;
+function kcGroups(){ return (SUB&&SUB._cards&&SUB._cards.groups)||[]; }
+function kcTotal(){ return kcGroups().reduce((a,g)=>a+((g.cards||[]).length),0); }
+function kcTitle(tid){
+  const t=TOPICS.find(x=>x.id===tid);
+  return t?t.title:tid;
+}
+/* 篩選層級：有單元的科目（生物）用單元，否則（化學）用課題 ——
+   34 個課題的 chip 要排好幾行，用單元剛好一兩行。 */
+function kcScopes(){
+  const gs=kcGroups();
+  const cnt=tid=>((gs.find(g=>g.topic===tid)||{}).cards||[]).length;
+  if(hasUnits()){
+    return UNITS.map(u=>({id:u.id,title:(u.emoji?u.emoji+' ':'')+u.title,
+      tids:u.topics,n:u.topics.reduce((a,t)=>a+cnt(t),0)})).filter(s=>s.n>0);
+  }
+  return TOPICS.map(t=>({id:t.id,title:t.title,tids:[t.id],n:cnt(t.id)})).filter(s=>s.n>0);
+}
+function kcKey(){ return 'f6note.cards.'+((SUB&&SUB.id)||''); }
+function kcMarks(){ try{ return new Set(JSON.parse(localStorage.getItem(kcKey())||'[]')); }catch(e){ return new Set(); } }
+function kcSaveMarks(set){ try{ localStorage.setItem(kcKey(),JSON.stringify(Array.from(set))); }catch(e){} }
+function kcSetScope(id){ KC_SCOPE=id; viewCards(); }
+function kcCardHTML(c,topic,marks){
+  const got=marks.has(c.id);
+  return `<div class="kc${got?' bang':''}" data-id="${esc(c.id)}" tabindex="0" role="button"
+      aria-label="${esc(c.q)}" onclick="kcTap(this)" ondblclick="kcDbl(this)"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();kcTap(this);}">
+    <div class="kc-in">
+      <div class="kc-f">
+        <span class="kc-tag">${esc(kcTitle(topic))}</span>
+        <div class="kc-q">${esc(c.q)}</div>
+        <span class="kc-hint">點一下 · 翻面</span>
+      </div>
+      <div class="kc-b">
+        <div class="kc-a">${esc(c.a)}</div>
+        <span class="kc-hint">${got?'四角已綠 · 再雙擊取消':'雙擊 · 四角標綠'}</span>
+      </div>
+    </div>
+  </div>`;
+}
+let kcTimer=null;
+function kcTap(el){
+  if(!el.classList.contains('on')){
+    el.classList.add('on');
+    el.dataset.flipAt=String(Date.now());
+    return;
+  }
+  clearTimeout(kcTimer);
+  kcTimer=setTimeout(function(){ el.classList.remove('on'); },300);
+}
+function kcDbl(el){
+  clearTimeout(kcTimer);
+  if(Date.now()-(+el.dataset.flipAt||0)<KC_DBL_MS)return;
+  el.classList.add('on');
+  const on=!el.classList.contains('bang');
+  el.classList.toggle('bang',on);
+  const h=el.querySelector('.kc-b .kc-hint');
+  if(h)h.textContent=on?'四角已綠 · 再雙擊取消':'雙擊 · 四角標綠';
+  const m=kcMarks();
+  if(on)m.add(el.dataset.id); else m.delete(el.dataset.id);
+  kcSaveMarks(m);
+  kcRefreshCount();
+}
+function kcRefreshCount(){
+  const box=document.getElementById('kc-marked');
+  if(!box)return;
+  box.textContent=document.querySelectorAll('#app .kc.bang').length+' / '+document.querySelectorAll('#app .kc').length;
+}
+function kcTilt(){
+  if(window.matchMedia('(max-width:860px)').matches)return;
+  document.querySelectorAll('#app .kc').forEach(function(c){
+    c.style.setProperty('--tilt',((Math.random()*2-1)*1.2).toFixed(2)+'deg');
+  });
+}
+function viewCards(){
+  navOn('pastpaper');
+  if(needsContent())return;
+  const gs=kcGroups();
+  const back=`<button class="back" onclick="go('#/home')">← 返回首頁</button>`;
+  if(!gs.length){
+    app.innerHTML=`<div class="view"><div class="thead">${back}<h2>🃏 知識點小卡片</h2></div>
+      <div class="emptybox"><p>這一科的小卡片還在整理中。</p></div></div>`;
+    return;
+  }
+  const marks=kcMarks();
+  const scopes=kcScopes();
+  const scope=scopes.find(s=>s.id===KC_SCOPE);
+  const shown=gs.filter(g=>!scope||scope.tids.indexOf(g.topic)>=0);
+  const total=kcTotal();
+  const nShown=shown.reduce((a,g)=>a+g.cards.length,0);
+  const chips=[`<button class="ppchip${scope?'':' on'}" onclick="kcSetScope('')">全部 <span>${total}</span></button>`]
+    .concat(scopes.map(s=>`<button class="ppchip${KC_SCOPE===s.id?' on':''}" onclick="kcSetScope('${esc(s.id)}')">${esc(s.title)} <span>${s.n}</span></button>`)).join('');
+  const groups=shown.map(g=>`<div class="kc-group">
+      <div class="kc-gh"><h3>${esc(kcTitle(g.topic))}</h3><span class="n">${g.cards.length} 張</span></div>
+      <div class="kc-grid">${g.cards.map(c=>kcCardHTML(c,g.topic,marks)).join('')}</div>
+    </div>`).join('');
+  app.innerHTML=`<div class="view">
+    <div class="thead">${back}<h2>🃏 知識點小卡片</h2></div>
+    <div class="tmeta">共 <b>${total}</b> 張卡、${gs.length} 個課題 —— 把同一課題裡相近的知識點收成一張卡的兩面。
+      點卡片翻面看內容；翻面後<b>雙擊</b>，四角會標綠表示已掌握（記錄在這台裝置）。</div>
+    <div class="ppchips">${chips}</div>
+    <div class="tmeta" style="margin:2px 0 0">目前顯示 ${nShown} 張 · 已標記 <b id="kc-marked">0 / 0</b></div>
+    ${groups||'<div class="emptybox"><p>此篩選下沒有卡片。</p></div>'}
+  </div>`;
+  kcRefreshCount();
+  kcTilt();
+}
+
 let ppLazyObs=null;
 function ppLazyInit(){
   /* ⚠️ 必須同時涵蓋「按話題」與「按年份」兩個容器：
@@ -6671,6 +6891,7 @@ function route(){
   else if(rest==='/graph')viewGraph();
   else if(rest==='/pastpaper')viewPastPaper();
   else if(rest==='/lq')viewLQ();
+  else if(rest==='/cards')viewCards();
   else if(rest==='/extras')viewExtras();
   else if(rest.indexOf('/extras/')===0){ var ex=rest.slice(8).split('@'); viewExtra(decodeURIComponent(ex[0]), ex[1]||''); }
   else if(rest==='/quiz')viewQuiz();
@@ -6711,6 +6932,13 @@ window.addEventListener('hashchange',function(){
   route();
 });
 window.addEventListener('pagehide',flushSeen);
+/* 視窗寬度變了 → 首頁那張整行入口要重新對齊 MC 卡的高度（只在首頁有元素，
+   其他頁面 syncCardsEntry 會直接 return）。節流 150ms，避免拖曳視窗時狂量。 */
+var _kcResizeT=null;
+window.addEventListener('resize',function(){
+  clearTimeout(_kcResizeT);
+  _kcResizeT=setTimeout(function(){ if(typeof syncCardsEntry==='function') syncCardsEntry(); },150);
+});
 document.addEventListener('visibilitychange',function(){if(document.hidden)flushSeen();});
 route();
 hideBoot();

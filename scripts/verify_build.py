@@ -102,6 +102,27 @@ def main():
             check("MC 与 LQ 未混装", not mixed,
                   "" if not mixed else "%d 道 LQ 带 options 字段" % len(mixed))
 
+        # 知識點小卡片（_cards）：生物／化學各一份，按課題分組。
+        # 卡片 id 會當 localStorage 的鍵（f6note.cards.<sid>），重複會互相覆蓋，
+        # 所以這裡一併驗 id 唯一性；topic 必須存在於該科課題清單，否則前端標題會顯示成 id。
+        for sid in ("bio", "chem"):
+            sub = next((s for s in payload.get("subjects", []) if s.get("id") == sid), None)
+            cd = (sub or {}).get("_cards") or {}
+            groups = [g for g in (cd.get("groups") or []) if isinstance(g, dict)]
+            tids = {t.get("id") for t in (sub or {}).get("topics", [])}
+            ids, bad = [], []
+            for g in groups:
+                if g.get("topic") not in tids:
+                    bad.append("課題 %s 不存在" % g.get("topic"))
+                for c in (g.get("cards") or []):
+                    ids.append(c.get("id"))
+                    if not (c.get("q") and c.get("a")):
+                        bad.append("%s 缺 q/a" % c.get("id"))
+            dups = len(ids) - len(set(ids))
+            check("%s._cards 結構合法（%d 張）" % (sid, len(ids)),
+                  bool(groups) and not bad and dups == 0,
+                  "；".join(bad[:3]) + ("；%d 個重複 id" % dups if dups else ""))
+
         site = payload.get("site") or {}
         check("site.copyright 存在", bool(site.get("copyright")),
               "" if site.get("copyright") else "页脚「版權與免責聲明」会空")

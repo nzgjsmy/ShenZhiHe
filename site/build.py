@@ -261,6 +261,22 @@ def load_subject(sid):
         else:
             print("  warning: %s/_daily.json 格式不對（需為 {items:[...]}），已跳過" % sid)
 
+    # 知識點小卡片（_cards.json）：可選檔，沒有就不顯示入口。
+    # 結構 {groups:[{topic, cards:[{id,q,a,k}]}]}，按課題歸納相近知識點。
+    # 與 _pastpaper 一樣以 _ 開頭，不會被當成課題載入；這裡額外讀進來掛在 subject 上。
+    cards = None
+    cards_path = os.path.join(sdir, "_cards.json")
+    if os.path.exists(cards_path):
+        d = load(cards_path, None)
+        if isinstance(d, dict) and isinstance(d.get("groups"), list):
+            gp = [g for g in d["groups"] if isinstance(g, dict) and g.get("cards")]
+            if gp:
+                cards = {"groups": gp}
+                print("  note: %s 載入知識點小卡片 %d 組 · %d 張" % (
+                    sid, len(gp), sum(len(g["cards"]) for g in gp)))
+        else:
+            print("  warning: %s/_cards.json 格式不對（需為 {groups:[…]}），已跳過" % sid)
+
     # 額外資訊：extras/<科目>/*.json（元素週期表、速查表…），依 order 排序
     extras = []
     edir = os.path.join(EXTRAS, sid)
@@ -352,6 +368,7 @@ def load_subject(sid):
         "_lq": lq,
         "_lq_p1": lq1,
         "_daily": daily,
+        "_cards": cards,
         "stats": {
             "topics": len(topics),
             "sections": sum(len(t.get("sections", [])) for t in topics),
@@ -359,6 +376,7 @@ def load_subject(sid):
             "links": len(links),
             "questions": n_q,
             "units": len(units),
+            "cards": sum(len(g["cards"]) for g in (cards["groups"] if cards else [])),
         },
     }
     return subject
