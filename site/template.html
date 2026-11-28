@@ -2239,20 +2239,28 @@ html[data-theme="dark"] .dse-duo .dse-cards{background:#25242c}
   transition:transform .32s var(--ease-ios)}
 .kc:hover{transform:rotate(0deg) translateY(-3px)}
 .kc:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-.kc-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;
-  transition:transform .62s cubic-bezier(.32,.72,0,1)}
-.kc.on .kc-in{transform:rotateY(180deg)}
+/* 翻牌：**兩段式**，不依賴 backface-visibility。
+   iOS Safari／微信 WebView 對 3D 子層（尤其帶 overflow 的）常忽略
+   backface-visibility → 旋轉 180° 的背面會蓋在正面上，文字變成鏡像（2026-11-28 用戶截圖）。
+   現在做法：先轉到側面 90°，換面後從 −90° 轉回 0°，視覺上仍是連續翻 180°，
+   但任何瀏覽器都不會出現「鏡像的背面」。正反面都貼在 z=0，不做 rotateY(180)。 */
+.kc-in{position:relative;width:100%;height:100%;
+  transition:transform .3s var(--ease-ios)}
+.kc.turn .kc-in{transform:rotateY(90deg)}
 .kc-f,.kc-b{position:absolute;inset:0;display:flex;flex-direction:column;
   border-radius:4px;padding:15px 17px 13px;
-  -webkit-backface-visibility:hidden;backface-visibility:hidden;
   box-shadow:0 2px 4px rgba(70,60,40,.10),0 12px 26px rgba(70,60,40,.08)}
 .kc-f{background:var(--hn-paper)}
+/* 背面預設整塊隱藏（visibility 不佔繪製、也不會被讀屏當成可見內容） */
+.kc-b{visibility:hidden;opacity:0}
+.kc.on .kc-f{visibility:hidden;opacity:0}
+.kc.on .kc-b{visibility:visible;opacity:1}
 /* 正面頂部小膠帶：沿用課題卡的膠帶語言 */
 .kc-f::before{content:"";position:absolute;left:50%;top:-8px;width:52px;height:15px;
   transform:translateX(-50%) rotate(-2deg);background:var(--hn-tape);
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 3px,#000 calc(100% - 3px),transparent);
           mask-image:linear-gradient(90deg,transparent,#000 3px,#000 calc(100% - 3px),transparent)}
-.kc-b{transform:rotateY(180deg) translateZ(1px);background:var(--hn-note-y);overflow:auto}
+.kc-b{background:var(--hn-note-y);overflow:auto}
 .kc-tag{align-self:flex-start;font-size:10.5px;letter-spacing:.08em;
   color:var(--hn-accent);background:var(--accent-tint);border:1px solid var(--hn-edge);
   border-radius:999px;padding:0 8px;line-height:1.7}
@@ -6237,17 +6245,47 @@ function kcCardHTML(c,topic,marks){
   </div>`;
 }
 let kcTimer=null;
-function kcTap(el){
-  if(!el.classList.contains('on')){
-    el.classList.add('on');
-    el.dataset.flipAt=String(Date.now());
+/* 單邊翻轉時長（毫秒），必須與 CSS `.kc-in` 的 transition 一致（0.3s）。
+   翻牌拆成兩段：0°→90°（轉到側面）→ 換面 → −90°→0°（轉回正面朝人）。
+   這樣完全不依賴 backface-visibility —— iOS／微信 WebView 上它會失效，
+   旋轉 180° 的背面會直接蓋在正面，文字鏡像（2026-11-28 修的 bug）。 */
+const KC_FLIP_MS=300;
+function kcTurn(el,toBack){
+  if(el.__kcBusy)return;
+  el.__kcBusy=true;
+  const inn=el.querySelector('.kc-in');
+  if(!inn){ el.__kcBusy=false; return; }
+  const instant=document.documentElement.getAttribute('data-anim')==='off'
+    ||(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches);
+  if(instant){
+    el.classList.toggle('on',toBack);
+    if(toBack)el.dataset.flipAt=String(Date.now());
+    el.__kcBusy=false;
     return;
   }
+  el.classList.add('turn');
+  setTimeout(function(){
+    /* 側面瞬間換面：先無過渡地把角度放到 −90°，換 class，再放回 0° 讓它自己轉正 */
+    inn.style.transition='none';
+    inn.style.transform='rotateY(-90deg)';
+    el.classList.toggle('on',toBack);
+    el.classList.remove('turn');
+    void inn.offsetWidth;
+    inn.style.transition='';
+    inn.style.transform='';
+    if(toBack)el.dataset.flipAt=String(Date.now());
+    el.__kcBusy=false;
+  },KC_FLIP_MS);
+}
+function kcTap(el){
+  if(el.__kcBusy)return;
+  if(!el.classList.contains('on')){ kcTurn(el,true); return; }
   clearTimeout(kcTimer);
-  kcTimer=setTimeout(function(){ el.classList.remove('on'); },300);
+  kcTimer=setTimeout(function(){ kcTurn(el,false); },KC_FLIP_MS);
 }
 function kcDbl(el){
   clearTimeout(kcTimer);
+  if(el.__kcBusy)return;
   if(Date.now()-(+el.dataset.flipAt||0)<KC_DBL_MS)return;
   el.classList.add('on');
   const on=!el.classList.contains('bang');
