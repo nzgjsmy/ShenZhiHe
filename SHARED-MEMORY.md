@@ -2272,4 +2272,5 @@ python _expl_coverage.py --check      # 校驗：過短、缺 explSource、整�
 - 首頁 MC／LQ 下方新增整行入口：寬度 = MC+LQ+gap（grid-column 1/-1）、高度由 `syncCardsEntry()` 量 MC 卡寫 inline；`#/<sid>/cards`
 - 翻牌：`rotateY(180deg)` 620ms；反面雙擊四角標綠（8 條漸變畫角標，狀態存 `f6note.cards.<sid>`）；單擊與雙擊用 300ms 延後 + 420ms 防誤觸區分
 - `build.py` 讀 `_cards`、`verify_build.py` 加 2 項（結構／id 唯一）→ 共 14 項全綠；無頭 Edge 實測桌面／手機、淺色／深色
+- 已部署：部署包 `a5783c1`、source `c71e2a3`；線上 SW `V0.25.27.0-8cfd4195`，無頭 Edge 實測 `#/bio/cards` 157 張、入口 1 個、翻面＋雙擊標綠正常、零 JS 錯誤零 4xx
 - 詳見 `docs/journal/2026-11-28-knowledge-cards.md`
