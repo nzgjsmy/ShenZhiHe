@@ -76,3 +76,18 @@ schema：
 
 - 物理／數學沒有 `_cards.json`，入口自動隱藏（條件是 `KCC>0`）。
 - 卡片內容是靜態整理，沒有接「已掌握」到熟練度／複習排程（只記在本機 localStorage）。
+
+## 追加修復（V0.25.27.1）：iOS／微信鏡像 bug
+
+用戶 21:43 截圖：iPad／微信一進卡片頁，看到的是**鏡像的背面文字**，正面整個不見。
+
+原因：`backface-visibility:hidden` 在 iOS WebView 失效（背面帶 `overflow:auto` 是常見觸發條件），
+背面那層 `rotateY(180deg)` 被當成普通圖層繪製，且依 DOM 順序蓋在正面之上。
+
+修法：**不用 backface 了**。改成兩段式：
+
+1. `.kc.turn .kc-in{transform:rotateY(90deg)}` —— 卡片轉到側面（300ms）
+2. `setTimeout(300)` 時：`transition:none` → `rotateY(-90deg)` → 切換 `.on`（`visibility` 換面）→ 移除 `.turn` → 強制 reflow → 還原過渡，讓它從 −90° 轉回 0°
+3. 正反面都貼在 z=0，`.kc-b` 不再 `rotateY(180)`
+
+副作用處理：`data-anim="off"` 或 `prefers-reduced-motion` 時直接換面，不等動畫。
