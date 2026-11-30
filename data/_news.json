@@ -2,14 +2,42 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "cat": "phys",
-      "t": "科學家將世界上最難回收的塑膠之一轉化為高性能潤滑油",
-      "x": "維吉尼亞理工大學的科學家發現瞭如何將世界上最難回收的塑膠之一轉化為高性能機油的寶貴成分。他們的創新工藝在短短三個小時內將廢棄的 PVC 轉化為有用的潤滑劑材料。這項突破可以將塑膠污染的主要來源轉變為寶貴的工業資源，同時使潤滑油生產",
+      "t": "科學家發現隱藏的光指紋，可以解鎖未來的量子技術",
+      "x": "科學家預測，獨特的光學指紋可以揭示隱藏在材料中的微小原子缺陷的身份和排列。這項突破可以幫助研究人員設計精確控制的量子光源，為先進通訊和感測技術開闢新的可能性。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "orig": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "origX": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable."
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "origX": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies."
+    },
+    {
+      "date": "2026-11-27",
+      "cat": "bio",
+      "t": "植物萃取的救命抗癌藥物",
+      "x": "在一項概念驗證研究中，科學家誘導一種與菸草相關的植物合成化療藥物紫杉醇。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03801-w",
+      "orig": "Life-saving cancer drug pumped out by a plant",
+      "origX": "In a proof-of-concept study, scientists have coaxed a tobacco-related plant to synthesize the chemotherapy drug paclitaxel."
+    },
+    {
+      "date": "2026-11-26",
+      "cat": "phys",
+      "t": "終於在南極冰層下發現了蹤跡！諾貝爾物理學獎頒給了他？【慢科學EP14】",
+      "x": "2017年9月，南極冰層下的「冰立方微中子天文台」在43秒內發出警報，引爆全球望遠鏡追查宇宙高能微中子的源頭。從鑽穿兩千公尺深冰的艱鉅工程，到開啟多信使天文學並獲得諾貝爾物理學獎肯定，帶你走完這段跨越六十年的追光之旅。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382859"
+    },
+    {
+      "date": "2026-11-30",
+      "cat": "chem",
+      "t": "一種簡單的金屬隱藏著一種奇怪的新形式的磁性",
+      "x": "科學家在一種看似普通的金屬中發現了一種奇怪的磁性，這種金屬沒有整體磁化，但卻深刻地改變了電子的行為。這項突破為理解奇異量子材料和開發未來電子技術提供了一條有前途的新途徑。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
+      "orig": "A simple metal is hiding a strange new form of magnetism",
+      "origX": "Scientists have discovered a strange form of magnetism in an ordinary-looking metal that has no overall magnetization yet profoundly changes how electrons behave. The breakthrough offers a promising new path toward understanding exotic quantum materials and developing future electronic technologies."
     },
     {
       "date": "2026-11-27",
@@ -23,34 +51,6 @@
     },
     {
       "date": "2026-11-26",
-      "cat": "phys",
-      "t": "終於在南極冰層下發現了蹤跡！諾貝爾物理學獎頒給了他？【慢科學EP14】",
-      "x": "2017年9月，南極冰層下的「冰立方微中子天文台」在43秒內發出警報，引爆全球望遠鏡追查宇宙高能微中子的源頭。從鑽穿兩千公尺深冰的艱鉅工程，到開啟多信使天文學並獲得諾貝爾物理學獎肯定，帶你走完這段跨越六十年的追光之旅。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382859"
-    },
-    {
-      "date": "2026-11-29",
-      "cat": "chem",
-      "t": "愛因斯坦的相對論剛剛顛覆了化學的基本規則",
-      "x": "布朗大學的一項令人驚訝的發現正在挑戰化學教科書中最基本的解釋之一。研究人員發現了直接證據，表明愛因斯坦的相對論改變了重原子形成三鍵的方式，導致通常不同類型的化學鍵混合在一起。這項突破證實了幾十年前的預測，並表明傳統的化學規則並不適用",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm",
-      "orig": "Einstein’s relativity just upended a fundamental rule of chemistry",
-      "origX": "A surprising discovery at Brown University is challenging one of chemistry's most fundamental textbook explanations. Researchers found direct evidence that Einstein's theory of relativity changes how heavy atoms form triple bonds, causing normally distinct types of chemical bonds to blend together. The breakthrough confirms a decades-old prediction and suggests that traditional chemistry rules don't fully apply to heavy elements such as bismuth."
-    },
-    {
-      "date": "2026-11-27",
-      "cat": "bio",
-      "t": "大腦區域在言語中的神秘作用終於被破解",
-      "x": "韋尼克區以處理口語單字而聞名，但大腦記錄顯示，它也對相關的認知任務做出了至關重要的貢獻。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03800-x",
-      "orig": "Brain area’s mysterious role in speech decoded at last",
-      "origX": "Wernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task."
-    },
-    {
-      "date": "2026-11-26",
       "cat": "bio",
       "t": "這樣炸薯條超級好吃？科學家登上細胞內的小星球【泛科學NEWS EP73】",
       "x": "想吃外酥內軟又低油的薯條，加點微波就行？科學家打造微波油炸機破解吸油關鍵！本期科學新聞還帶你登上細胞內的溶小體，看臺灣團隊如何找到控制離子通道的「醣分子煞車」；並揭曉臺灣法律 AI 評測、遊蕩犬對原生食肉動物的影響，以及長期缺錢與大腦老化的關聯。",
@@ -58,14 +58,14 @@
       "url": "https://pansci.asia/archives/382684"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "cat": "phys",
-      "t": "哈佛大學的微型紫外線晶片可以幫助縮小量子電腦的尺寸",
-      "x": "哈佛大學領導的研究人員開發了一種微型裝置，透過有效地將紅光轉換為紫外線，產生的紫外線比以前的同類方法多 120 倍。這項突破可以解鎖更小的量子電腦、超精密原子鐘和緊湊的環境感測器。",
+      "t": "科學家將世界上最難回收的塑膠之一轉化為高性能潤滑油",
+      "x": "維吉尼亞理工大學的科學家發現瞭如何將世界上最難回收的塑膠之一轉化為高性能機油的寶貴成分。他們的創新工藝在短短三個小時內將廢棄的 PVC 轉化為有用的潤滑劑材料。這項突破可以將塑膠污染的主要來源轉變為寶貴的工業資源，同時使潤滑油生產",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-      "orig": "Harvard’s tiny UV light chip could help shrink quantum computers",
-      "origX": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors."
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "orig": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "origX": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable."
     },
     {
       "date": "2026-11-25",
