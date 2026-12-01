@@ -2,24 +2,60 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-11-30",
-      "cat": "phys",
-      "t": "科學家發現隱藏的光指紋，可以解鎖未來的量子技術",
-      "x": "科學家預測，獨特的光學指紋可以揭示隱藏在材料中的微小原子缺陷的身份和排列。這項突破可以幫助研究人員設計精確控制的量子光源，為先進通訊和感測技術開闢新的可能性。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-      "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
-      "origX": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies."
+      "date": "2026-12-01",
+      "cat": "bio",
+      "t": "表面退紅不等於痊癒！打破異位性皮膚炎擦藥迷思，新型生物製劑助你終結反覆搔癢",
+      "x": "異位性皮膚炎常因皮膚底層的「亞臨床發炎」未除而反覆發作。醫師呼籲應建立長期穩控觀念，透過新型生物製劑精準阻斷發炎路徑，即可有效終結劇烈搔癢，重拾穩定膚況。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382552"
     },
     {
-      "date": "2026-11-27",
-      "cat": "bio",
-      "t": "植物萃取的救命抗癌藥物",
-      "x": "在一項概念驗證研究中，科學家誘導一種與菸草相關的植物合成化療藥物紫杉醇。",
+      "date": "2026-12-01",
+      "cat": "phys",
+      "t": "這種阻止子彈的金屬泡沫可以使汽車變得更加安全",
+      "x": "輕質金屬泡棉可徹底改變汽車安全性，模擬顯示與傳統設計相比，碰撞嚴重程度可降低高達 94%。該材料可以在不增加重量的情況下更有效地吸收衝擊能量，還可以幫助保護電動車電池免受損壞和火災。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "orig": "This bullet-stopping metal foam could make cars dramatically safer",
+      "origX": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire."
+    },
+    {
+      "date": "2026-11-30",
+      "cat": "phys",
+      "t": "生物學家正在學習熱愛量子計算機。原因如下",
+      "x": "量子運算開始幫助生命科學的發展，甚至可能已經找到了它的殺手級應用。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03801-w",
-      "orig": "Life-saving cancer drug pumped out by a plant",
-      "origX": "In a proof-of-concept study, scientists have coaxed a tobacco-related plant to synthesize the chemotherapy drug paclitaxel."
+      "url": "https://www.nature.com/articles/d41586-026-03882-7",
+      "orig": "Biologists are learning to love quantum computers. Here’s why",
+      "origX": "Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application."
+    },
+    {
+      "date": "2026-11-30",
+      "cat": "bio",
+      "t": "車諾比核災後，電廠旁的狗基因不一樣了？牠們身上藏著熬過災難的秘密？【泛科學NEWS EP87】",
+      "x": "車諾比電廠旁的狗基因明顯分化，是天擇留下的痕跡嗎？本集精選六則最新研究：鹿林天文台助攻捕捉超亮超新星影分身、類澱粉蛋白幫精子運送 RNA、紫外光揭開三萬年壁畫秘密、微觀實驗取出液體暫存能量，以及彗星外送生命原料為何困難重重。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382950"
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "chem",
+      "t": "哈佛大學的微型紫外線晶片可以幫助縮小量子電腦的尺寸",
+      "x": "哈佛大學領導的研究人員開發了一種微型裝置，透過有效地將紅光轉換為紫外線，產生的紫外線比以前的同類方法多 120 倍。這項突破可以解鎖更小的量子電腦、超精密原子鐘和緊湊的環境感測器。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "orig": "Harvard’s tiny UV light chip could help shrink quantum computers",
+      "origX": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors."
+    },
+    {
+      "date": "2026-11-30",
+      "cat": "bio",
+      "t": "生物學「無限圖書館」的空白如何激發了法蘭西斯·阿諾德的獲獎作品",
+      "x": "對這位諾貝爾化學獎得主的生活和職業生涯的非傳統描述展示了文學思想如何推動生物學發現。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03883-6",
+      "orig": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+      "origX": "An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery."
     },
     {
       "date": "2026-11-26",
@@ -38,44 +74,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
       "orig": "A simple metal is hiding a strange new form of magnetism",
       "origX": "Scientists have discovered a strange form of magnetism in an ordinary-looking metal that has no overall magnetization yet profoundly changes how electrons behave. The breakthrough offers a promising new path toward understanding exotic quantum materials and developing future electronic technologies."
-    },
-    {
-      "date": "2026-11-27",
-      "cat": "bio",
-      "t": "音頻長讀：世界上最珍貴的大腦樣本——以及它們教給我們的關於人類的知識",
-      "x": "聆聽最近自然專題的音訊版本。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03900-8",
-      "orig": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
-      "origX": "Listen to an audio version of a recent Nature Feature."
-    },
-    {
-      "date": "2026-11-26",
-      "cat": "bio",
-      "t": "這樣炸薯條超級好吃？科學家登上細胞內的小星球【泛科學NEWS EP73】",
-      "x": "想吃外酥內軟又低油的薯條，加點微波就行？科學家打造微波油炸機破解吸油關鍵！本期科學新聞還帶你登上細胞內的溶小體，看臺灣團隊如何找到控制離子通道的「醣分子煞車」；並揭曉臺灣法律 AI 評測、遊蕩犬對原生食肉動物的影響，以及長期缺錢與大腦老化的關聯。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382684"
-    },
-    {
-      "date": "2026-11-29",
-      "cat": "phys",
-      "t": "科學家將世界上最難回收的塑膠之一轉化為高性能潤滑油",
-      "x": "維吉尼亞理工大學的科學家發現瞭如何將世界上最難回收的塑膠之一轉化為高性能機油的寶貴成分。他們的創新工藝在短短三個小時內將廢棄的 PVC 轉化為有用的潤滑劑材料。這項突破可以將塑膠污染的主要來源轉變為寶貴的工業資源，同時使潤滑油生產",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "orig": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "origX": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable."
-    },
-    {
-      "date": "2026-11-25",
-      "cat": "chem",
-      "t": "用於全鈣鈦礦串聯太陽能電池的原位氧化還原轉換分子",
-      "x": "全鈣鈦礦串聯太陽能電池 (TSC) 因其超越單結鈣鈦礦太陽能電池 (PSC) 效率極限的能力而受到關注1,2。然而，全鈣鈦礦TSC的效率和穩定性受到錫鉛（Sn-Pb）窄帶隙子電池中電洞傳輸層/鈣鈦礦界面化學不穩定性的限制，這會引入深陷阱態",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/s41586-026-11465-9",
-      "orig": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
-      "origX": "All-perovskite tandem solar cells (TSCs) are gaining prominence due to their ability to surpass the efficiency limit of single-junction perovskite solar cells (PSCs)1,2. However, the efficiency and stability of all-perovskite TSCs are limited by chemical instability at the hole transport layer/perovskite interface in the tin-lead (Sn-Pb) narrow-bandgap subcell, which introduces deep trap states from tin cations and promotes non-radiative recombination3-5. Here we incorporate a redox-converted molecule of p-aminobenzohydrazide (ABH) into poly(3,4-ethylenedioxythiophene):polystyrene sulfonate (PEDOT:PSS) that neutralizes PSS acidity, heals Sn4+ defects, and generates a dipole passivation effect upon oxidation. During the preparation of Sn-Pb perovskites, ABH suppresses interfacial oxidation by reducing Sn4+ defects and converts to p-aminobenzaldehyde (ABD), which suppresses photogenerated hole-induced Sn2+ oxidation, aligning energy levels for efficient hole extraction. The in situ redox-converted molecule stabilizes the buried interface during both device fabrication and operation, reduces non-radiative recombination and enhances stability. The resulting narrow-bandgap Sn-Pb PSC achieves a power conversion efficiency (PCE) of 25.4% (certified 25.2%) with an open-circuit voltage of 0.92 V and a fill factor of 83.4%. Integrated into monolithic all-perovskite TSCs, the device delivers a PCE of 31.1% (certified 30.8%) together with enhanced thermal (ISOS-D-2I, 85 °C) and operational stability (ISOS-L-1I) under inert conditions."
     }
   ]
 }
