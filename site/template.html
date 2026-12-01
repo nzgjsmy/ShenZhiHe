@@ -1232,6 +1232,14 @@ footer{max-width:1120px;margin:0 auto;padding:18px 20px 40px;color:var(--muted);
 .ppkey{font-size:17px;color:var(--accent)}
 .ppexpl{margin-top:9px;font-size:14px;line-height:1.7}
 .ppexpl .lab{display:inline-block;margin-bottom:3px}
+.ppsrc2{display:inline-block;margin:0 0 3px 5px;font-size:11.5px;color:var(--muted)}
+/* 「⚡ 快解」：MC 專用的捷徑／計數機做法，用便利貼黃區分於正規步驟 */
+.ppquick{margin-top:10px;padding:8px 11px;border-radius:8px;
+  background:#fff8e8;border:1px dashed #e2bd7d}
+.ppquick .lab{display:inline-block;margin-bottom:3px;font-size:12px;
+  color:#8a5a12;background:#fde8c3;border-radius:5px;padding:1px 6px}
+html[data-theme="dark"] .ppquick{background:#2c2617;border-color:#6b5320}
+html[data-theme="dark"] .ppquick .lab{background:#3d3116;color:#e8c07a}
 .ppnoex{color:#9ca3af;font-size:13.5px}
 
 /* ---------- DSE 真題：原卷圖 ---------- */
@@ -2272,6 +2280,10 @@ html[data-theme="dark"] .dse-duo .dse-cards{background:#25242c}
   padding:0 6px;white-space:nowrap;border-radius:2px;
   color:var(--hn-red);border:1px dashed var(--hn-red);background:rgba(194,91,63,.06)}
 html[data-theme="dark"] .kc-dse{background:rgba(224,137,110,.12)}
+/* 必背：內容取向（定義／分類／固定清單），實心琥珀籤，和紅虛線的「DSE 常考」分得開 */
+.kc-must{font-size:10px;font-weight:700;letter-spacing:.06em;line-height:1.7;
+  padding:0 6px;white-space:nowrap;border-radius:2px;
+  color:var(--on-accent);background:var(--amber);border:1px solid var(--amber)}
 /* 正面提問垂直居中：背面是長文，正面多是一兩行關鍵詞，靠上會留一大片空白 */
 .kc-q{margin:9px 0 0;flex:1;display:flex;align-items:center;
   font-family:var(--hn-serif);font-size:16.5px;line-height:1.55;
@@ -5757,8 +5769,14 @@ function ppCard(q){
       ? `<div class="ppopts">${opts.map(o=>`<button class="ppo" data-k="${esc(o.k)}" onclick="ppPick(this,'${esc(q.id)}','${esc(o.k)}')"><b>${esc(o.k)}</b><span>${esc(o.v)}</span></button>`).join('')}</div>`
       : `<div class="ppfig">此題選項為圖片，請對照原卷作答。</div>`);
   const isSample=(q.year==='PP'||q.year==='SP');
+  /* 題解來源徽章：notes＝依筆記整理；self＝本站自編（數學卷二全部是自編，
+     因為原卷只給答案表，沒有評卷參考）。 */
+  const srcBadge=q.explanation
+    ? (q.explSource==='notes'?'<span class="ppsrc2">依筆記整理</span>'
+      : (q.explSource==='self'?'<span class="ppsrc2">自編</span>':''))
+    : '';
   const ex=q.explanation
-    ? (q.explSource==='notes'?`<div class="ppsrc">依筆記整理</div>`:'')+mdLite(ppMarks(q.explanation))
+    ? mdLite(ppMarks(q.explanation))
     : (isSample
         ? '<span class="ppnoex">PP（練習卷）／SP（樣本試卷）的題解整理中，先對照筆記的相應課題溫習。</span>'
         : '<span class="ppnoex">原稿未附詳解，可對照筆記相應章節複習。</span>');
@@ -5776,14 +5794,15 @@ function ppCard(q){
     ${optImg}
     ${oh}
     <div class="ppbtns">
-      <button class="ppbtn" onclick="ppToggle(this)"><span class="ppbtn-t">答案與題解</span><span class="ppbtn-i">▾</span></button>
+      <button class="ppbtn" onclick="ppToggle(this)"><span class="ppbtn-t">答案與題解${q.quick?' ⚡':''}</span><span class="ppbtn-i">▾</span></button>
     </div>
     <div class="ppans">
       <div class="ppans-in">
       <div class="ppansrow"><span class="lab">正確答案</span><b class="ppkey">${q.answer||'—'}</b>
         <span class="lab">答對率</span><b>${q.pct>0?q.pct+'%':'—'}</b>
         <span class="lab">難度</span><b>${q.pct>0?ppLvl(q.pct):'—'}</b></div>
-      <div class="ppexpl"><span class="lab">題解</span><div class="md">${ex}</div></div>
+      <div class="ppexpl"><span class="lab">題解</span>${srcBadge}<div class="md">${ex}</div></div>
+      ${q.quick?`<div class="ppquick"><span class="lab">⚡ 快解</span><div class="md">${mdLite(ppMarks(q.quick))}</div></div>`:''}
       </div>
     </div>
   </div>`;
@@ -6294,6 +6313,7 @@ function viewLQ(){
 let KC_SCOPE='';
 let KC_HIDE=false;      // 只看未會（記憶體狀態，不寫 localStorage：重進頁面回到「全部」）
 let KC_DSE=false;       // 只看 DSE 常考
+let KC_MUST=false;      // 只看必背
 const KC_DBL_MS=420;
 function kcGroups(){ return (SUB&&SUB._cards&&SUB._cards.groups)||[]; }
 function kcTotal(){ return kcGroups().reduce((a,g)=>a+((g.cards||[]).length),0); }
@@ -6328,11 +6348,12 @@ function kcCardHTML(c,topic,marks){
   /* DSE 常考標記由 build.py 從 _cards_dse.json 掛上（dse:{tq,yrs}）。
      tooltip 顯示的是「該課題歷屆 MC 題數」——課題口徑的真實數字，不是卡片次數。 */
   const dse=!!c.dse;
+  const must=!!c.must;
   const dy=c.dse&&c.dse.yrs||[];
   const de=c.dse&&c.dse.extra||[];
   const dseTip=dse?`DSE 常考考點 · 此課題歷屆卷一共 ${c.dse.tq} 題`
       +(dy.length?`（${dy[0]}–${dy[dy.length-1]}${de.length?'＋'+de.join('／'):''}）`:'') : '';
-  return `<div class="kc${got?' bang':''}" data-id="${esc(c.id)}" data-dse="${dse?'1':'0'}" tabindex="0" role="button"
+  return `<div class="kc${got?' bang':''}" data-id="${esc(c.id)}" data-dse="${dse?'1':'0'}" data-must="${must?'1':'0'}" tabindex="0" role="button"
       aria-label="${esc(c.q)}" aria-pressed="${got?'true':'false'}"
       onclick="kcTap(this)" ondblclick="kcDbl(this)"
       onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();kcTap(this);}">
@@ -6340,6 +6361,7 @@ function kcCardHTML(c,topic,marks){
       <div class="kc-f">
         <div class="kc-top">
           <span class="kc-tag">${esc(kcTitle(topic))}</span>
+          ${must?`<span class="kc-must" title="必背：${esc(c.must)}">必背</span>`:''}
           ${dse?`<span class="kc-dse" title="${esc(dseTip)}">DSE 常考</span>`:''}
         </div>
         <div class="kc-q">${esc(c.q)}</div>
@@ -6462,7 +6484,9 @@ function kcApplyFilter(){
   const m=kcMarks();
   document.querySelectorAll('#app .kc').forEach(function(c){
     /* 兩個篩選是 AND 關係：只看未會（且未標記）＋ 只看 DSE 常考（且非常考）都要隱藏 */
-    const hide=(KC_HIDE&&m.has(c.dataset.id))||(KC_DSE&&c.dataset.dse!=='1');
+    const hide=(KC_HIDE&&m.has(c.dataset.id))
+      ||(KC_DSE&&c.dataset.dse!=='1')
+      ||(KC_MUST&&c.dataset.must!=='1');
     c.classList.toggle('kc-hide',hide);
   });
   document.querySelectorAll('#app .kc-group').forEach(function(g){
@@ -6484,6 +6508,13 @@ function kcSetDse(v){
   KC_DSE=(v===undefined)?!KC_DSE:!!v;
   const b=document.getElementById('kc-dse');
   if(b){ b.classList.toggle('on',KC_DSE); b.setAttribute('aria-pressed',KC_DSE?'true':'false'); }
+  kcApplyFilter();
+  kcRefreshCount();
+}
+function kcSetMust(v){
+  KC_MUST=(v===undefined)?!KC_MUST:!!v;
+  const b=document.getElementById('kc-must');
+  if(b){ b.classList.toggle('on',KC_MUST); b.setAttribute('aria-pressed',KC_MUST?'true':'false'); }
   kcApplyFilter();
   kcRefreshCount();
 }
@@ -6513,6 +6544,7 @@ function viewCards(){
   const pct=st.total?Math.round(st.marked*100/st.total):0;
   const nShown=shown.reduce((a,g)=>a+g.cards.length,0);
   const nDse=shown.reduce((a,g)=>a+g.cards.filter(c=>c.dse).length,0);
+  const nMust=shown.reduce((a,g)=>a+g.cards.filter(c=>c.must).length,0);
   const basis=(SUB&&SUB._cards&&SUB._cards.basis)||'';
   const chips=[`<button class="ppchip${scope?'':' on'}" onclick="kcSetScope('')">全部 <span>${total}</span></button>`]
     .concat(scopes.map(s=>`<button class="ppchip${KC_SCOPE===s.id?' on':''}" onclick="kcSetScope('${esc(s.id)}')">${esc(s.title)} <span>${s.n}</span></button>`)).join('');
@@ -6528,6 +6560,7 @@ function viewCards(){
     <div class="thead">${back}<h2>🃏 知識點小卡片</h2></div>
     <div class="tmeta">共 <b>${total}</b> 張卡、${gs.length} 個課題 —— 把同一課題裡相近的知識點收成一張卡的兩面。
       點卡片翻面看內容；按卡片上的「已會」勾選框（或在卡片上<b>雙擊</b>）標記，會蓋上印章（記錄在這台裝置）。
+      ${nMust?`<br>標有 <span class="kc-must" style="vertical-align:1px">必背</span> 的卡片，是這一課最核心、要能憑記憶寫出來的定義／分類／清單（游標可看理由）。`:''}
       ${nDse?`<br>標有 <span class="kc-dse" style="vertical-align:1px">DSE 常考</span> 的卡片，是依 ${esc(basis||'DSE 卷一歷屆題庫')} 的課題分佈與高頻考點整理（游標移上去可看該課題歷屆題數）。`:''}</div>
     <div class="kc-prog hn-prog">
       <div class="pbar"><i id="kc-bar" style="width:${pct}%;background:var(--green)"></i></div>
@@ -6537,12 +6570,14 @@ function viewCards(){
       </div>
     </div>
     <div class="ppchips">${chips}
+      ${nMust?`<button class="ppchip${KC_MUST?' on':''}" id="kc-must" aria-pressed="${KC_MUST?'true':'false'}"
+        onclick="kcSetMust()">★ 必背 <span>${nMust}</span></button>`:''}
       ${nDse?`<button class="ppchip${KC_DSE?' on':''}" id="kc-dse" aria-pressed="${KC_DSE?'true':'false'}"
         onclick="kcSetDse()">★ DSE 常考 <span>${nDse}</span></button>`:''}
       <button class="ppchip kconly${KC_HIDE?' on':''}" id="kc-hide" aria-pressed="${KC_HIDE?'true':'false'}"
         onclick="kcSetHide()">✓ 只看未會 <span>0</span></button>
     </div>
-    <div class="tmeta" style="margin:2px 0 0">目前顯示 <b id="kc-shown">${nShown}</b> 張${nDse?` · 其中 DSE 常考 <b>${nDse}</b> 張`:''}</div>
+    <div class="tmeta" style="margin:2px 0 0">目前顯示 <b id="kc-shown">${nShown}</b> 張${nMust?` · 必背 <b>${nMust}</b> 張`:''}${nDse?` · DSE 常考 <b>${nDse}</b> 張`:''}</div>
     ${groups||'<div class="emptybox"><p>此篩選下沒有卡片。</p></div>'}
     <div class="emptybox kc-empty" id="kc-empty" hidden>
       <p>這範圍的卡片都標成「已會」了 🎉　切換上面的範圍，或關掉「只看未會」即可再看。</p></div>

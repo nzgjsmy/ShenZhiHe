@@ -132,6 +132,24 @@ def main():
                   bool(dse_cards) and not dse_bad,
                   "；".join(dse_bad[:3]) if dse_bad else "")
 
+            # 「必背」標記：每張都要有 why（tooltip 用），沒有理由的必背等於沒依據。
+            must_cards = [c for g in groups for c in (g.get("cards") or []) if c.get("must")]
+            if must_cards:
+                must_bad = [c.get("id") for c in must_cards if not str(c.get("must")).strip()]
+                check("%s._cards 必背標記（%d 張）" % (sid, len(must_cards)),
+                      not must_bad, "；".join(must_bad[:3]) if must_bad else "")
+
+        # 數學卷二：2025 全卷已補「思路／步驟＋⚡快解」，逐題都該有，缺一題就是漏寫。
+        msub = next((s for s in payload.get("subjects", []) if s.get("id") == "math"), None)
+        mpp = (msub or {}).get("_pastpaper") or {}
+        m25 = [q for q in ((mpp.get("years") or {}).get("2025") or []) if isinstance(q, dict)]
+        n_ex = sum(1 for q in m25 if q.get("explanation"))
+        n_qk = sum(1 for q in m25 if q.get("quick"))
+        check("math 2025 題解＋快解（%d/%d）" % (n_ex, len(m25)),
+              len(m25) > 0 and n_ex == n_qk == len(m25),
+              "" if n_ex == n_qk == len(m25)
+              else "題解 %d、快解 %d、總題數 %d" % (n_ex, n_qk, len(m25)))
+
         site = payload.get("site") or {}
         check("site.copyright 存在", bool(site.get("copyright")),
               "" if site.get("copyright") else "页脚「版權與免責聲明」会空")

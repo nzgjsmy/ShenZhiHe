@@ -303,6 +303,28 @@ def load_subject(sid):
             else:
                 print("  warning: %s/_cards_dse.json 格式不對（需為 {cards:[…]}），已跳過" % sid)
 
+    # 「必背」標記（_cards_must.json）：內容取向 —— 定義、分類、公式、固定清單，
+    # 與 DSE 常考（題庫頻率）互補。why 會當 tooltip，說明「為何必背」。
+    if cards:
+        must_path = os.path.join(sdir, "_cards_must.json")
+        if os.path.exists(must_path):
+            mm = load(must_path, None)
+            items = (mm or {}).get("items") if isinstance(mm, dict) else None
+            if isinstance(items, list):
+                why = {}
+                for it in items:
+                    if isinstance(it, dict) and it.get("id"):
+                        why[it["id"]] = it.get("why") or ""
+                hit = 0
+                for g in cards["groups"]:
+                    for c in g["cards"]:
+                        if c.get("id") in why:
+                            c["must"] = why[c["id"]]
+                            hit += 1
+                print("  note: %s 標記必背 %d 張（清單 %d）" % (sid, hit, len(why)))
+            else:
+                print("  warning: %s/_cards_must.json 格式不對（需為 {items:[{id,why}]}），已跳過" % sid)
+
     # 額外資訊：extras/<科目>/*.json（元素週期表、速查表…），依 order 排序
     extras = []
     edir = os.path.join(EXTRAS, sid)
