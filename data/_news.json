@@ -2,6 +2,26 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-02",
+      "cat": "phys",
+      "t": "科學家發現隱藏的光指紋，可以解鎖未來的量子技術",
+      "x": "科學家預測，獨特的光學指紋可以揭示隱藏在材料中的微小原子缺陷的身份和排列。這項突破可以幫助研究人員設計精確控制的量子光源，為先進通訊和感測技術開闢新的可能性。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "origX": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies."
+    },
+    {
+      "date": "2026-12-02",
+      "cat": "phys",
+      "t": "反向衝擊波顛覆了氣體物理學",
+      "x": "在傳統的壓縮衝擊波中，氣體壓力突然增加。首次觀察到相反的效應－稀疏衝擊波。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03616-9",
+      "orig": "Inverted shock waves turn gas physics upside down",
+      "origX": "In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time."
+    },
+    {
       "date": "2026-12-01",
       "cat": "bio",
       "t": "表面退紅不等於痊癒！打破異位性皮膚炎擦藥迷思，新型生物製劑助你終結反覆搔癢",
@@ -10,24 +30,24 @@
       "url": "https://pansci.asia/archives/382552"
     },
     {
-      "date": "2026-12-01",
-      "cat": "phys",
-      "t": "這種阻止子彈的金屬泡沫可以使汽車變得更加安全",
-      "x": "輕質金屬泡棉可徹底改變汽車安全性，模擬顯示與傳統設計相比，碰撞嚴重程度可降低高達 94%。該材料可以在不增加重量的情況下更有效地吸收衝擊能量，還可以幫助保護電動車電池免受損壞和火災。",
+      "date": "2026-12-02",
+      "cat": "chem",
+      "t": "愛因斯坦的相對論剛剛顛覆了化學的基本規則",
+      "x": "布朗大學的一項令人驚訝的發現正在挑戰化學教科書中最基本的解釋之一。研究人員發現了直接證據，表明愛因斯坦的相對論改變了重原子形成三鍵的方式，導致通常不同類型的化學鍵混合在一起。這項突破證實了幾十年前的預測，並表明傳統的化學規則並不適用",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-      "orig": "This bullet-stopping metal foam could make cars dramatically safer",
-      "origX": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire."
+      "url": "https://www.sciencedaily.com/releases/2026/11/261120075602.htm",
+      "orig": "Einstein’s relativity just upended a fundamental rule of chemistry",
+      "origX": "A surprising discovery at Brown University is challenging one of chemistry's most fundamental textbook explanations. Researchers found direct evidence that Einstein's theory of relativity changes how heavy atoms form triple bonds, causing normally distinct types of chemical bonds to blend together. The breakthrough confirms a decades-old prediction and suggests that traditional chemistry rules don't fully apply to heavy elements such as bismuth."
     },
     {
-      "date": "2026-11-30",
-      "cat": "phys",
-      "t": "生物學家正在學習熱愛量子計算機。原因如下",
-      "x": "量子運算開始幫助生命科學的發展，甚至可能已經找到了它的殺手級應用。",
+      "date": "2026-12-02",
+      "cat": "bio",
+      "t": "冰河時期的法國見證了各種人口湧入",
+      "x": "古代 DNA 數據表明，在最後一個冰河時期期間和之後，有幾個群體獨立地從南歐遷移到該地區。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03882-7",
-      "orig": "Biologists are learning to love quantum computers. Here’s why",
-      "origX": "Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application."
+      "url": "https://www.nature.com/articles/d41586-026-03289-4",
+      "orig": "Ice-age France witnessed various population influxes",
+      "origX": "Ancient-DNA data indicate several groups moved to the region from Southern Europe independently during and after the last ice age."
     },
     {
       "date": "2026-11-30",
@@ -39,41 +59,13 @@
     },
     {
       "date": "2026-12-01",
-      "cat": "chem",
-      "t": "哈佛大學的微型紫外線晶片可以幫助縮小量子電腦的尺寸",
-      "x": "哈佛大學領導的研究人員開發了一種微型裝置，透過有效地將紅光轉換為紫外線，產生的紫外線比以前的同類方法多 120 倍。這項突破可以解鎖更小的量子電腦、超精密原子鐘和緊湊的環境感測器。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-      "orig": "Harvard’s tiny UV light chip could help shrink quantum computers",
-      "origX": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors."
-    },
-    {
-      "date": "2026-11-30",
-      "cat": "bio",
-      "t": "生物學「無限圖書館」的空白如何激發了法蘭西斯·阿諾德的獲獎作品",
-      "x": "對這位諾貝爾化學獎得主的生活和職業生涯的非傳統描述展示了文學思想如何推動生物學發現。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03883-6",
-      "orig": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-      "origX": "An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery."
-    },
-    {
-      "date": "2026-11-26",
       "cat": "phys",
-      "t": "終於在南極冰層下發現了蹤跡！諾貝爾物理學獎頒給了他？【慢科學EP14】",
-      "x": "2017年9月，南極冰層下的「冰立方微中子天文台」在43秒內發出警報，引爆全球望遠鏡追查宇宙高能微中子的源頭。從鑽穿兩千公尺深冰的艱鉅工程，到開啟多信使天文學並獲得諾貝爾物理學獎肯定，帶你走完這段跨越六十年的追光之旅。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382859"
-    },
-    {
-      "date": "2026-11-30",
-      "cat": "chem",
-      "t": "一種簡單的金屬隱藏著一種奇怪的新形式的磁性",
-      "x": "科學家在一種看似普通的金屬中發現了一種奇怪的磁性，這種金屬沒有整體磁化，但卻深刻地改變了電子的行為。這項突破為理解奇異量子材料和開發未來電子技術提供了一條有前途的新途徑。",
+      "t": "這種阻止子彈的金屬泡沫可以使汽車變得更加安全",
+      "x": "輕質金屬泡棉可徹底改變汽車安全性，模擬顯示與傳統設計相比，碰撞嚴重程度可降低高達 94%。該材料可以在不增加重量的情況下更有效地吸收衝擊能量，還可以幫助保護電動車電池免受損壞和火災。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
-      "orig": "A simple metal is hiding a strange new form of magnetism",
-      "origX": "Scientists have discovered a strange form of magnetism in an ordinary-looking metal that has no overall magnetization yet profoundly changes how electrons behave. The breakthrough offers a promising new path toward understanding exotic quantum materials and developing future electronic technologies."
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "orig": "This bullet-stopping metal foam could make cars dramatically safer",
+      "origX": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire."
     }
   ]
 }
