@@ -26,3 +26,23 @@
 - `python scripts/verify_build.py`：18/18 通過。
 - `python scripts/guard_data.py`：0 題改動，題庫守門員通過。
 - `NO_WIPE=1 python site/prep_ghpages.py`：img/ 2570 張，PWA 資源 10 個。
+
+## V0.26.1.2 · 2015 Q11／Q12／Q15 只保留圖本身
+
+### 問題
+用戶要求：Q11／Q12 只要共用的實驗裝置圖；Q15 只要胸腔在呼吸階段 P／Q 的示意圖。
+原圖 `f11.webp`／`f12.webp` 都混入 Q11／Q12 題幹與選項；`f15.webp` 混入題幹與選項。
+
+### 修法
+- 同樣不碰 `_pastpaper.json`；只改 3 個 WebP：
+  - `site/img/pp/2015/f11.webp` = `site/img/pp/2015/f12.webp`：原卷 PDF 第 4 頁的共用實驗裝置圖，含「裝置 A／B、漏斗、塞子、玻璃瓶、盆栽、吸收二氧化碳的化學品、阻隔光線的盒」標註，2000×980。
+  - `site/img/pp/2015/f15.webp`：原卷 PDF 第 5 頁的胸腔 P／Q 兩階段圖，含「肋、肺、橫膈膜」標註，1725×950。
+- 兩題共用圖各自存一份，不改 `img` 指向。
+
+### 版本
+用戶裁定 **V0.26.1.2**：延續 V0.26.1.x 題圖糾錯線。
+
+### 驗證
+- `python site/build.py`：18 項全綠，站名 V0.26.1.2。
+- `python scripts/verify_build.py`：18/18。
+- `python scripts/guard_data.py`：0 題改動。
