@@ -2,6 +2,62 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-05",
+      "cat": "phys",
+      "t": "牛津大學科學家發現了一種打破太陽能基本規則的材料",
+      "x": "科學家發現了一種不尋常的半導體，它能強烈吸收陽光，同時與具有類似光吸收能力的傳統材料相比，電荷損失率降低約 75%。這項突破挑戰了太陽能的根本限制，並可能解鎖新一代更有效率的太陽能板。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "orig": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "origX": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels."
+    },
+    {
+      "date": "2026-12-04",
+      "cat": "bio",
+      "t": "「令人興奮的時代」：心臟衰竭的幹細胞治療顯示出希望",
+      "x": "為受損心臟開發工程組織的競賽正在升溫。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03930-2",
+      "orig": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "origX": "Race to develop engineered tissue for damaged hearts heats up."
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "bio",
+      "t": "白血球飆高竟是血癌？口服TKI標靶讓「慢性骨髓性白血病」變慢性病，醫師教你破解腹瀉副作用",
+      "x": "慢性骨髓性白血病常於健檢時因白血球異常確診。透過口服TKI標靶藥物，已能如慢性病般長期控制。醫師提醒，出現腹瀉等副作用切勿自行停藥，應配合醫療團隊處置以維持生活品質。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382547"
+    },
+    {
+      "date": "2026-12-05",
+      "cat": "chem",
+      "t": "科學家可能終於解開了長達 50 年的氮之謎",
+      "x": "研究人員發現了令人信服的證據，可以解決有關固體氮晶體結構的數十年之久的謎團。這項發現支持了長期以來的理論預測，並為極端條件下物質的驚人行為提供了新的線索。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "orig": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "origX": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions."
+    },
+    {
+      "date": "2026-12-03",
+      "cat": "chem",
+      "t": "烷基吡啶的光化學異構化",
+      "x": "吡啶中的取代模式通常是在雜芳烴組裝過程中或透過預先存在的底物的官能化來建立的。 1-6 將結構吡啶異構體直接轉化為另一種異構體在很大程度上仍未被探索，因為它需要獲得能夠以定向方式重組芳香骨架的反應性中間體。 7,8 在這裡我們展示",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/s41586-026-11500-9",
+      "orig": "Photochemical isomerization of alkyl pyridines",
+      "origX": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic framework in a directional manner.7,8 Here we show that protonated alkyl pyridines undergo photochemical ring contraction to bicyclic aziridinium ions9,10 that rearrange before returning to a different pyridinium isomer. This sequence enables positional isomerization through directional movement of the ring nitrogen relative to the carbon substituents. Experimental and computational studies support a mechanism in which strained bicyclic cations interconvert through aza-benzvalenium intermediates, with product formation governed by differential cycloreversion barriers. The reaction displays strong selectivity for substrates bearing sterically differentiated alkyl groups at the 3,5-positions, preferentially relocating the smaller substituent adjacent to the nitrogen atom. These findings reveal complementary excited- and ground-state pyridinium reactivity and provide a strategy for constitutional reorganization within the pyridine framework, enabling access to isomeric substitution patterns that are difficult to obtain by conventional synthetic approaches."
+    },
+    {
+      "date": "2026-12-01",
+      "cat": "bio",
+      "t": "表面退紅不等於痊癒！打破異位性皮膚炎擦藥迷思，新型生物製劑助你終結反覆搔癢",
+      "x": "異位性皮膚炎常因皮膚底層的「亞臨床發炎」未除而反覆發作。醫師呼籲應建立長期穩控觀念，透過新型生物製劑精準阻斷發炎路徑，即可有效終結劇烈搔癢，重拾穩定膚況。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382552"
+    },
+    {
       "date": "2026-12-04",
       "cat": "phys",
       "t": "這種阻止子彈的金屬泡沫可以使汽車變得更加安全",
@@ -20,62 +76,6 @@
       "url": "https://www.nature.com/articles/d41586-026-03893-4",
       "orig": "Jon Clardy obituary: virtuosic detective of natural molecules",
       "origX": "He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology."
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "bio",
-      "t": "白血球飆高竟是血癌？口服TKI標靶讓「慢性骨髓性白血病」變慢性病，醫師教你破解腹瀉副作用",
-      "x": "慢性骨髓性白血病常於健檢時因白血球異常確診。透過口服TKI標靶藥物，已能如慢性病般長期控制。醫師提醒，出現腹瀉等副作用切勿自行停藥，應配合醫療團隊處置以維持生活品質。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382547"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "chem",
-      "t": "哈佛大學的微型紫外線晶片可以幫助縮小量子電腦的尺寸",
-      "x": "哈佛大學領導的研究人員開發了一種微型裝置，透過有效地將紅光轉換為紫外線，產生的紫外線比以前的同類方法多 120 倍。這項突破可以解鎖更小的量子電腦、超精密原子鐘和緊湊的環境感測器。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-      "orig": "Harvard’s tiny UV light chip could help shrink quantum computers",
-      "origX": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors."
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "phys",
-      "t": "網路安全需要緊急「後量子」升級—你需要知道什麼",
-      "x": "研究人員花了數十年的時間來應對量子威脅。現在，政府和科技公司正在敦促向後量子密碼學遷移。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03971-7",
-      "orig": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
-      "origX": "Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography."
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "bio",
-      "t": "表面退紅不等於痊癒！打破異位性皮膚炎擦藥迷思，新型生物製劑助你終結反覆搔癢",
-      "x": "異位性皮膚炎常因皮膚底層的「亞臨床發炎」未除而反覆發作。醫師呼籲應建立長期穩控觀念，透過新型生物製劑精準阻斷發炎路徑，即可有效終結劇烈搔癢，重拾穩定膚況。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382552"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "bio",
-      "t": "老鷹獵殺人類大小的狒狒可能會改寫我們的演化故事",
-      "x": "研究人員發現，老鷹捕食的成年狒狒體型足以與我們的一些早期人類祖先相媲美，這推翻了長期以來關於靈長類掠食者的假設。研究結果表明，來自上方的致命威脅可能有助於塑造人類合作和交流的演變。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-      "orig": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-      "origX": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication."
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "chem",
-      "t": "一種有助於預防常見乳腺腫瘤的藥物",
-      "x": "化合物giredestrant會破壞雌激素受體，消除乳癌生長的一個驅動因素。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03902-6",
-      "orig": "A drug to help keep common breast tumours at bay",
-      "origX": "The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth."
     }
   ]
 }
