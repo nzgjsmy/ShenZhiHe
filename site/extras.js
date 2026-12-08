@@ -103,7 +103,7 @@ function akToggle(y,n,btn){
       : (q.explSource==="self"?'<span class="ppsrc2">自編</span>':''))
     : '';
   var ex=q&&q.explanation
-    ? mdLite(ppMarks(q.explanation))
+    ? mdLite(ppSentences(ppMarks(q.explanation)))
     : '<span class="ppnoex">'+(y==="PP"||y==="SP"?'PP（練習卷）／SP（樣本試卷）的題解整理中，先對照筆記的相應課題溫習。':'原稿未附詳解，可對照筆記相應章節複習。')+'</span>';
   var pct=q&&q.pct>0?(' · 答對率 '+q.pct+'% '+ppLvl(q.pct)):'';
   box.innerHTML='<div class="akdh"><b>'+esc(ppYearLab?ppYearLab(y):y)+' 第 '+key+' 題</b>'

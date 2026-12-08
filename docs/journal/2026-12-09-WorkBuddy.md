@@ -84,3 +84,14 @@
 - `site/extras.js`：移除內聯 `display:none`，改由 `.open` class 控制；新增 `akOpen()`／`akClose()`：展開時先量 `scrollHeight` 再從 0 過渡到實際高度，動畫結束（`transitionend`）後設 `max-height:none`，避免題解內圖片 Load 完被裁切；收起時先固定目前高度再回到 0。
 - 用戶裁定版本 **V0.26.2.3**（沿用 V0.26.2.x 小修線）。
 - 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動、`node --check` 主腳本通過。
+- 提交：source `d958f96`、部署 `74f8525`。線上 `SW_VERSION = V0.26.2.3-bb22c7e7`，動畫樣式與 `akOpen`／`akClose` 已生效。
+
+## V0.26.2.4 — 題解逐句隔行（全科統一準則）
+
+- 用戶要求：化學、生物題解每一句隔行顯示，日後物理也比照。
+- `site/template.html`：新增 `ppSentences()`——把同行內以 `。！？` 結尾的句子拆成獨立段落（`\n\n` → `mdLite` 的 `<p>`）；用 `fence` 狀態跳過程式碼圍欄，表格／清單／標題／引用／圖片／HTML table 行原樣保留；同時處理誤存的字面 `\n`。
+- 渲染鏈統一為 `mdLite(ppSentences(ppMarks(q.explanation)))`：真題頁題解（template.html）與答案表展開題解（extras.js `akToggle`）兩處都改，日後物理只要走同一函式即自動生效。
+- **未改任何題庫資料**：化學 575 條、生物 467 條題解即時受惠，`guard_data.py` 保持 0 改動。
+- 準則寫入 `SHARED-MEMORY.md` §9.1（適用化物生，日後 phys 比照）與 §9.2（新寫題解按句斷行）。
+- 用戶裁定版本 **V0.26.2.4**（沿用 V0.26.2.x 小修線）。
+- 驗證：`build.py` 18 項全綠、`guard_data.py` 0 改動、`node --check` 通過；node 實測化學 Q1 拆成 4 段、表格行不受影響。

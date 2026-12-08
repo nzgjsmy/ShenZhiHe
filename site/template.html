@@ -5744,6 +5744,24 @@ function ppMarks(src){
     return t.replace(re,(m,pre,mark)=>(pre?pre.trim():'')+'\n\n'+mark+' ').trim();
   }).join('\n');
 }
+/* 題解逐句隔行：同一行內的多個句子（。！？結尾）拆成獨立段落，手機上一句一行。
+   全站統一在此處理，化學／生物／日後物理的題解資料不必逐條改寫。
+   ⚠️ 表格／清單／標題／引用／圖片／HTML 表格／程式碼圍欄內的行整行跳過，
+      否則會把已有結構切碎（Code fence 用 state 追蹤）。 */
+function ppSentences(src){
+  var s=String(src||'');
+  if(s.indexOf('\\n')>=0) s=s.replace(/\\n/g,'\n');
+  var fence=false;
+  return s.split(/\r?\n/).map(function(line){
+    var t=line.trim();
+    if(/^```/.test(t)){ fence=!fence; return line; }
+    if(fence) return line;
+    if(!t) return line;
+    if(/^(\||[-*]\s|\d+[.)]\s|#{1,4}\s|>|!\[|<table|<)/.test(t)) return line;
+    if(!/[。！？]/.test(t)) return line;
+    return t.replace(/([。！？]+)(?=\s*\S)/g,'$1\n\n');
+  }).join('\n');
+}
 /* 課題編號：**每科用自己的原始編號**，不要一律套生物那套 Ch NN。
      化學筆記檔名 → "1A 化學筆記～～地球 Teacher.pdf"  → 1A／1B／1C／2A／2B／3A…
      生物筆記檔名 → "Ch07 人體的氣體交換.pdf"          → Ch07
@@ -5793,7 +5811,7 @@ function ppCard(q){
       : (q.explSource==='self'?'<span class="ppsrc2">自編</span>':''))
     : '';
   const ex=q.explanation
-    ? mdLite(ppMarks(q.explanation))
+    ? mdLite(ppSentences(ppMarks(q.explanation)))
     : (isSample
         ? '<span class="ppnoex">PP（練習卷）／SP（樣本試卷）的題解整理中，先對照筆記的相應課題溫習。</span>'
         : '<span class="ppnoex">原稿未附詳解，可對照筆記相應章節複習。</span>');
