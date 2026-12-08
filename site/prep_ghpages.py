@@ -420,23 +420,27 @@ def copy_extra_files():
 
     這些檔案由 extras.js 的 viewFiles() 透過相對路徑 files/<name> 存取。
     """
-    src_dir = os.path.join(os.path.dirname(SITE), "extras", "bio")
-    if not os.path.isdir(src_dir):
-        print("  note: extras/bio/ 不存在，略過補充檔案複製")
+    extras_dir = os.path.join(os.path.dirname(SITE), "extras")
+    if not os.path.isdir(extras_dir):
+        print("  note: extras/ 不存在，略過補充檔案複製")
         return 0
     dst_dir = os.path.join(OUT, "files")
     if not os.path.isdir(dst_dir):
         os.makedirs(dst_dir)
     copied = 0
-    for n in sorted(os.listdir(src_dir)):
-        if not n.endswith((".html", ".xlsx", ".pdf", ".zip")):
+    for sid in sorted(os.listdir(extras_dir)):
+        src_dir = os.path.join(extras_dir, sid)
+        if not os.path.isdir(src_dir):
             continue
-        ap = os.path.join(src_dir, n)
-        if not os.path.isfile(ap):
-            continue
-        shutil.copy2(ap, os.path.join(dst_dir, n))
-        copied += 1
-        print("  複製補充檔案：files/%s" % n)
+        for n in sorted(os.listdir(src_dir)):
+            if not n.endswith((".html", ".xlsx", ".pdf", ".zip")):
+                continue
+            ap = os.path.join(src_dir, n)
+            if not os.path.isfile(ap):
+                continue
+            shutil.copy2(ap, os.path.join(dst_dir, n))
+            copied += 1
+            print("  複製補充檔案：files/%s" % n)
     print("  補充檔案：files/ %d 個" % copied)
     return copied
 

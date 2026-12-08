@@ -1289,6 +1289,7 @@ html[data-theme="dark"] .ppquick .lab{background:#3d3116;color:#e8c07a}
 .ppcell.vh{background:#fee2e2;color:#7f1d1d;border-color:#f87171}
 .ppcell.gap{background:transparent;border-style:dashed;color:var(--muted);cursor:default;opacity:.55;font-weight:400}
 .ppcell.gap:hover{transform:none;border-color:var(--line);box-shadow:none}
+.ppcell[data-show="ans"]{font-size:15px;letter-spacing:.4px}
 .ppybody{margin-top:12px}
 .ppybody .pplist{margin-top:0}
 .ppyindex{margin:0 0 10px}
@@ -5699,6 +5700,7 @@ function retryWrong(ids){
 /* 頂部話題篩選 → 只顯示該話題題目；ABCD 可點，答錯自動進錯題本；題解預設收起。 */
 let PP_TOPIC = '';                 // '' = 全部話題
 let PP_ALL_BY_YEAR = {};           // 按年份的原始題目，供「按年份」視圖按需展開
+let PP_ANS_MODE = false;           // 按年份題號格：點一下在題號／答案之間切換，不跳題
 function ppLvl(p){return p>=80?'容易':(p>=60?'中等':(p>=40?'偏難':'極難'));}
 function ppCls(p){return p>=80?'e':(p>=60?'m':(p>=40?'h':'vh'));}
 /* 有些科目的真題不用「章號」分類（數學卷二只有甲部／乙部），
@@ -6663,7 +6665,7 @@ function viewPastPaper(){
       }
       const cls=q.pct>0?ppCls(q.pct):'';
       const ttl=q.pct>0?`答對率 ${q.pct}% · ${ppLvl(q.pct)}`:'無官方得分率';
-      cells+=`<button class="ppcell ${cls}" title="第 ${i} 題 · ${esc(ppTopicName(q.topic))} · ${ttl}" onclick="ppOpenYearQ('${esc(y)}',${i})">${i}</button>`;
+      cells+=`<button class="ppcell ${cls}" data-year="${esc(y)}" data-q="${i}" data-ans="${esc(q.answer||'')}" data-show="num" title="第 ${i} 題 · ${esc(ppTopicName(q.topic))} · ${ttl} · 答案 ${esc(q.answer||'–')}" onclick="ppCellClick(this)">${i}</button>`;
     }
     const segs=rated.length
       ? [['e','容易'],['m','中等'],['h','偏難'],['vh','極難']]
@@ -6690,6 +6692,7 @@ function viewPastPaper(){
     <div class="quick" style="margin:10px 0 4px">
       <button onclick="showPPView('bytopic')">🏷️ 按話題</button>
       <button onclick="showPPView('byyear')">📅 按年份</button>
+      ${SUB&&SUB.id==='chem'?`<button id="pp-ansmode" class="${PP_ANS_MODE?'on':''}" onclick="ppToggleAnsMode()">${PP_ANS_MODE?'👁 答案模式：開':'👁 答案模式'}</button>`:''}
       ${SUB&&(SUB._lq||SUB._lq_p1)?'<button onclick="go(\'#/lq\')">📖 長題目</button>':''}
       ${extraById('answerkey')?'<button onclick="go(\'#/extras/answerkey\')">🔑 答案表</button>':''}
     </div>
@@ -6703,6 +6706,35 @@ function showPPView(v){
   if(!t||!y)return;
   t.style.display=(v==='bytopic')?'block':'none';
   y.style.display=(v==='byyear')?'block':'none';
+}
+/* 答案模式：只影響「按年份」的題號格。開：點格切換題號↔ABCD；關：點格跳到該題。 */
+function ppToggleAnsMode(){
+  PP_ANS_MODE=!PP_ANS_MODE;
+  document.querySelectorAll('.ppcell[data-ans]').forEach(function(el){
+    const n=el.dataset.q, a=el.dataset.ans||'–';
+    el.dataset.show=PP_ANS_MODE?'ans':'num';
+    el.textContent=PP_ANS_MODE?a:n;
+    el.title=PP_ANS_MODE
+      ? `第 ${n} 題 · 答案 ${a} · 再點一下還原題號`
+      : `第 ${n} 題 · 答案 ${a} · 點格跳到該題`;
+  });
+  const btn=document.getElementById('pp-ansmode');
+  if(btn){
+    btn.classList.toggle('on',PP_ANS_MODE);
+    btn.textContent=PP_ANS_MODE?'👁 答案模式：開':'👁 答案模式';
+  }
+}
+function ppCellClick(el){
+  if(!el)return;
+  if(PP_ANS_MODE){
+    const toAns=el.dataset.show!=='ans';
+    const n=el.dataset.q, a=el.dataset.ans||'–';
+    el.dataset.show=toAns?'ans':'num';
+    el.textContent=toAns?a:n;
+    el.title=toAns?`第 ${n} 題 · 答案 ${a} · 再點一下還原題號`:`第 ${n} 題 · 答案 ${a} · 點格跳到該題`;
+    return;
+  }
+  ppOpenYearQ(el.dataset.year, +el.dataset.q);
 }
 /* 按年份：展開／收起該年份的完整題卡（第一次展開才渲染，避免一次 467 張卡） */
 function ppToggleYear(y){

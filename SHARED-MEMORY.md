@@ -52,7 +52,7 @@
 
 | 项目 | 值 |
 |---|---|
-| 站点版本 | V0.26.1.3 |
+| 站点版本 | V0.26.2 |
 | **數學真題（卷二 MC）** | **14 個年份 630 題全齊**（2012–2025，缺 PP 練習卷卷二——素材本身沒有），`data/math/_pastpaper.json`（191 KB）。數學 P2 幾乎全是掃描件（只有 2015 有文字層）、分式與圖形密集，**逐題轉文字必然失真**，所以走「原卷題圖」路線：`qImg` 指向 `site/img/pp/math/<年>/qNN.webp`（630 張，每題一張），前端只給 A/B/C/D 字母按鈕，答案與答對率照樣可對。課題用 `ma1`（甲部 Q1–30）／`ma2`（乙部 Q31–45），由 `PP_TOPIC_EXTRA` 給名稱，`ppChTag` 對它們回空字串（否則會顯示成 Ch01）。✅ **2026-11-28 已全數補齊**（2012／2015／2018／2021／2022）：關鍵是題號偵測要多檔條帶寬度重試、左邊距用行首眾數、相鄰題號跳躍上限 3、第 1 題可用「2 題上方行首貼邊那一行」反推；2018 這種四周帶黑色掃描邊框的 PDF 要先 `MATHPP_TRIM=0.015` 裁邊框。**2024 是特例**：官方 `2024 MS+CP.pdf` 只有卷一評卷參考，卷二答案表由用戶 2026-11-27 提供截圖補入；該年原卷解像度是其他年份的 1.8 倍（1096×1548 pt），200dpi 整頁 OCR 會把「1.」當噪聲丟掉，要指定左邊界條帶才有 1–3 題：`MATHPP_STRIP="230,420" python scripts/pastpaper/math_p2_build.py 2024`。答案表 14 年 630 題另存於 `_pastpaper.json` 的 `answers` 欄。 |
 | **數學答案表（額外資訊）** | `extras/math/answerkey.json`（type=`answerkey`）→ `viewAnswerKey()` 讀 `SUB._pastpaper.answers`，按年份＋題號排列、按答對率四級上色（≥80 綠／60–79 黃／40–59 橙／<40 紅），點格可跳到該題。**沒有另存一份資料**，避免與題庫不同步；題庫未收錄的年份標「題庫整理中」，點格會提示不跳空白頁。 |
 | **化學筆記** | **14 個課題 · 194 章 · 738 知識點**。原有 12 份教師版講義（1A–4B、6、8），2026-11-21 新增 **2C 微觀世界 II**（`data/chem/2c.json`，13 章 54 點）與 **5 化學世界中的規律**（`data/chem/5.json`，11 章 31 點）——這兩份沒有教師版講義，是依 06 微觀世界II、16 分子的形狀、17 氫鍵、12 化學世界中的規律、BK5 歷屆試題**自行撰寫**的整合筆記，`pdf` 欄標明「（自製整合）」。課題標籤由 `ppChTag()` 從 pdf 檔名取（1A／1B／1C／2A…／4B／5／6／8）。配套測驗：2C 73 題（`quiz/chem/2c.json`）、5 53 題（`quiz/chem/5.json`），覆蓋 54/54 與 31/31 知識點，全為自編題（非搬錄練習原題） |
@@ -2368,3 +2368,13 @@ python _expl_coverage.py --check      # 校驗：過短、缺 explSource、整�
 - 版本：用戶裁定 **V0.26.1.3**，延續題圖／內容小糾錯線
 - ⚠️ `fetch` 後 source／main 都被 12-03～12-07 科研時事自動部署超前 5 commit；先 stash→rebase source、部署包 fast-forward，再重建以帶上最新 `_news.json`
 - 驗證：`build.py` → `verify_build.py` 18 項全綠 → `guard_data.py` 0 題改動。詳見 `docs/journal/2026-12-07-WorkBuddy.md`
+
+### [2026-12-09 01:30] WorkBuddy · V0.26.2 化學答案表＋題號答案模式
+- 用戶要求：化學也做「答案與得分率」表，並在按年份題號格加「答案模式」開關（點題號在題號↔ABCD 間切換，關閉時仍跳題）
+- 站內答案表：`extras/chem/answerkey.json`（type=`answerkey`），直接讀 `SUB._pastpaper`（16 份卷 575 題），與題庫同源
+- 生物式文件卡：`extras/chem/dse_chem_mc_answers.json` + `scripts/gen_chem_answers.py` + `data/chem/_mc_answers_template.html`，生成網頁版 XLSX（5 工作表）；PP／SP 無官方得分率，顯示「—」且不計入統計
+- `site/prep_ghpages.py` 由「只抄 extras/bio」改為「抄 extras/*」，否則化學補充檔案不會上線
+- `site/template.html`：新增全域 `PP_ANS_MODE`、答案模式開關（僅化學顯示）、`ppCellClick()`／`ppToggleAnsMode()`；題號格帶 `data-ans`，答案模式下點格不跳題
+- 用戶裁定版本 **V0.26.2**（新功能按小功能一檔）
+- ⚠️ fetch 後 source／main 被 12-08 科研時事自動部署超前 1 commit；stash→rebase source、部署包 fast-forward、重建才帶上最新 `_news.json`
+- 驗證：`build.py` → `verify_build.py` 18 項全綠 → `guard_data.py` 0 題改動 → `node --check` 主腳本通過。詳見 `docs/journal/2026-12-09-WorkBuddy.md`
