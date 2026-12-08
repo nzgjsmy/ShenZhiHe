@@ -65,3 +65,13 @@
 - 真題頁原有「🔑 答案表」按钮（`onclick="go('#/extras/answerkey')"`）對生物自動生效，無需另寫跳轉邏輯；答案表點格 `akJump()` 可跳回對應題目。
 - 用戶沿用上一輪裁定版本 **V0.26.2.1**，兩批改動一起發。
 - 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動；構建產物含「生物卷一（MC）答案表」與新提示文案。
+- 提交：source `12badd0`、部署 `a57f8be`。線上 `SW_VERSION = V0.26.2.1-bb22c7e7`，生物答案表與新提示文案已生效。
+
+## V0.26.2.2 — 答案表點題號展開題解
+
+- 用戶反饋：答案表點格直接跳題太麻煩，希望改為在該年份卡片下方展開題解。
+- `site/extras.js`：新增 `akToggle(y,n,btn)`／`akFindQ()`／`bankHas()`；點格不再呼叫 `akJump()`，而是在同年卡片的 `.akdetail` 容器內渲染題解（Markdown 走既有 `mdLite(ppMarks(...))`），附來源徽章「依筆記整理／自編」與次要「前往該題 ↗」按鈕。
+- 同一格再點收起，點其他格切換並更新高亮；每年卡片各自一個展開區，互不干擾。
+- `site/template.html`：新增 `.akcell.on`／`.akdetail`／`.akdh`／`.akgo` 樣式，全部用語意變數，深色模式自動適配。
+- 用戶裁定版本 **V0.26.2.2**（沿用 V0.26.2.x 小修線）。
+- 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動、`node --check` 主腳本通過。

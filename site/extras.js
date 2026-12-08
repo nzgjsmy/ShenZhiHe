@@ -78,6 +78,46 @@ function akYears(){
     return a<b?-1:1;
   });
 }
+/* 點答案表題號：在該年份卡片內展開題解，不再直接跳到題目。 */
+function akFindQ(y,n){
+  var list=(((SUB&&SUB._pastpaper)||{}).years||{})[y]||[];
+  for(var i=0;i<list.length;i++) if(+list[i].qnum===+n) return list[i];
+  return null;
+}
+function akToggle(y,n,btn){
+  var box=document.getElementById("akd-"+y);
+  if(!box)return;
+  var key=String(n);
+  if(box.dataset.q===key && box.style.display!=="none"){
+    box.style.display="none"; box.dataset.q="";
+    if(btn)btn.classList.remove("on");
+    return;
+  }
+  var card=box.parentNode;
+  var cells=card.querySelectorAll(".akcell.on");
+  for(var i=0;i<cells.length;i++) cells[i].classList.remove("on");
+  if(btn)btn.classList.add("on");
+  var q=akFindQ(y,n);
+  var badge=q&&q.explanation
+    ? (q.explSource==="notes"?'<span class="ppsrc2">依筆記整理</span>'
+      : (q.explSource==="self"?'<span class="ppsrc2">自編</span>':''))
+    : '';
+  var ex=q&&q.explanation
+    ? mdLite(ppMarks(q.explanation))
+    : '<span class="ppnoex">'+(y==="PP"||y==="SP"?'PP（練習卷）／SP（樣本試卷）的題解整理中，先對照筆記的相應課題溫習。':'原稿未附詳解，可對照筆記相應章節複習。')+'</span>';
+  var pct=q&&q.pct>0?(' · 答對率 '+q.pct+'% '+ppLvl(q.pct)):'';
+  box.innerHTML='<div class="akdh"><b>'+esc(ppYearLab?ppYearLab(y):y)+' 第 '+key+' 題</b>'
+    +'<span>答案 '+(q&&q.answer?esc(q.answer):'–')+esc(pct)+'</span>'
+    +(bankHas(y,n)?'<button class="akgo" onclick="akJump(\''+escJs(y)+'\','+key+')">前往該題 ↗</button>':'')
+    +'</div><div class="ppexpl"><span class="lab">題解</span>'+badge+'<div class="md">'+ex+'</div></div>';
+  box.dataset.q=key;
+  box.style.display="block";
+}
+function bankHas(y,n){
+  var list=(((SUB&&SUB._pastpaper)||{}).years||{})[y]||[];
+  for(var i=0;i<list.length;i++) if(+list[i].qnum===+n) return true;
+  return false;
+}
 function akJump(y,n){
   var ys=((SUB&&SUB._pastpaper)||{}).years||{};
   if(!ys[y]||!ys[y].length){        // 該年題庫還沒收錄：不要跳到空白頁
@@ -114,15 +154,16 @@ function viewAnswerKey(x){
     var av=r.length?Math.round(r.reduce(function(s,q){return s+q.pct;},0)/r.length):0;
     var cells=qs.map(function(q){
       var cls=q.pct>0?ppCls(q.pct):"";
-      return "<button class=\"akcell "+cls+"\" title=\""+esc(y+" 年第 "+q.qnum+" 題 · 答案 "+q.ans+" · 答對率 "+q.pct+"% · "+ppLvl(q.pct))+"\""
-        +" onclick=\"akJump('"+escJs(y)+"',"+q.qnum+")\">"
+      return "<button class=\"akcell "+cls+"\" title=\""+esc(y+" 年第 "+q.qnum+" 題 · 答案 "+q.ans+" · 答對率 "+q.pct+"% · "+ppLvl(q.pct)+" · 點一下展開題解")+"\""
+        +" onclick=\"akToggle('"+escJs(y)+"',"+q.qnum+",this)\">"
         +"<b>"+q.qnum+"</b><u>"+esc(q.ans||"–")+"</u><em>"+(q.pct>0?q.pct+"%":"–")+"</em></button>";
     }).join("");
     var inBank=!!(bank[y]&&bank[y].length);
     return "<div class=\"pcard akcard\">"
       +"<h4>"+esc(ppYearLab?ppYearLab(y):y)+" <span class=\"pg\">"+qs.length+" 題"+(av?" · 平均 "+av+"%":"")+"</span>"
       +(inBank?"":" <span class=\"akpending\">題庫整理中</span>")+"</h4>"
-      +"<div class=\"akgrid\">"+cells+"</div></div>";
+      +"<div class=\"akgrid\">"+cells+"</div>"
+      +"<div class=\"akdetail\" id=\"akd-"+esc(y)+"\" style=\"display:none\"></div></div>";
   }).join("");
 
   var legend='<div class=\"aklegend\">'
