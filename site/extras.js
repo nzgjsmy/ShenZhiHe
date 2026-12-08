@@ -88,8 +88,8 @@ function akToggle(y,n,btn){
   var box=document.getElementById("akd-"+y);
   if(!box)return;
   var key=String(n);
-  if(box.dataset.q===key && box.style.display!=="none"){
-    box.style.display="none"; box.dataset.q="";
+  if(box.dataset.q===key && box.classList.contains("open")){
+    akClose(box);
     if(btn)btn.classList.remove("on");
     return;
   }
@@ -111,7 +111,30 @@ function akToggle(y,n,btn){
     +(bankHas(y,n)?'<button class="akgo" onclick="akJump(\''+escJs(y)+'\','+key+')">前往該題 ↗</button>':'')
     +'</div><div class="ppexpl"><span class="lab">題解</span>'+badge+'<div class="md">'+ex+'</div></div>';
   box.dataset.q=key;
-  box.style.display="block";
+  akOpen(box);
+}
+/* 展開／收起動畫：max-height 過渡 + 透明度，動畫完後釋放高度限制，
+   避免題解內圖片Load完被裁切。 */
+function akOpen(box){
+  if(box.classList.contains("open")){ box.style.maxHeight="none"; return; }
+  box.classList.add("open");
+  box.style.maxHeight="none";
+  var h=box.scrollHeight;
+  box.style.maxHeight="0px";
+  void box.offsetHeight;
+  requestAnimationFrame(function(){
+    box.style.maxHeight=h+"px";
+    box.ontransitionend=function(e){
+      if(e.propertyName==="max-height" && box.classList.contains("open")) box.style.maxHeight="none";
+    };
+  });
+}
+function akClose(box){
+  box.style.maxHeight=box.scrollHeight+"px";
+  void box.offsetHeight;
+  box.classList.remove("open");
+  box.style.maxHeight="0px";
+  box.dataset.q="";
 }
 function bankHas(y,n){
   var list=(((SUB&&SUB._pastpaper)||{}).years||{})[y]||[];
@@ -163,7 +186,7 @@ function viewAnswerKey(x){
       +"<h4>"+esc(ppYearLab?ppYearLab(y):y)+" <span class=\"pg\">"+qs.length+" 題"+(av?" · 平均 "+av+"%":"")+"</span>"
       +(inBank?"":" <span class=\"akpending\">題庫整理中</span>")+"</h4>"
       +"<div class=\"akgrid\">"+cells+"</div>"
-      +"<div class=\"akdetail\" id=\"akd-"+esc(y)+"\" style=\"display:none\"></div></div>";
+      +"<div class=\"akdetail\" id=\"akd-"+esc(y)+"\"></div></div>";
   }).join("");
 
   var legend='<div class=\"aklegend\">'

@@ -75,3 +75,12 @@
 - `site/template.html`：新增 `.akcell.on`／`.akdetail`／`.akdh`／`.akgo` 樣式，全部用語意變數，深色模式自動適配。
 - 用戶裁定版本 **V0.26.2.2**（沿用 V0.26.2.x 小修線）。
 - 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動、`node --check` 主腳本通過。
+- 提交：source `32253f0`、部署 `09bb5d2`。線上 `SW_VERSION = V0.26.2.2-bb22c7e7`，`akToggle`／`.akdetail` 已生效。
+
+## V0.26.2.3 — 題解展開動畫
+
+- 用戶反馈：展開太僵硬，要求加動畫。
+- `site/template.html`：`.akdetail` 改為 `max-height:0`＋`opacity:0`＋`pointer-events:none`，`transition` 同時過渡 max-height／opacity／margin-top／padding／上下邊框寬度（0.3s cubic-bezier）；`.akdetail.open` 展開並淡入。
+- `site/extras.js`：移除內聯 `display:none`，改由 `.open` class 控制；新增 `akOpen()`／`akClose()`：展開時先量 `scrollHeight` 再從 0 過渡到實際高度，動畫結束（`transitionend`）後設 `max-height:none`，避免題解內圖片 Load 完被裁切；收起時先固定目前高度再回到 0。
+- 用戶裁定版本 **V0.26.2.3**（沿用 V0.26.2.x 小修線）。
+- 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動、`node --check` 主腳本通過。

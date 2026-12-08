@@ -1672,9 +1672,14 @@ html[data-theme="dark"] .ppcell.gap{background:transparent;border-color:var(--li
 .akcell.h{background:#ffedd5;color:#7c2d12;border-color:#fb923c}
 .akcell.vh{background:#fee2e2;color:#7f1d1d;border-color:#f87171}
 .akcell.on{outline:2px solid var(--accent);outline-offset:1px}
-.akdetail{margin-top:12px;padding:12px 14px;border:1px solid var(--line);
-  border-left:3px solid var(--accent);border-radius:10px;background:var(--paper-soft);
-  font-size:14px;line-height:1.7}
+.akdetail{margin-top:0;padding:0 14px;border:1px solid var(--line);border-top-width:0;
+  border-bottom-width:0;border-left:3px solid var(--accent);border-radius:10px;
+  background:var(--paper-soft);font-size:14px;line-height:1.7;
+  max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+  transition:max-height .3s cubic-bezier(.25,.8,.25,1),opacity .2s ease,
+    margin-top .3s ease,padding .3s ease,border-top-width .3s ease,border-bottom-width .3s ease}
+.akdetail.open{margin-top:12px;padding-top:12px;padding-bottom:12px;
+  border-top-width:1px;border-bottom-width:1px;opacity:1;pointer-events:auto}
 .akdh{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px;
   font-size:13px;color:var(--text-soft)}
 .akdh b{color:var(--ink);font-size:14px}
