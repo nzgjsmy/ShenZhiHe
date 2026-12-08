@@ -2,14 +2,42 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-08",
+      "cat": "phys",
+      "t": "拉伸鑽石釋放隱藏的量子力量",
+      "x": "鑽石的微小缺陷可能成為新一代超靈敏量子感測器的基礎。研究人員發現，拉伸或壓縮鑽石可以預見地改變這些缺陷發出的光，從而有效地將它們變成微觀測量儀器。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "orig": "Stretching diamonds unlocks a hidden quantum power",
+      "origX": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments."
+    },
+    {
       "date": "2026-12-07",
       "cat": "phys",
-      "t": "核融合突破可能有助於釋放地球上太陽的力量",
-      "x": "洛桑聯邦理工學院的科學家們開發了一種新理論，可以幫助克服核融合的最大挑戰之一：保持過熱等離子體足夠穩定以有效地產生能量。四十多年來，研究人員已經知道，將等離子體加熱到臨界閾值以上可以顯著減少湍流並防止熱量逸出，但對該閾值的預測仍然存在",
+      "t": "向晶片學習！薄膜疊三層，同樣面積的產氫量竟逼近5倍【泛科學NEWS EP88】",
+      "x": "本週科學新聞帶你看台灣團隊如何借鏡半導體 3D 堆疊技術，讓光觸媒軟膜產氫量逼近五倍；鹿林天文台靠速度搶拍宇宙快閃族 FXT；還有秒轉 230 萬圈的極凍磁浮陀螺、腎臟病與腸道壞菌的惡性循環、血腦障壁簽收肝臟蛋白質包裹的機制，以及台灣野兔狂吃外來種銀合歡的飲食…",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382993"
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "chem",
+      "t": "多功能抗體可以去除兩種類型的蛇毒毒素",
+      "x": "免疫分子保護小鼠免受某些眼鏡蛇和曼巴蛇產生的致命化合物的侵害。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03901-7",
+      "orig": "Versatile antibody defangs two types of snake-venom toxins",
+      "origX": "Immune molecule protects mice against lethal compounds made by some species of cobra and mamba."
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "chem",
+      "t": "科學家發現隱藏的光指紋，可以解鎖未來的量子技術",
+      "x": "科學家預測，獨特的光學指紋可以揭示隱藏在材料中的微小原子缺陷的身份和排列。這項突破可以幫助研究人員設計精確控制的量子光源，為先進通訊和感測技術開闢新的可能性。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-      "orig": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "origX": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation."
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "origX": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies."
     },
     {
       "date": "2026-12-05",
@@ -20,24 +48,24 @@
       "url": "https://pansci.asia/archives/382990"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "cat": "bio",
-      "t": "「令人興奮的時代」：心臟衰竭的幹細胞治療顯示出希望",
-      "x": "為受損心臟開發工程組織的競賽正在升溫。",
+      "t": "Nature 10：2026 年幫助塑造科學的 10 位人物",
+      "x": "《自然》雜誌的編輯重點介紹了 2026 年在科學界留下深刻印象的人物，從與人工智慧巨頭較量的數學家，到戰勝最致命的癌症之一的腫瘤學家。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03930-2",
-      "orig": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-      "origX": "Race to develop engineered tissue for damaged hearts heats up."
+      "url": "https://www.nature.com/articles/d41586-026-03739-z",
+      "orig": "Nature’s 10: Ten people who helped to shape science in 2026",
+      "origX": "Nature editors highlight the people who made a mark on science in 2026, from a mathematician taking on AI giants, to an oncologist scoring a victory against one of the deadliest forms of cancer."
     },
     {
-      "date": "2026-12-07",
-      "cat": "chem",
-      "t": "科學家可能終於解開了長達 50 年的氮之謎",
-      "x": "研究人員發現了令人信服的證據，可以解決有關固體氮晶體結構的數十年之久的謎團。這項發現支持了長期以來的理論預測，並為極端條件下物質的驚人行為提供了新的線索。",
+      "date": "2026-12-08",
+      "cat": "bio",
+      "t": "老鷹獵殺人類大小的狒狒可能會改寫我們的演化故事",
+      "x": "研究人員發現，老鷹捕食的成年狒狒體型足以與我們的一些早期人類祖先相媲美，這推翻了長期以來關於靈長類掠食者的假設。研究結果表明，來自上方的致命威脅可能有助於塑造人類合作和交流的演變。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-      "orig": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-      "origX": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+      "orig": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "origX": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication."
     },
     {
       "date": "2026-12-03",
@@ -46,36 +74,6 @@
       "x": "慢性骨髓性白血病常於健檢時因白血球異常確診。透過口服TKI標靶藥物，已能如慢性病般長期控制。醫師提醒，出現腹瀉等副作用切勿自行停藥，應配合醫療團隊處置以維持生活品質。",
       "src": "泛科學",
       "url": "https://pansci.asia/archives/382547"
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "chem",
-      "t": "烷基吡啶的光化學異構化",
-      "x": "吡啶中的取代模式通常是在雜芳烴組裝過程中或透過預先存在的底物的官能化來建立的。 1-6 將結構吡啶異構體直接轉化為另一種異構體在很大程度上仍未被探索，因為它需要獲得能夠以定向方式重組芳香骨架的反應性中間體。 7,8 在這裡我們展示",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/s41586-026-11500-9",
-      "orig": "Photochemical isomerization of alkyl pyridines",
-      "origX": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic framework in a directional manner.7,8 Here we show that protonated alkyl pyridines undergo photochemical ring contraction to bicyclic aziridinium ions9,10 that rearrange before returning to a different pyridinium isomer. This sequence enables positional isomerization through directional movement of the ring nitrogen relative to the carbon substituents. Experimental and computational studies support a mechanism in which strained bicyclic cations interconvert through aza-benzvalenium intermediates, with product formation governed by differential cycloreversion barriers. The reaction displays strong selectivity for substrates bearing sterically differentiated alkyl groups at the 3,5-positions, preferentially relocating the smaller substituent adjacent to the nitrogen atom. These findings reveal complementary excited- and ground-state pyridinium reactivity and provide a strategy for constitutional reorganization within the pyridine framework, enabling access to isomeric substitution patterns that are difficult to obtain by conventional synthetic approaches."
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "bio",
-      "t": "一個滅絕的人類物種在科學家認為不可能的地方倖存下來",
-      "x": "古代牙齒化石表明，直立人數十萬年前就在茂密的熱帶雨林中生存，這挑戰了長期以來關於早期人類進化的假設。這項發現表明，我們已滅絕的近親具有非常強的適應性、高度流動性，並且在中國南方的生存時間比之前認為的要長得多。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "orig": "An extinct human species survived where scientists thought it couldn’t",
-      "origX": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed."
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "chem",
-      "t": "喬恩克拉迪訃聞：自然分子的天才偵探",
-      "x": "他是化學生物學的先驅，他闡明的結構改變了從藥物化學和神經科學到微生物學的領域。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03893-4",
-      "orig": "Jon Clardy obituary: virtuosic detective of natural molecules",
-      "origX": "He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology."
     }
   ]
 }
