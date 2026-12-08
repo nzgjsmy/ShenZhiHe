@@ -6692,7 +6692,7 @@ function viewPastPaper(){
     <div class="quick" style="margin:10px 0 4px">
       <button onclick="showPPView('bytopic')">🏷️ 按話題</button>
       <button onclick="showPPView('byyear')">📅 按年份</button>
-      ${SUB&&SUB.id==='chem'?`<button id="pp-ansmode" class="${PP_ANS_MODE?'on':''}" onclick="ppToggleAnsMode()">${PP_ANS_MODE?'👁 答案模式：開':'👁 答案模式'}</button>`:''}
+      ${extraById('answerkey')?`<button id="pp-ansmode" class="${PP_ANS_MODE?'on':''}" onclick="ppToggleAnsMode()">${PP_ANS_MODE?'👁 答案模式：開':'👁 答案模式'}</button>`:''}
       ${SUB&&(SUB._lq||SUB._lq_p1)?'<button onclick="go(\'#/lq\')">📖 長題目</button>':''}
       ${extraById('answerkey')?'<button onclick="go(\'#/extras/answerkey\')">🔑 答案表</button>':''}
     </div>
@@ -6712,10 +6712,10 @@ function ppToggleAnsMode(){
   PP_ANS_MODE=!PP_ANS_MODE;
   document.querySelectorAll('.ppcell[data-ans]').forEach(function(el){
     const n=el.dataset.q, a=el.dataset.ans||'–';
-    el.dataset.show=PP_ANS_MODE?'ans':'num';
-    el.textContent=PP_ANS_MODE?a:n;
+    el.dataset.show='num';              // 開關只切換模式，不一次顯示答案
+    el.textContent=n;
     el.title=PP_ANS_MODE
-      ? `第 ${n} 題 · 答案 ${a} · 再點一下還原題號`
+      ? `第 ${n} 題 · 點一下顯示答案`
       : `第 ${n} 題 · 答案 ${a} · 點格跳到該題`;
   });
   const btn=document.getElementById('pp-ansmode');
@@ -6731,7 +6731,7 @@ function ppCellClick(el){
     const n=el.dataset.q, a=el.dataset.ans||'–';
     el.dataset.show=toAns?'ans':'num';
     el.textContent=toAns?a:n;
-    el.title=toAns?`第 ${n} 題 · 答案 ${a} · 再點一下還原題號`:`第 ${n} 題 · 答案 ${a} · 點格跳到該題`;
+    el.title=toAns?`第 ${n} 題 · 答案 ${a} · 再點一下還原題號`:`第 ${n} 題 · 點一下顯示答案`;
     return;
   }
   ppOpenYearQ(el.dataset.year, +el.dataset.q);

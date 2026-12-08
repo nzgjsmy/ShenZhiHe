@@ -47,3 +47,21 @@
 - `python scripts/verify_build.py`：18/18。
 - `python scripts/guard_data.py`：0 題改動。
 - `node --check` 主腳本：通過（build 本身跳過 JS 檢查，故手動補做）。
+- 提交：source `e90bf63`、部署 `670d53c`。
+
+## V0.26.2.1 — 答案模式改為逐格揭示
+
+- 用戶反饋：開啟答案模式時全部題號一次變成 ABCD，不符合預期。
+- `site/template.html` 的 `ppToggleAnsMode()` 改為：開關只切換模式，所有題號格強制回到 `data-show="num"`；未揭示格 title 改為「點一下顯示答案」，不再在 tooltip 提前洩漏答案。
+- `ppCellClick()` 還原題號後的 title 同步改為「點一下顯示答案」；關閉模式時全部題號復位，title 恢復原本含答案格式。
+- 逐格点击行为不变：模式开时点格显示答案，再点还原；模式关时点格跳题。
+- 用戶裁定版本 **V0.26.2.1**（byte-level 小修）。
+- 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動。
+
+## V0.26.2.1 — 生物比照化學：答案模式＋一鍵答案表
+
+- 新增 `extras/bio/answerkey.json`（`id: answerkey`、`type: answerkey`、`order: 2`），仿化學答案表卡：2012–2022 ＋ PP／SP 共 13 份卷 467 題；答案與答對率直接讀 `SUB._pastpaper`，不另存副本。
+- `site/template.html` 答案模式開關條件由 `SUB.id==='chem'` 改為 `extraById('answerkey')`，化學與生物（以及日後任何有答案表的科目）都顯示。
+- 真題頁原有「🔑 答案表」按钮（`onclick="go('#/extras/answerkey')"`）對生物自動生效，無需另寫跳轉邏輯；答案表點格 `akJump()` 可跳回對應題目。
+- 用戶沿用上一輪裁定版本 **V0.26.2.1**，兩批改動一起發。
+- 驗證：`build.py` 18 項全綠、`verify_build.py` 18/18、`guard_data.py` 0 題改動；構建產物含「生物卷一（MC）答案表」與新提示文案。
