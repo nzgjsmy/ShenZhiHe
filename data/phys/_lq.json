@@ -1,0 +1,1038 @@
+{
+ "id": "lq_phys",
+ "title": "DSE 物理 卷二（選修部分）結構題",
+ "description": "物理科卷二四部（天文／原子世界／能量／醫學物理），每部一道 10 分結構題，2012–2025。題目以原卷頁圖呈現，題解整理中。",
+ "schema": "lq-v1",
+ "paper": 2,
+ "years": {
+  "2012": [
+   {
+    "id": "lq_phys_2012_p2q1",
+    "year": "2012",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/p21q1p1.webp",
+     "img/lq/phys/2012/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 45
+   },
+   {
+    "id": "lq_phys_2012_p2q2",
+    "year": "2012",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/p22q1p1.webp",
+     "img/lq/phys/2012/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 49
+   },
+   {
+    "id": "lq_phys_2012_p2q3",
+    "year": "2012",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/p23q1p1.webp",
+     "img/lq/phys/2012/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 53
+   },
+   {
+    "id": "lq_phys_2012_p2q4",
+    "year": "2012",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/p24q1p1.webp",
+     "img/lq/phys/2012/p24q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 58
+   }
+  ],
+  "2013": [
+   {
+    "id": "lq_phys_2013_p2q1",
+    "year": "2013",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/p21q1p1.webp",
+     "img/lq/phys/2013/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 46
+   },
+   {
+    "id": "lq_phys_2013_p2q2",
+    "year": "2013",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/p22q1p1.webp",
+     "img/lq/phys/2013/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 49
+   },
+   {
+    "id": "lq_phys_2013_p2q3",
+    "year": "2013",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/p23q1p1.webp",
+     "img/lq/phys/2013/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 52
+   },
+   {
+    "id": "lq_phys_2013_p2q4",
+    "year": "2013",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 55
+   }
+  ],
+  "2014": [
+   {
+    "id": "lq_phys_2014_p2q1",
+    "year": "2014",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/p21q1p1.webp",
+     "img/lq/phys/2014/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 45
+   },
+   {
+    "id": "lq_phys_2014_p2q2",
+    "year": "2014",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/p22q1p1.webp",
+     "img/lq/phys/2014/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 48
+   },
+   {
+    "id": "lq_phys_2014_p2q3",
+    "year": "2014",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/p23q1p1.webp",
+     "img/lq/phys/2014/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 51
+   },
+   {
+    "id": "lq_phys_2014_p2q4",
+    "year": "2014",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 54
+   }
+  ],
+  "2015": [
+   {
+    "id": "lq_phys_2015_p2q1",
+    "year": "2015",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/p21q1p1.webp",
+     "img/lq/phys/2015/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 45
+   },
+   {
+    "id": "lq_phys_2015_p2q2",
+    "year": "2015",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/p22q1p1.webp",
+     "img/lq/phys/2015/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 48
+   },
+   {
+    "id": "lq_phys_2015_p2q3",
+    "year": "2015",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/p23q1p1.webp",
+     "img/lq/phys/2015/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 52
+   },
+   {
+    "id": "lq_phys_2015_p2q4",
+    "year": "2015",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/p24q1p1.webp",
+     "img/lq/phys/2015/p24q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 56
+   }
+  ],
+  "2016": [
+   {
+    "id": "lq_phys_2016_p2q1",
+    "year": "2016",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/p21q1p1.webp",
+     "img/lq/phys/2016/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 42
+   },
+   {
+    "id": "lq_phys_2016_p2q2",
+    "year": "2016",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/p22q1p1.webp",
+     "img/lq/phys/2016/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 45
+   },
+   {
+    "id": "lq_phys_2016_p2q3",
+    "year": "2016",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/p23q1p1.webp",
+     "img/lq/phys/2016/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 48
+   },
+   {
+    "id": "lq_phys_2016_p2q4",
+    "year": "2016",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 51
+   }
+  ],
+  "2017": [
+   {
+    "id": "lq_phys_2017_p2q1",
+    "year": "2017",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/p21q1p1.webp",
+     "img/lq/phys/2017/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 47
+   },
+   {
+    "id": "lq_phys_2017_p2q2",
+    "year": "2017",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/p22q1p1.webp",
+     "img/lq/phys/2017/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 51
+   },
+   {
+    "id": "lq_phys_2017_p2q3",
+    "year": "2017",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/p23q1p1.webp",
+     "img/lq/phys/2017/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 55
+   },
+   {
+    "id": "lq_phys_2017_p2q4",
+    "year": "2017",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 59
+   }
+  ],
+  "2018": [
+   {
+    "id": "lq_phys_2018_p2q1",
+    "year": "2018",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/p21q1p1.webp",
+     "img/lq/phys/2018/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 46
+   },
+   {
+    "id": "lq_phys_2018_p2q2",
+    "year": "2018",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/p22q1p1.webp",
+     "img/lq/phys/2018/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 49
+   },
+   {
+    "id": "lq_phys_2018_p2q3",
+    "year": "2018",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/p23q1p1.webp",
+     "img/lq/phys/2018/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 53
+   },
+   {
+    "id": "lq_phys_2018_p2q4",
+    "year": "2018",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/p24q1p1.webp",
+     "img/lq/phys/2018/p24q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 57
+   }
+  ],
+  "2019": [
+   {
+    "id": "lq_phys_2019_p2q1",
+    "year": "2019",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/p21q1p1.webp",
+     "img/lq/phys/2019/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 46
+   },
+   {
+    "id": "lq_phys_2019_p2q2",
+    "year": "2019",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/p22q1p1.webp",
+     "img/lq/phys/2019/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 49
+   },
+   {
+    "id": "lq_phys_2019_p2q3",
+    "year": "2019",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/p23q1p1.webp",
+     "img/lq/phys/2019/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 52
+   },
+   {
+    "id": "lq_phys_2019_p2q4",
+    "year": "2019",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 55
+   }
+  ],
+  "2020": [
+   {
+    "id": "lq_phys_2020_p2q1",
+    "year": "2020",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/p21q1p1.webp",
+     "img/lq/phys/2020/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 44
+   },
+   {
+    "id": "lq_phys_2020_p2q2",
+    "year": "2020",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/p22q1p1.webp",
+     "img/lq/phys/2020/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 47
+   },
+   {
+    "id": "lq_phys_2020_p2q3",
+    "year": "2020",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/p23q1p1.webp",
+     "img/lq/phys/2020/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 50
+   },
+   {
+    "id": "lq_phys_2020_p2q4",
+    "year": "2020",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 54
+   }
+  ],
+  "2021": [
+   {
+    "id": "lq_phys_2021_p2q1",
+    "year": "2021",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/p21q1p1.webp",
+     "img/lq/phys/2021/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 45
+   },
+   {
+    "id": "lq_phys_2021_p2q2",
+    "year": "2021",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/p22q1p1.webp",
+     "img/lq/phys/2021/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 49
+   },
+   {
+    "id": "lq_phys_2021_p2q3",
+    "year": "2021",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/p23q1p1.webp",
+     "img/lq/phys/2021/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 53
+   },
+   {
+    "id": "lq_phys_2021_p2q4",
+    "year": "2021",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 57
+   }
+  ],
+  "2022": [
+   {
+    "id": "lq_phys_2022_p2q1",
+    "year": "2022",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/p21q1p1.webp",
+     "img/lq/phys/2022/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 46
+   },
+   {
+    "id": "lq_phys_2022_p2q2",
+    "year": "2022",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/p22q1p1.webp",
+     "img/lq/phys/2022/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 50
+   },
+   {
+    "id": "lq_phys_2022_p2q3",
+    "year": "2022",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/p23q1p1.webp",
+     "img/lq/phys/2022/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 54
+   },
+   {
+    "id": "lq_phys_2022_p2q4",
+    "year": "2022",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 58
+   }
+  ],
+  "2023": [
+   {
+    "id": "lq_phys_2023_p2q1",
+    "year": "2023",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/p21q1p1.webp",
+     "img/lq/phys/2023/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 37
+   },
+   {
+    "id": "lq_phys_2023_p2q2",
+    "year": "2023",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/p22q1p1.webp",
+     "img/lq/phys/2023/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 41
+   },
+   {
+    "id": "lq_phys_2023_p2q3",
+    "year": "2023",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/p23q1p1.webp",
+     "img/lq/phys/2023/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 45
+   },
+   {
+    "id": "lq_phys_2023_p2q4",
+    "year": "2023",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/p24q1p1.webp",
+     "img/lq/phys/2023/p24q1p2.webp",
+     "img/lq/phys/2023/p24q1p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 49
+   }
+  ],
+  "2024": [
+   {
+    "id": "lq_phys_2024_p2q1",
+    "year": "2024",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/p21q1p1.webp",
+     "img/lq/phys/2024/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 39
+   },
+   {
+    "id": "lq_phys_2024_p2q2",
+    "year": "2024",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/p22q1p1.webp",
+     "img/lq/phys/2024/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 43
+   },
+   {
+    "id": "lq_phys_2024_p2q3",
+    "year": "2024",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/p23q1p1.webp",
+     "img/lq/phys/2024/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 47
+   },
+   {
+    "id": "lq_phys_2024_p2q4",
+    "year": "2024",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/p24q1p1.webp",
+     "img/lq/phys/2024/p24q1p2.webp",
+     "img/lq/phys/2024/p24q1p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 51
+   }
+  ],
+  "2025": [
+   {
+    "id": "lq_phys_2025_p2q1",
+    "year": "2025",
+    "paper": 2,
+    "qnum": "1",
+    "part": "A",
+    "partName": "甲部 · 天文學和航天科學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/p21q1p1.webp",
+     "img/lq/phys/2025/p21q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 39
+   },
+   {
+    "id": "lq_phys_2025_p2q2",
+    "year": "2025",
+    "paper": 2,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 原子世界",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/p22q1p1.webp",
+     "img/lq/phys/2025/p22q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 43
+   },
+   {
+    "id": "lq_phys_2025_p2q3",
+    "year": "2025",
+    "paper": 2,
+    "qnum": "3",
+    "part": "C",
+    "partName": "丙部 · 能量及能源的使用",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/p23q1p1.webp",
+     "img/lq/phys/2025/p23q1p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 47
+   },
+   {
+    "id": "lq_phys_2025_p2q4",
+    "year": "2025",
+    "paper": 2,
+    "qnum": "4",
+    "part": "D",
+    "partName": "丁部 · 醫學物理學",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/p24q1p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 50
+   }
+  ]
+ }
+}

@@ -189,6 +189,23 @@ function viewAnswerKey(x){
       +"<div class=\"akdetail\" id=\"akd-"+esc(y)+"\"></div></div>";
   }).join("");
 
+  /* 卷二 MC（物理選修）另立一組：題號是「部.題」（1.3），不與卷一 1–33 混排。
+     卷二是 4 部 × 8 題，按部排成四行，點格不展開題解（題解在真題頁卷二卡片上）。 */
+  var AKP2=(SUB&&SUB._pastpaper&&SUB._pastpaper.answersP2)||{};
+  var p2cards=ys.filter(function(y){ return AKP2[y]; }).map(function(y){
+    var rows=["Q1","Q2","Q3","Q4"].map(function(pt){
+      var g=AKP2[y][pt]; if(!g) return "";
+      var partName={Q1:"天文",Q2:"原子世界",Q3:"能量",Q4:"醫學物理"}[pt]||pt;
+      var cells=Object.keys(g).sort(function(a,b){return +a-+b;}).map(function(n){
+        var q=g[n], cls=q.pct>0?ppCls(q.pct):"";
+        return "<span class=\"akcell "+cls+"\" title=\""+esc(y+" 卷二 "+pt+" 第 "+n+" 題 · 答案 "+q.ans+" · 答對率 "+q.pct+"% · "+ppLvl(q.pct))+"\">"
+          +"<b>"+n+"</b><u>"+esc(q.ans||"–")+"</u><em>"+(q.pct>0?q.pct+"%":"–")+"</em></span>";
+      }).join("");
+      return "<div class=\"akp2row\"><span class=\"akp2part\">"+esc(partName)+"</span>"+cells+"</div>";
+    }).join("");
+    return "<div class=\"pcard akcard\"><h4>"+esc(ppYearLab?ppYearLab(y):y)+" · 卷二 MC <span class=\"pg\">32 題</span></h4>"+rows+"</div>";
+  }).join("");
+
   var legend='<div class=\"aklegend\">'
     +'<span class=\"aklg e\">● 容易 ≥80%</span>'
     +'<span class=\"aklg m\">● 中等 60–79%</span>'
@@ -203,6 +220,7 @@ function viewAnswerKey(x){
       +" · 容易 "+cnt.e+" / 中等 "+cnt.m+" / 偏難 "+cnt.h+" / 極難 "+cnt.vh+"</div>"
     +legend
     +cards
+    +p2cards
     +(x.source?"<div class=\"note\">資料來源："+esc(x.source)+"</div>":"")
     +"</div>";
 }

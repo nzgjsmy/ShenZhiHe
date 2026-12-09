@@ -1,0 +1,554 @@
+[
+ {
+  "paper": 1,
+  "qnum": 1,
+  "img": "img/pp/phys/2018/q01.webp",
+  "page": 8,
+  "crossPage": false,
+  "text": "1.\n真空\n内玻璃壁\n外玻璃壁\n真空\n放大圖\n玻璃壁\n玻璃壁的玻璃面。哪雨個面通常是镀银的？\nP和R\nA.\nQ和R\nB.\nP和S\nC.\nD.\nR和S"
+ },
+ {
+  "paper": 1,
+  "qnum": 2,
+  "img": "img/pp/phys/2018/q02.webp",
+  "page": 8,
+  "crossPage": false,
+  "text": "2.\n在某些家，冬天时室外温度可降至0℃以下，且湖面形成一屑厚冰。然而冰面下的\n水不易结成冰，因此水生生物大多能在冬季存活。\n冰面\n泥土\n以下哪项述最能解释這現象？\nA.\n该冰層提供了良好的熱绝缘。\nB.\n在冰面下的水其凝固點遠低於0℃。\nC.\n有熟能徙泥土傅至湖中的水。\nD.\n冰熔化时释出熱。"
+ },
+ {
+  "paper": 1,
+  "qnum": 3,
+  "img": "img/pp/phys/2018/q03.webp",
+  "page": 8,
+  "crossPage": true,
+  "text": "3.\n把5℃的奶加入一杯25℃的茶。下列哪些述正确？可忽略杯的熬容量，亚假設跟周\n圖環境没有熱交换。\n(1)\n茶中水分子的平均動能减少。\n(2)\n茶中水分子的平均势能保持不。\n(3)\n茶所失去的能量相等於奶所瘦得的能量。\n只有(1)和(2)\nA.\nB.\n只有(1)和(3)\nC.\n只有(2)和(3)\nD.\n(1)、(2)和 (3)\n2018-DSE-PHY1A-2\n就一固定質量的理想氣體而言，徙以下哪一線圖可推断出当氣體温度保持恒定其压强P"
+ },
+ {
+  "paper": 1,
+  "qnum": 4,
+  "img": "img/pp/phys/2018/q04.webp",
+  "page": 9,
+  "crossPage": false,
+  "text": "*4.\n跟體V成反比？\nB.\nA.\nD.\nC.\n如圖所示，重量為8N的方塊以不可伸長的輕绳水平天花板上不同的雨點P和Q"
+ },
+ {
+  "paper": 1,
+  "qnum": 5,
+  "img": "img/pp/phys/2018/q05.webp",
+  "page": 9,
+  "crossPage": true,
+  "text": "5.\n街着。绳子的長度相等。\n8n\n下列有關雨條绳子上的张力T和T2的描述，哪项/哪些是正确的？\nT的量值必定大於4N。\n(1)\nT2的最大值不會超遏8N。\n(2)\n(3)\nTi和T2的合力是零。\n只有(1)\nA.\nB.\n只有(3)\nC.\n只有(1)和(2)\nD.\n只有(2)和(3)\n2018-DSE-PHY1A-3"
+ },
+ {
+  "paper": 1,
+  "qnum": 6,
+  "img": "img/pp/phys/2018/q06.webp",
+  "page": 10,
+  "crossPage": false,
+  "text": "6.\n輕绳接至位於O點之上的Y點，而一重物W在棒的另一端X，如圖所示。\n棒OX保持水平。壁作用於棒上的反作用力是沿着\n方向OP。\nA.\nB.\n方向OQ。\nC.\n方向OR。\n方向OS。\nD."
+ },
+ {
+  "paper": 1,
+  "qnum": 7,
+  "img": "img/pp/phys/2018/q07.webp",
+  "page": 10,
+  "crossPage": false,
+  "text": "两方塊X和Y向左方運動，它們於时距相同的连瞬間（以数目標示）的位置题示如\n下。\n方瑰X\n方瑰Y\n雨方塊曾否有相同的瞬时速率？\nA.\n有，在時刻3。\nB.\n有，在時刻4和5之周某一瞬間。\nC.\n有，在時刻6。\nD.\n没有。"
+ },
+ {
+  "paper": 1,
+  "qnum": 8,
+  "img": "img/pp/phys/2018/q08.webp",
+  "page": 10,
+  "crossPage": true,
+  "text": "8.\n質量為m的方塊放在跟水平成角θ的光滑斜面上，如圖所示。当量值為F亚平行斜面\n的力施於方瑰時，方塊以加速度α沿斜面向上運動。如果施力改為2F，则加速度的量\n值會是多少？\nA.\n大於2a\nB.\n等於2a\nC.\n於a至2a之間\nD.\n加速度是否大於2a、等於2a或於α至2a之間，要視乎θ的值。\n2018-DSE-PHY1A-4"
+ },
+ {
+  "paper": 1,
+  "qnum": 9,
+  "img": "img/pp/phys/2018/q09.webp",
+  "page": 11,
+  "crossPage": false,
+  "text": "9.\n率沿相反方向運動。求在這0.2s时段中粒子平均加速度的量值。\n5 ms-2\nA.\n2.5 m s-2\nB.\n0 m s-2\nC.\nD.\n其量值取决於粒子的實量"
+ },
+ {
+  "paper": 1,
+  "qnum": 10,
+  "img": "img/pp/phys/2018/q10.webp",
+  "page": 11,
+  "crossPage": false,
+  "text": "10.\n和减速度皆為5ms-²，其最高速率限定為20ms\"，求這程最短需時。\nA.\n56 s\n58s\nB.\nC.\n62 s\n64s\nD.\n於時t=0，将一珠子在P點沿光滑斜面向上投射，如圆示珠子達至最高點俊便向下"
+ },
+ {
+  "paper": 1,
+  "qnum": 11,
+  "img": "img/pp/phys/2018/q11.webp",
+  "page": 11,
+  "crossPage": false,
+  "text": "於時t=0，将一珠子在P點沿光滑斜面向上投射，如圆示珠子達至最高點俊便向下\n11.\n運動，亚於t=3s時經過Q點。下面的線圖题示珠子的速度-时周（v-t)開係，求沿斜面\n上PQ的周距。\n2m\nA.\nB.\n3m\nC.\n4m\n5m\nD.\n在某一刻，一物體以1ms\"水平向右飛行，它忽然爆成質量比1：2的雨塊碎片。如"
+ },
+ {
+  "paper": 1,
+  "qnum": 12,
+  "img": "img/pp/phys/2018/q12.webp",
+  "page": 11,
+  "crossPage": true,
+  "text": "在某一刻，一物體以1ms\"水平向右飛行，它忽然爆成質量比1：2的雨塊碎片。如\n12.\n果刷爆开筱質量较大的碎片以3ms-向右飛行，另一碎片於刚爆筱则會\n以3ms向左飛行。\nA.\n以4ms\"向左飛行。\nB.\nC.\n瞬時静止。\nD.\n以1ms向右飛行。\n2018-DSE-PHY1A-5"
+ },
+ {
+  "paper": 1,
+  "qnum": 13,
+  "img": "img/pp/phys/2018/q13.webp",
+  "page": 12,
+  "crossPage": false,
+  "text": "*13.\n質量為m的人造星在半径為r的圆形轨道上統質量為M的行星運動。人造星的角\n速度取决於什暨？\n(1)\n(2)\n(3)\nA.\n只有(1)\nB.\n只有(2)\nC.\n只有(1)和(3)\n只有(2)和(3)\nD."
+ },
+ {
+  "paper": 1,
+  "qnum": 14,
+  "img": "img/pp/phys/2018/q14.webp",
+  "page": 12,
+  "crossPage": false,
+  "text": "14.\n下列有波動的叙述，哪项/哪些是正确的？\n(1)\n縫波可将能量由一魔傅至另一魔，而横波则不能。\n(2)\n聲波在水中傅播较在空氣中快。\n(3)\n红外辐射是電磁波的一種。\nA.\n只有(1)\nB.\n只有(3)\nC.\n只有(1)和(2)\nD.\n只有(2)和(3)"
+ },
+ {
+  "paper": 1,
+  "qnum": 15,
+  "img": "img/pp/phys/2018/q15.webp",
+  "page": 12,
+  "crossPage": true,
+  "text": "15.\n在波長為入的同一列横向行波上的粒子P和Q其位移-时間線圖题示如下。\n位移\n時間/s\n下列哪项/哪些述必定正确？取向上的位移篇正。\n(1)\n於時間t=2s，P為瞬时静止°\n(2)\n於时間t=4s，Q向下運動。\n(3)\nP舆Q的平衡位置的周距為0.25入。\nA.\n只有 (2)\nB.\n只有(3)\nC.\n只有(1)和(2)\nD.\n只有(1)和(3)\n2018-DSE-PHY1A-6\n光遇到障凝物會產生衍射。"
+ },
+ {
+  "paper": 1,
+  "qnum": 16,
+  "img": "img/pp/phys/2018/q16.webp",
+  "page": 13,
+  "crossPage": false,
+  "text": "光遇到障凝物會產生衍射。\n16.\n在以下哪情况衍射角會增加？\n(1)\n人射光的振幅增加\n障物的无度增加\n(2)\n(3)\n入射光的波長增加\n只有(1)\nA.\nB.\n只有(3)\nC.\n只有(1)和(2)\nD.\n只有(2)和(3)"
+ },
+ {
+  "paper": 1,
+  "qnum": 17,
+  "img": "img/pp/phys/2018/q17.webp",
+  "page": 13,
+  "crossPage": true,
+  "text": "17.\n玻璃\n空氟\n560\n44°\n在上圖中，光線XO人射玻璃-空氣逻界面PQ。下列哪项為玻璃的折射率？\nsin 56°\nA.\nsin 440\nsin 440\nB.\nsin 340\nsin 56°\nC.\nsin46°\nsin 46°\nD.\nsin 34°\n2018-DSE-PHY1A-7\n10\n圖示子的一端固定而另一端接连一振温器，亚如所示於某频率形成一波。"
+ },
+ {
+  "paper": 1,
+  "qnum": 18,
+  "img": "img/pp/phys/2018/q18.webp",
+  "page": 14,
+  "crossPage": false,
+  "text": "圖示子的一端固定而另一端接连一振温器，亚如所示於某频率形成一波。\n18.\n1m\n振温器\n如果沿绳子上波動的速率為7ms-，波的频率多少？\nA.\n2.8 Hz\nB.\n7 Hz\nC.\n17.5 Hz\nD.\n35Hz"
+ },
+ {
+  "paper": 1,
+  "qnum": 19,
+  "img": "img/pp/phys/2018/q19.webp",
+  "page": 14,
+  "crossPage": true,
+  "text": "*19.\n一物體放置在距離透镜25.0cm魔，在距透镜11.1cm形成一虚像。该透镜是\nA.\n焦距為7.7cm的凹透镜。\nB.\n焦距為20cm的凹透镜。\nC.\n焦距為7.7cm的凸透镜。\nD.\n焦距為20cm的凸透镜。\n2018-DSE-PHY 1A-8\n11\n圖示一塊前面印有圖案的纸板放在一平面镜前，於镜中看到的像。"
+ },
+ {
+  "paper": 1,
+  "qnum": 20,
+  "img": "img/pp/phys/2018/q20.webp",
+  "page": 15,
+  "crossPage": false,
+  "text": "圖示一塊前面印有圖案的纸板放在一平面镜前，於镜中看到的像。\n20.\n纸板背面\n一平面镜\n下列哪一幅圖為纸板上的圖案？\nB.\nA.\nC.\nD."
+ },
+ {
+  "paper": 1,
+  "qnum": 21,
+  "img": "img/pp/phys/2018/q21.webp",
+  "page": 15,
+  "crossPage": true,
+  "text": "21.\n下列哪项亚非日常生活中的典型聲强级？\nA.\n130dB：当飛機起飛\nB.\n110dB：摇滚音乐會\nC.\n80dB：一般谈话\n30dB：圖書館内\nD.\n12\n2018-DSE-PHY1A-9"
+ },
+ {
+  "paper": 1,
+  "qnum": 22,
+  "img": "img/pp/phys/2018/q22.webp",
+  "page": 16,
+  "crossPage": false,
+  "text": "22.\n带電荷+Q的油滴\n一質量為m带電荷的油滴，慰浮於雨塊水平的平行金板之間强度恒定的電場中。该\n油滴带電荷+Q。電場的方向和强度為何？\n方向\n强度\nmg\nA.\n向上\nB.\n向上\nmg\nmg\n向下\nD.\n向下\nmg"
+ },
+ {
+  "paper": 1,
+  "qnum": 23,
+  "img": "img/pp/phys/2018/q23.webp",
+  "page": 16,
+  "crossPage": true,
+  "text": "23.\n下面的線圖显示一尊體的電流-電座（I-V）開係。\nV/V\n12\n下列哪项述不正确？\nA.\n当尊體雨端的電压少於12V，尊體遵守欧姆定律。\nB.\n当尊體雨端的電压超迥12V，遵體的電阻开始下降。\nC.\n当通遏尊體的電流5A，尊體的電阻為0.52。\nD.\n当尊體雨端的電压為14V，尊體的電阻為22。\n2018-DSE-PHY1A-10\n13"
+ },
+ {
+  "paper": 1,
+  "qnum": 24,
+  "img": "img/pp/phys/2018/q24.webp",
+  "page": 17,
+  "crossPage": false,
+  "text": "24.\n三個相同的電阻器設置如圆示。每一電阻器的额定功率為12W。尚没有電阻器超越其\n额定功率，這設置的最大功率耗散是多少？\nA.\n16W\n18 W\nB.\nC.\n20W\n24 W\nD."
+ },
+ {
+  "paper": 1,
+  "qnum": 25,
+  "img": "img/pp/phys/2018/q25.webp",
+  "page": 17,
+  "crossPage": false,
+  "text": "25.\n雨尊線X和Y的長度相同而物料相，X的半Y的一半。当雨條荨線亚聨連接同\n一電源，通每條線的電流相等。X和Y所用物料的電阻率之比是多少？\nA.\n1:4\nB.\n4:1\nC.\n1:2\nD.\n2:1"
+ },
+ {
+  "paper": 1,
+  "qnum": 26,
+  "img": "img/pp/phys/2018/q26.webp",
+  "page": 17,
+  "crossPage": true,
+  "text": "26.\n一枚標着2800mAh储電量的手機電池组初始时完全充電。當電池组以200mA電流放\n電3小時筱，其所剩電量的百分数是多少？\nA.\n7.1%\nB.\n21.4%\nC.\n78.6%\nD.\n92.9%\n2018-DSE-PHY1A-11\n14"
+ },
+ {
+  "paper": 1,
+  "qnum": 27,
+  "img": "img/pp/phys/2018/q27.webp",
+  "page": 18,
+  "crossPage": false,
+  "text": "27.\n在雨磁極之間的匀强磁場中，如示放置一载有指出纸面的電流I的直尊。在P、\n北極\n南極\nA.\nB.\nC.\nD."
+ },
+ {
+  "paper": 1,
+  "qnum": 28,
+  "img": "img/pp/phys/2018/q28.webp",
+  "page": 18,
+  "crossPage": true,
+  "text": "*28.\n指出纸面的勾强磁場\n带電粒子\n質量不同的雨個粒子P和Q所带電荷量相同。它們以同一速率運動亚進入一指出纸面\n描述正确？\n(1)\nP和Q都带正電荷。\n(2)\nP和Q以相同的速率磁場射出。\n(3)\nQ的質量较P的大。\nA.\n只有(1)和(2)\nB.\n只有(1)和(3)\nC.\n只有(2)和(3)\nD.\n(1)·(2)和(3)\n15\n2018-DSE-PHY1A-12\n香港公共圖書館Hong KongPublic Libraries"
+ },
+ {
+  "paper": 1,
+  "qnum": 29,
+  "img": "img/pp/phys/2018/q29.webp",
+  "page": 19,
+  "crossPage": false,
+  "text": "29.\n形状和大小相同的石塊和强磁鐵分别静止释放，進入一中空鍋管。下列哪项正确？\n空氣阻力可忽略不計。\n原因\n下壁较慢\n石块\nA.\n石瑰的質量较大\nB.\n石瑰的質量较大\nC.\n磁鐵令铝管感生渴電流\nD.\n磁鐵令铝管感生渴電流\n在下面的電路中，如果ab雨端和xy雨端分别施以12V正弦交流電，横跨cd和zw的電"
+ },
+ {
+  "paper": 1,
+  "qnum": 30,
+  "img": "img/pp/phys/2018/q30.webp",
+  "page": 19,
+  "crossPage": true,
+  "text": "在下面的電路中，如果ab雨端和xy雨端分别施以12V正弦交流電，横跨cd和zw的電\n*30.\n皆篇6V。现在如果cd雨端和zw雨端分别施以6V正弦交流電，则横跨ab和xy的電\n分别為多少？\nao\nbo\nod\nyo\n横跨xy的電压\n横跨ab的電\n12V\nA.\n12 V\n6 V\nB.\n12 V\n6V\n6 V\nD.\n12 V\n2018-DSE-PHY1A-13\n16"
+ },
+ {
+  "paper": 1,
+  "qnum": 31,
+  "img": "img/pp/phys/2018/q31.webp",
+  "page": 20,
+  "crossPage": false,
+  "text": "31.\n下列哪项/哪些核反應有可能横成连锁反應？\nH + H - n + 2He\n(1)\n(2)\nuge + 1% + % - u + nde\n(3)\n只有(1)\nA.\n只有(2)\nB.\nC.\n只有(1)和(3)\nD.\n只有(2)和(3)"
+ },
+ {
+  "paper": 1,
+  "qnum": 32,
+  "img": "img/pp/phys/2018/q32.webp",
+  "page": 20,
+  "crossPage": false,
+  "text": "*32.\nX和Y為雨種放射性核素。一個X的原子跟一個Y的原子的實量比1：2。X和Y的半\n衰期分别為T和2T。倘雨個分别只含X和Y的樣本初始質量相同，經4T的时段筱，\n求X和Y未衰變的原子核数目之比。\nA.\n1:4\nB.\n1:2\nC.\n1:1\nD.\n2:1"
+ },
+ {
+  "paper": 1,
+  "qnum": 33,
+  "img": "img/pp/phys/2018/q33.webp",
+  "page": 20,
+  "crossPage": false,
+  "text": "*33.\n已知：質子質量=1.007276u\n中子質量=1.008665u\n1u=931MeV\n當2個質子和1個中子形成一個He原子核時，\n释出6.7MeV的能量。\nA.\nB.\n需要6.7MeV的能量。\nC.\n释出8.0MeV的能量。\nD.\n需要8.0MeV的能量。\n甲部完\n2018-DSE-PHY1A-14\n17"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 1,
+  "img": "img/pp/phys/2018/p2_1_q1.webp",
+  "page": 43,
+  "crossPage": false,
+  "text": "1.1一艘無動力太空船沿椭圆轨道地球運動。下列哪项/哪些描述正确？\n太空船的加速度恼常指向椭圆轨道的中心。\n(1)\n当太空船運動得最快时，其加速度的量值最大。\n(2)\n太空船在轨道上的重力势能保持不變。\n(3)\n只有(1)\nA.\nB.\n只有(2)\nC.\n只有(1)和(3)\nD.\n只有(2)和(3)\n地球表面的逃逸速度為11.2kms-\"。一太空探测器地球表面發射，當離地球極遠時其速率"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 2,
+  "img": "img/pp/phys/2018/p2_1_q2.webp",
+  "page": 43,
+  "crossPage": false,
+  "text": "1.2\n為6kms-\"。求太空探测器的發射速率，假設除發射期周外探測器作無動力飛行，而其他天\n體的影馨可忽略。\n12.7 km s-l\nA.\n15.6 km s-1\nB.\n16.4 km s-1\nC.\n17.2 km s-1\nD.\n下列哪项/哪些觀察皆可以托勒密地心模型和哥白尼日心模型解释？"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 3,
+  "img": "img/pp/phys/2018/p2_1_q3.webp",
+  "page": 43,
+  "crossPage": false,
+  "text": "下列哪项/哪些觀察皆可以托勒密地心模型和哥白尼日心模型解释？\n1.3\n(1)\n行星的亮度在一年之中呈現變化。\n(2)\n火星在天空的逆行運動。\n(3)\n金星在天空题示一完整的相循環。\n只有(1)\nA.\nB.\n只有(3)\nC.\n只有(1)和(2)\nD.\n只有(2)和(3)"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 4,
+  "img": "img/pp/phys/2018/p2_1_q4.webp",
+  "page": 43,
+  "crossPage": true,
+  "text": "较低温的氣體\n较低温的氣體\n（受粼近星\n的光所激發\n恒星\n一望遠镜X、Y和Z三個方向的光得到光。下列哪项為所得的光譜？\n發射線状譜\n吸收線状譜\n方向Y\nA.\n方向X\n方向Z\n方向X\n方向Z\n方向Y\nB.\n方向Z\n方向Y\n方向X\nC.\n方向Y\n方向X\n方向Z\nD.\n2018-DSE-PHY2-2\n40\n在此贴上電腦條碼\n一半径為R的恼星徙地球觀察時的视差為θ。下列哪项為该星對於地球上觀察者的角大"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 5,
+  "img": "img/pp/phys/2018/p2_1_q5.webp",
+  "page": 44,
+  "crossPage": false,
+  "text": "1.5\n小？\n4RO\nA.\nTAU\n2RO\nIAU\nRO\nC.\n1AU\nRO\nD.\n2AU"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 6,
+  "img": "img/pp/phys/2018/p2_1_q6.webp",
+  "page": 44,
+  "crossPage": false,
+  "text": "1.6\n下表显示四颗恒星的视星等和绝封星等。\n恒星\n視星等\n绝對星等\n-0.5\n-0.5\n-1.5\n-2\n-2.5\n哪一恼星離地球最遠？\nA.\nB.\nC.\nD."
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 7,
+  "img": "img/pp/phys/2018/p2_1_q7.webp",
+  "page": 44,
+  "crossPage": true,
+  "text": "1.7\n下圖显示有關恒星P、Q和R的绝對星等以及表面温度的资料。\n封星等增加\n表面度增加\n如果Q主序星，試按恒星半径的升序排列P、Q和R。\nA.\nd>>0\nB.\nC.\nD.\n2018-DSE-PHY2-3\n41\n圖示一典型星系的侧視圖，其包含一個半為R的球状核以及数條旋臂。觀察题示核内的恒"
+ },
+ {
+  "paper": 2,
+  "part": "Q1",
+  "qnum": 8,
+  "img": "img/pp/phys/2018/p2_1_q8.webp",
+  "page": 45,
+  "crossPage": false,
+  "text": "1.8\n星星系中心C旋转就好像核為一固體。预期旋臂上的恒星C的旋转是遵徙开普勒第三定\n律，但觀察示它們以相若的恒速旋转。\n星系中心C\n旋臂\n球状核\n哪一線圖最能显示恼星的旋转调期T跟其舆C的距離r的化？（實線代表觀察所得结果，而\n虚線则代表预期的结果。）\nB.\nA.\nD.\nC.\n42\n2018-DSE-PHY2-4"
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 1,
+  "img": "img/pp/phys/2018/p2_2_q1.webp",
+  "page": 47,
+  "crossPage": false,
+  "text": "2.1徙瑟福散射實驗可推算出一α粒子趣近一金原子時最接近的距離。该距離為下列哪项的上\n限之最佳估算？\nA.\nα粒子的半径\n金原子的半倒\nB.\n金原子核的半径\nC.\nD.\n金箔的厚度"
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 2,
+  "img": "img/pp/phys/2018/p2_2_q2.webp",
+  "page": 47,
+  "crossPage": false,
+  "text": "2.2下列哪项/哪些是玻丽原子模型的假設？\n(1)\n電子的轨道半径是量子化的。\n原子核舆一電子之周的電力為圆周谨動提供了向心力。\n(2)\n一在轨道上運動的電子其總能量保持不變。\n(3)\n只有(2)\nA.\n只有(3)\nB.\n只有(1)和(2)\nC.\nD.\n(1)(2)和(3)"
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 3,
+  "img": "img/pp/phys/2018/p2_2_q3.webp",
+  "page": 47,
+  "crossPage": false,
+  "text": "2.3\n下列哪些有開光譜的述是正确的？\n一加熟至白热的棒發射出連绩光。\n(1)\n一元素其吸收光譜中的暗線跟该元素發射光譜中的亮的频率合。\n(2)\n(3)\n一元素的原子光譜是其原子内有能级存在的證。\n只有(1)和(2)\nA.\nB.\n只有（1)和(3)\n只有(2)和(3)\nC.\nD.\n(1)(2)和(3)\n根據玻翻原子模型，當一氧原子的電子较内轨道罐至半倒较大的轨道，這氢原子可能曾"
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 4,
+  "img": "img/pp/phys/2018/p2_2_q4.webp",
+  "page": 47,
+  "crossPage": true,
+  "text": "2.4\n吸收一光子，而其電子的動能减少。\nA.\n吸收一光子，而其電子的動能增加。\nB.\n發射一光子，而其電子的動能减少。\nC.\n發射一光子，而其電子的動能增加。\nD.\n44\n2018-DSE-PHY2-6\n在此贴上電腦條碼"
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 5,
+  "img": "img/pp/phys/2018/p2_2_q5.webp",
+  "page": 48,
+  "crossPage": false,
+  "text": "2.5一些魔於第二受激愈（即n=3）的氢原子，其最终產生的光譜由一系列分立组成。這光譜有\n多少條不同波的譜線？\nA.\nB.\nC.\nD."
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 6,
+  "img": "img/pp/phys/2018/p2_2_q6.webp",
+  "page": 48,
+  "crossPage": false,
+  "text": "2.6\n每個質量篇m而電荷為e的電子，於透射電子题微镜（TEM）中被加速。如果電子的德布意\n波長為，估算TEM的加速電压。\nh2\nA.\nmex?\nB.\n2me^2\nmex?\nC.\nh2\nD."
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 7,
+  "img": "img/pp/phys/2018/p2_2_q7.webp",
+  "page": 48,
+  "crossPage": false,
+  "text": "2.7\n下列有聞棉描隧穿题微镜（STM）的迹，哪项/哪些是正碓的？\n(1)\n其運作有如光學显微镜，除以高能電子束取代可見光及以磁場如透镜般運作。\n(2)\n它可用以显示一傅尊表面的原子排列。\n(3)\n隧穿電流的量值取决於所探究的表面舆STM探頭的距。\n只有(1)\nA.\nB.\n只有(3)\nC.\n只有(2)和(3)\nD.\n(1)(2)和(3)"
+ },
+ {
+  "paper": 2,
+  "part": "Q2",
+  "qnum": 8,
+  "img": "img/pp/phys/2018/p2_2_q8.webp",
+  "page": 48,
+  "crossPage": false,
+  "text": "2.8\n下列哪项述不正确？\nA.\n银的纳米粒子所呈現的顏色有别於银為整體時的\n顏色。\nB.\n由於鎖石没有自由電子，它是不良遵熬體和不良\n遵電體。\nC.\n一條纳米碳管较相同尺寸的鋼强勒。\nD.\n碳布克球例如C6o是由碳原子组成的空心的髓。\n2018-DSE-PHY2-7\n45"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 1,
+  "img": "img/pp/phys/2018/p2_3_q1.webp",
+  "page": 51,
+  "crossPage": false,
+  "text": "3.1混合動力車所配備内燃機的功率一般较汽油車的低，這是因為\n混合動力車的最大功率输出可由内燃機辅以電動機提供。\n(1) \n混合動力車内燃機的能源效益较汽油車的高。\n(2)\n功率较小的内燃機每罩位功率输出所需運作成本较低。\n(3)\n只有(1)\nA.\nB.\n只有(3)\nC.\n只有(1)和(2)\nD.\n只有(2)和(3)"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 2,
+  "img": "img/pp/phys/2018/p2_3_q2.webp",
+  "page": 51,
+  "crossPage": false,
+  "text": "3.2地下鐵路列車谨送每位乘客每1km所造成的二氧化碳排放量约50g，而乘搭汽車的则超過\n200g°原因可能是\n(1)\n地下鐵路列車和汽車本身的移動亦需能量。\n(2)\n地下路列車運送每位乘客1km的能源效益较高。\n(3)\n產生能量予地下鐵路列車，不涉及燃烧化石燃料。\n只有(1)\nA.\n只有(2)\nB.\n只有(1)和(3)\nC.\n只有(2)和(3)\nD.\n冷御能力\n=2的空調機，其冷御能力為746W。估算其释放至室外環境的熱排放率。"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 3,
+  "img": "img/pp/phys/2018/p2_3_q3.webp",
+  "page": 51,
+  "crossPage": false,
+  "text": "=2的空調機，其冷御能力為746W。估算其释放至室外環境的熱排放率。\n3.3\n電功率输入\nA.\n373W\nB.\n746W\nC.\n1119W\nD.\n1492W"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 4,
+  "img": "img/pp/phys/2018/p2_3_q4.webp",
+  "page": 51,
+  "crossPage": true,
+  "text": "3.4下列哪项令微波可用以煮食？\n微波的能量只在食物表面吸收，之俊籍傅尊傅到食物裹面。\n(1)\n(2)\n由於每一水分子内電荷分怖不均勾，水分子是带極性。\n(3)\n微波的電場不断改。\n只有(1)\nA.\nB.\n只有(2)\nC.\n只有(1)和(3)\nD.\n只有(2)和(3)\n48\n2018-DSE-PHY2-10"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 5,
+  "img": "img/pp/phys/2018/p2_3_q5.webp",
+  "page": 52,
+  "crossPage": false,
+  "text": "3.5一個封阴的膠箱载有一冰瑰，箱壁的厚度為2cm而膠的熟率為0.03Wm-lc-1。\n内表面的\n外表面的\n温度篇10°℃\n温度篇20℃\n膠箱壁内表面和外表面的温度分别10℃和20℃。膠箱内舆外的熱交换率（每罩位面）是\n多少？熟流的方向為何？\n熟交换率\n熟流的方向\n(每罩位面）\n15 Wm-2\nA.\n流入箱内\n15 Wm-2\nB.\n流出箱外\n36 Wm-2\nC.\n流入箱内\n36 Wm2\nD.\n流出箱外"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 6,
+  "img": "img/pp/phys/2018/p2_3_q6.webp",
+  "page": 52,
+  "crossPage": false,
+  "text": "3.6\n下列哪项有房屋及其特徽的述必定正确？\nA.\n较深色的物料的熟傅尊效率较差。\nB.\n在寒冷地方的房屋最好有较高的總熟傅送值\n(OTTV)。\nC.\n房屋的壁乐成白色可减低房屋的熱傅送值\n(OTTV)。\nD.\n房屋的贈壁成白色可增加阳光的反射。\n風以速率√正面吹着一台風力輪發電機，使產生某電功率翰出。倘輪機扇葉的長度增加"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 7,
+  "img": "img/pp/phys/2018/p2_3_q7.webp",
+  "page": 52,
+  "crossPage": false,
+  "text": "風以速率√正面吹着一台風力輪發電機，使產生某電功率翰出。倘輪機扇葉的長度增加\n3.7\n25%而輪發電機的整體效率保持不變，估算正面吹着輪機的風速能使其產生相同的電功\n率输出。\n0.59v\nA.\nB.\n0.64v\nC.\n0.86 v\nD.\n0.93 v"
+ },
+ {
+  "paper": 2,
+  "part": "Q3",
+  "qnum": 8,
+  "img": "img/pp/phys/2018/p2_3_q8.webp",
+  "page": 52,
+  "crossPage": false,
+  "text": "3.8在一核反應堆中，-235用作裂變燃料以發電。當铀-235進行核裂變，其質量的0.08%转换\n成能量。倘该能量的20%為電能使產生500MW的電功率，估算轴-235每秒的用量。\n1.4 × 10 kg\nA.\n3.5 ×10~kg\nB.\n8.2×10-kg\nC.\n1.0 × 102 kg\nD.\n2018-DSE-PHY2-11\n49"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 1,
+  "img": "img/pp/phys/2018/p2_4_q1.webp",
+  "page": 54,
+  "crossPage": false,
+  "text": "4.1\n下列為空氣以及眼睛各组分的折射率。哪一封介質由折射造成最大程度的屈光？\n折射率\n1.00\n角膜\n1.38\n水状液\n1.34\n晶體表面\n1.39\n晶體中心\n1.41\n晶體表面-晶體中心\nA.\nB.\n水状液-晶體表面\nC.\n角膜-水状液\n空氟-角膜\nD."
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 2,
+  "img": "img/pp/phys/2018/p2_4_q2.webp",
+  "page": 54,
+  "crossPage": false,
+  "text": "4.2\n明视覺的近點距離為20cm，而遠點距離则250cm。如果他配戴眼镜以纠正其遠點至無\n限遠，需配戴何種眼镜？戴眼镜俊其近點距離是多少？\n眼镜种類\n近點距離\n(戴眼鏡筱）\n凸透镜\nA.\n18.5cm\n凹透镜\nB.\n18.5cm\n凸透镜\nC.\n21.7 cm\n凹透镜\nD.\n21.7cm"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 3,
+  "img": "img/pp/phys/2018/p2_4_q3.webp",
+  "page": 54,
+  "crossPage": true,
+  "text": "4.3以下為P和Q雨人聪覺一的線圖。\n聲强级/dB\n频率/Hz\n下列哪些述必定正确？\n(1)\n對於非常低频的聲音，P和Q的覺敏度相同。\nP不常得到高频聲音，除非聲波的振幅很大。\n(2)\n(3)\nQ力缺损。\n只有(1)和(2)\nA.\nB.\n只有(1)和(3)\nC.\n只有(2)和(3)\nD.\n(1) (2)和 (3)\n2018-DSE-PHY2-13\n51"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 4,
+  "img": "img/pp/phys/2018/p2_4_q4.webp",
+  "page": 55,
+  "crossPage": false,
+  "text": "4.4一细小的揚聲器發出一聲音，於距揚聲器5m魔量得40dB的聲强级。現把揚聲器的功率输\n出减半，亚於10m再量度其聲强级。聲强级改的百分數多少？\n12.5%\nA.\nB.\n15.1%\nC.\n22.6%\nD.\n25.0%"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 5,
+  "img": "img/pp/phys/2018/p2_4_q5.webp",
+  "page": 55,
+  "crossPage": false,
+  "text": "4.5如圖所示，一内窥镜所用光鐵的外屑包覆着折射率跟織芯不同的物料以防漏光。於無漏光的\n情况下最大的入射角imax為38.4°，求包覆屑物料的折射率。已知：鐵芯的折射率=1.55\n包覆屑\n鐵芯\n=38.4°\nmax\nA.\n1.69\nB.\n1.42\nC.\n1.33\nD.\n1.16\n下列有開放射性核素成像（RNI）的述，哪些正确？"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 6,
+  "img": "img/pp/phys/2018/p2_4_q6.webp",
+  "page": 55,
+  "crossPage": false,
+  "text": "下列有開放射性核素成像（RNI）的述，哪些正确？\n4.6\n(1)\nRNI可评估身體器官的功能\n(2)\nRNI可诊断甲状線的周题。\n(3)\nRNI舆電腦断造影（CT）的空間解像度同良好。\nA.\n只有（1)和(2)\nB.\n只有(1)和(3)\nC.\n只有(2)和(3)\nD.\n(1)·(2)和(3)"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 7,
+  "img": "img/pp/phys/2018/p2_4_q7.webp",
+  "page": 55,
+  "crossPage": true,
+  "text": "4.7一伽瑪源於1m遠的一點產生3500s-的已修正計数率。至少需多厚的混凝土才使在同一點\n的已修正計数率减至低於200s-？已知：混凝土的半值厚度為60.5mm。\n40cm\nA.\n25 cm\nB.\n15 cm\nC.\n10cm\nD.\n52\n2018-DSE-PHY2-14"
+ },
+ {
+  "paper": 2,
+  "part": "Q4",
+  "qnum": 8,
+  "img": "img/pp/phys/2018/p2_4_q8.webp",
+  "page": 56,
+  "crossPage": false,
+  "text": "4.8如圖所示，一配對了探測器的X-射線源可水平移動以棉描身體某部分（包含组織P和Q）。以\n下哪一線圖正确顏示所探測到X-射線的强度變化？已知：P的衰减数较Q的大。\nX-射源\n身體某部分\nX-射線探測器\nA.\nB.\n强度\nC.\nD.\n2018-DSE-PHY2-15\n53"
+ }
+]

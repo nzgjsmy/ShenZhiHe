@@ -1,0 +1,2530 @@
+{
+ "id": "lq1_phys",
+ "title": "DSE 物理 卷一乙部（結構式題目）",
+ "description": "物理科卷一乙部（Section B）結構式題目，2012–2025。題目以原卷頁圖呈現（含圖表與答題橫線），題解整理中。",
+ "schema": "lq-v1",
+ "paper": 1,
+ "years": {
+  "2012": [
+   {
+    "id": "lq_phys_2012_q1",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q01p1.webp",
+     "img/lq/phys/2012/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2012_q2",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q02p1.webp",
+     "img/lq/phys/2012/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 4,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2012_q3",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q03p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 27
+   },
+   {
+    "id": "lq_phys_2012_q4",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q04p1.webp",
+     "img/lq/phys/2012/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 28
+   },
+   {
+    "id": "lq_phys_2012_q5",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q05p1.webp",
+     "img/lq/phys/2012/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 30
+   },
+   {
+    "id": "lq_phys_2012_q6",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q06p1.webp",
+     "img/lq/phys/2012/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 32
+   },
+   {
+    "id": "lq_phys_2012_q7",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q07p1.webp",
+     "img/lq/phys/2012/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 34
+   },
+   {
+    "id": "lq_phys_2012_q8",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q08p1.webp",
+     "img/lq/phys/2012/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 36
+   },
+   {
+    "id": "lq_phys_2012_q9",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q09p1.webp",
+     "img/lq/phys/2012/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 38
+   },
+   {
+    "id": "lq_phys_2012_q10",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q10p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 40
+   },
+   {
+    "id": "lq_phys_2012_q11",
+    "year": "2012",
+    "paper": 1,
+    "qnum": "11",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2012/q11p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 41
+   }
+  ],
+  "2013": [
+   {
+    "id": "lq_phys_2013_q1",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q01p1.webp",
+     "img/lq/phys/2013/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 24,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q2",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q02p1.webp",
+     "img/lq/phys/2013/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 26,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q3",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q03p1.webp",
+     "img/lq/phys/2013/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 28,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q4",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q04p1.webp",
+     "img/lq/phys/2013/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 30,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q5",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q05p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 5,
+    "page": 31,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q6",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q06p1.webp",
+     "img/lq/phys/2013/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 32,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q7",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q07p1.webp",
+     "img/lq/phys/2013/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 34,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q8",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q08p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 36,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q9",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q09p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 37,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q10",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q10p1.webp",
+     "img/lq/phys/2013/q10p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 38,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2013_q11",
+    "year": "2013",
+    "paper": 1,
+    "qnum": "11",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2013/q11p1.webp",
+     "img/lq/phys/2013/q11p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 4,
+    "page": 40,
+    "needsReview": true
+   }
+  ],
+  "2014": [
+   {
+    "id": "lq_phys_2014_q1",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q01p1.webp",
+     "img/lq/phys/2014/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 23
+   },
+   {
+    "id": "lq_phys_2014_q2",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q02p1.webp",
+     "img/lq/phys/2014/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 25
+   },
+   {
+    "id": "lq_phys_2014_q3",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q03p1.webp",
+     "img/lq/phys/2014/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 27
+   },
+   {
+    "id": "lq_phys_2014_q4",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q04p1.webp",
+     "img/lq/phys/2014/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 29
+   },
+   {
+    "id": "lq_phys_2014_q5",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q05p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 31
+   },
+   {
+    "id": "lq_phys_2014_q6",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q06p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 32
+   },
+   {
+    "id": "lq_phys_2014_q7",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q07p1.webp",
+     "img/lq/phys/2014/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 33
+   },
+   {
+    "id": "lq_phys_2014_q8",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q08p1.webp",
+     "img/lq/phys/2014/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 35
+   },
+   {
+    "id": "lq_phys_2014_q9",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q09p1.webp",
+     "img/lq/phys/2014/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 37
+   },
+   {
+    "id": "lq_phys_2014_q10",
+    "year": "2014",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2014/q10p1.webp",
+     "img/lq/phys/2014/q10p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 39
+   }
+  ],
+  "2015": [
+   {
+    "id": "lq_phys_2015_q1",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q01p1.webp",
+     "img/lq/phys/2015/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 5,
+    "page": 23
+   },
+   {
+    "id": "lq_phys_2015_q2",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q02p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2015_q3",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q03p1.webp",
+     "img/lq/phys/2015/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 25
+   },
+   {
+    "id": "lq_phys_2015_q4",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q04p1.webp",
+     "img/lq/phys/2015/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 27
+   },
+   {
+    "id": "lq_phys_2015_q5",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q05p1.webp",
+     "img/lq/phys/2015/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 29
+   },
+   {
+    "id": "lq_phys_2015_q6",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q06p1.webp",
+     "img/lq/phys/2015/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 31
+   },
+   {
+    "id": "lq_phys_2015_q7",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q07p1.webp",
+     "img/lq/phys/2015/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 33
+   },
+   {
+    "id": "lq_phys_2015_q8",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q08p1.webp",
+     "img/lq/phys/2015/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 13,
+    "page": 35
+   },
+   {
+    "id": "lq_phys_2015_q9",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q09p1.webp",
+     "img/lq/phys/2015/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 37
+   },
+   {
+    "id": "lq_phys_2015_q10",
+    "year": "2015",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2015/q10p1.webp",
+     "img/lq/phys/2015/q10p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 39
+   }
+  ],
+  "2016": [
+   {
+    "id": "lq_phys_2016_q1",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q01p1.webp",
+     "img/lq/phys/2016/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 20
+   },
+   {
+    "id": "lq_phys_2016_q2",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q02p1.webp",
+     "img/lq/phys/2016/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 22
+   },
+   {
+    "id": "lq_phys_2016_q3",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q03p1.webp",
+     "img/lq/phys/2016/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2016_q4",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q04p1.webp",
+     "img/lq/phys/2016/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2016_q5",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q05p1.webp",
+     "img/lq/phys/2016/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 28
+   },
+   {
+    "id": "lq_phys_2016_q6",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q06p1.webp",
+     "img/lq/phys/2016/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 30
+   },
+   {
+    "id": "lq_phys_2016_q7",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q07p1.webp",
+     "img/lq/phys/2016/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 32
+   },
+   {
+    "id": "lq_phys_2016_q8",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q08p1.webp",
+     "img/lq/phys/2016/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 34
+   },
+   {
+    "id": "lq_phys_2016_q9",
+    "year": "2016",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2016/q09p1.webp",
+     "img/lq/phys/2016/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 36
+   }
+  ],
+  "2017": [
+   {
+    "id": "lq_phys_2017_q1",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q01p1.webp",
+     "img/lq/phys/2017/q01p2.webp",
+     "img/lq/phys/2017/q01p3.webp",
+     "img/lq/phys/2017/q01p4.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 23
+   },
+   {
+    "id": "lq_phys_2017_q3",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q03p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 4,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2017_q4",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q04p1.webp",
+     "img/lq/phys/2017/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 27
+   },
+   {
+    "id": "lq_phys_2017_q5",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q05p1.webp",
+     "img/lq/phys/2017/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 29
+   },
+   {
+    "id": "lq_phys_2017_q6",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q06p1.webp",
+     "img/lq/phys/2017/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 31
+   },
+   {
+    "id": "lq_phys_2017_q7",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q07p1.webp",
+     "img/lq/phys/2017/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 33
+   },
+   {
+    "id": "lq_phys_2017_q8",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q08p1.webp",
+     "img/lq/phys/2017/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 35
+   },
+   {
+    "id": "lq_phys_2017_q9",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q09p1.webp",
+     "img/lq/phys/2017/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 37
+   },
+   {
+    "id": "lq_phys_2017_q10",
+    "year": "2017",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2017/q10p1.webp",
+     "img/lq/phys/2017/q10p2.webp",
+     "img/lq/phys/2017/q10p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 39
+   }
+  ],
+  "2018": [
+   {
+    "id": "lq_phys_2018_q1",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q01p1.webp",
+     "img/lq/phys/2018/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 5,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2018_q2",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q02p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 25
+   },
+   {
+    "id": "lq_phys_2018_q3",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q03p1.webp",
+     "img/lq/phys/2018/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 5,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2018_q4",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q04p1.webp",
+     "img/lq/phys/2018/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 28
+   },
+   {
+    "id": "lq_phys_2018_q5",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q05p1.webp",
+     "img/lq/phys/2018/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 30
+   },
+   {
+    "id": "lq_phys_2018_q6",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q06p1.webp",
+     "img/lq/phys/2018/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 32
+   },
+   {
+    "id": "lq_phys_2018_q7",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q07p1.webp",
+     "img/lq/phys/2018/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 34
+   },
+   {
+    "id": "lq_phys_2018_q8",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q08p1.webp",
+     "img/lq/phys/2018/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 36
+   },
+   {
+    "id": "lq_phys_2018_q9",
+    "year": "2018",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2018/q09p1.webp",
+     "img/lq/phys/2018/q09p2.webp",
+     "img/lq/phys/2018/q09p3.webp",
+     "img/lq/phys/2018/q09p4.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 20,
+    "page": 38
+   }
+  ],
+  "2019": [
+   {
+    "id": "lq_phys_2019_q1",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q01p1.webp",
+     "img/lq/phys/2019/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2019_q2",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q02p1.webp",
+     "img/lq/phys/2019/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2019_q3",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q03p1.webp",
+     "img/lq/phys/2019/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 28
+   },
+   {
+    "id": "lq_phys_2019_q4",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q04p1.webp",
+     "img/lq/phys/2019/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 30
+   },
+   {
+    "id": "lq_phys_2019_q5",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q05p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 32
+   },
+   {
+    "id": "lq_phys_2019_q6",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q06p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 33
+   },
+   {
+    "id": "lq_phys_2019_q7",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q07p1.webp",
+     "img/lq/phys/2019/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 34
+   },
+   {
+    "id": "lq_phys_2019_q8",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q08p1.webp",
+     "img/lq/phys/2019/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 36
+   },
+   {
+    "id": "lq_phys_2019_q9",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q09p1.webp",
+     "img/lq/phys/2019/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 38
+   },
+   {
+    "id": "lq_phys_2019_q10",
+    "year": "2019",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2019/q10p1.webp",
+     "img/lq/phys/2019/q10p2.webp",
+     "img/lq/phys/2019/q10p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 40
+   }
+  ],
+  "2020": [
+   {
+    "id": "lq_phys_2020_q1",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q01p1.webp",
+     "img/lq/phys/2020/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2020_q2",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q02p1.webp",
+     "img/lq/phys/2020/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 13,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2020_q3",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q03p1.webp",
+     "img/lq/phys/2020/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 28
+   },
+   {
+    "id": "lq_phys_2020_q4",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q04p1.webp",
+     "img/lq/phys/2020/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 30
+   },
+   {
+    "id": "lq_phys_2020_q5",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q05p1.webp",
+     "img/lq/phys/2020/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 14,
+    "page": 32
+   },
+   {
+    "id": "lq_phys_2020_q7",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q07p1.webp",
+     "img/lq/phys/2020/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 34
+   },
+   {
+    "id": "lq_phys_2020_q8",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q08p1.webp",
+     "img/lq/phys/2020/q08p2.webp",
+     "img/lq/phys/2020/q08p3.webp",
+     "img/lq/phys/2020/q08p4.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 19,
+    "page": 36
+   },
+   {
+    "id": "lq_phys_2020_q10",
+    "year": "2020",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2020/q10p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 5,
+    "page": 40
+   }
+  ],
+  "2021": [
+   {
+    "id": "lq_phys_2021_q1",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q01p1.webp",
+     "img/lq/phys/2021/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 23
+   },
+   {
+    "id": "lq_phys_2021_q2",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q02p1.webp",
+     "img/lq/phys/2021/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 25
+   },
+   {
+    "id": "lq_phys_2021_q3",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q03p1.webp",
+     "img/lq/phys/2021/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 27
+   },
+   {
+    "id": "lq_phys_2021_q4",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q04p1.webp",
+     "img/lq/phys/2021/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 29
+   },
+   {
+    "id": "lq_phys_2021_q5",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q05p1.webp",
+     "img/lq/phys/2021/q05p2.webp",
+     "img/lq/phys/2021/q05p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 31
+   },
+   {
+    "id": "lq_phys_2021_q6",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q06p1.webp",
+     "img/lq/phys/2021/q06p2.webp",
+     "img/lq/phys/2021/q06p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 14,
+    "page": 34
+   },
+   {
+    "id": "lq_phys_2021_q7",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q07p1.webp",
+     "img/lq/phys/2021/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 37
+   },
+   {
+    "id": "lq_phys_2021_q8",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q08p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 39
+   },
+   {
+    "id": "lq_phys_2021_q9",
+    "year": "2021",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2021/q09p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 5,
+    "page": 40
+   }
+  ],
+  "2022": [
+   {
+    "id": "lq_phys_2022_q1",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q01p1.webp",
+     "img/lq/phys/2022/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 24,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q2",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q02p1.webp",
+     "img/lq/phys/2022/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 26,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q3",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q03p1.webp",
+     "img/lq/phys/2022/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 28,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q4",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q04p1.webp",
+     "img/lq/phys/2022/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 30,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q5",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q05p1.webp",
+     "img/lq/phys/2022/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 32,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q6",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q06p1.webp",
+     "img/lq/phys/2022/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 34,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q7",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q07p1.webp",
+     "img/lq/phys/2022/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 36,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q8",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q08p1.webp",
+     "img/lq/phys/2022/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 38,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q9",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q09p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 40,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2022_q10",
+    "year": "2022",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2022/q10p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 41,
+    "needsReview": true
+   }
+  ],
+  "2023": [
+   {
+    "id": "lq_phys_2023_q1",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q01p1.webp",
+     "img/lq/phys/2023/q01p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 16,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q2",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q02p1.webp",
+     "img/lq/phys/2023/q02p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 18,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q3",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q03p1.webp",
+     "img/lq/phys/2023/q03p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 20,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q4",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q04p1.webp",
+     "img/lq/phys/2023/q04p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 22,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q5",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q05p1.webp",
+     "img/lq/phys/2023/q05p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 24,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q6",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q06p1.webp",
+     "img/lq/phys/2023/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 26,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q7",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q07p1.webp",
+     "img/lq/phys/2023/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 28,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q8",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q08p1.webp",
+     "img/lq/phys/2023/q08p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 9,
+    "page": 30,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2023_q9",
+    "year": "2023",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2023/q09p1.webp",
+     "img/lq/phys/2023/q09p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 32,
+    "needsReview": true
+   }
+  ],
+  "2024": [
+   {
+    "id": "lq_phys_2024_q1",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q01p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 16
+   },
+   {
+    "id": "lq_phys_2024_q2",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q02p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 17
+   },
+   {
+    "id": "lq_phys_2024_q3",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q03p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 18
+   },
+   {
+    "id": "lq_phys_2024_q4",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q04p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 19
+   },
+   {
+    "id": "lq_phys_2024_q5",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q05p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 4,
+    "page": 20
+   },
+   {
+    "id": "lq_phys_2024_q6",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q06p1.webp",
+     "img/lq/phys/2024/q06p2.webp",
+     "img/lq/phys/2024/q06p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 11,
+    "page": 21
+   },
+   {
+    "id": "lq_phys_2024_q8",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q08p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 24
+   },
+   {
+    "id": "lq_phys_2024_q9",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q09p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 25
+   },
+   {
+    "id": "lq_phys_2024_q10",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q10p1.webp",
+     "img/lq/phys/2024/q10p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 26
+   },
+   {
+    "id": "lq_phys_2024_q11",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "11",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q11p1.webp",
+     "img/lq/phys/2024/q11p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 7,
+    "page": 28
+   },
+   {
+    "id": "lq_phys_2024_q12",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "12",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q12p1.webp",
+     "img/lq/phys/2024/q12p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 30
+   },
+   {
+    "id": "lq_phys_2024_q13",
+    "year": "2024",
+    "paper": 1,
+    "qnum": "13",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2024/q13p1.webp",
+     "img/lq/phys/2024/q13p2.webp",
+     "img/lq/phys/2024/q13p3.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 32
+   }
+  ],
+  "2025": [
+   {
+    "id": "lq_phys_2025_q1",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "1",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q01p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 0,
+    "page": 18,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q2",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "2",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q02p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 18,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q3",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "3",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q03p1.webp",
+     "img/lq/phys/2025/q03p2.webp",
+     "img/lq/phys/2025/q03p3.webp",
+     "img/lq/phys/2025/q03p4.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 10,
+    "page": 19,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q5",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "5",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q05p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 4,
+    "page": 22,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q6",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "6",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q06p1.webp",
+     "img/lq/phys/2025/q06p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 8,
+    "page": 23,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q7",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "7",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q07p1.webp",
+     "img/lq/phys/2025/q07p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 25,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q8",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "8",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q08p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 27,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q9",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "9",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q09p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 6,
+    "page": 28,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q10",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "10",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q10p1.webp",
+     "img/lq/phys/2025/q10p2.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 12,
+    "page": 29,
+    "needsReview": true
+   },
+   {
+    "id": "lq_phys_2025_q11",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "11",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q11p1.webp",
+     "img/lq/phys/2025/q11p2.webp",
+     "img/lq/phys/2025/q11p3.webp",
+     "img/lq/phys/2025/q11p4.webp",
+     "img/lq/phys/2025/q11p5.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 21,
+    "page": 31,
+    "needsReview": true
+   }
+  ]
+ }
+}

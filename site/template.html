@@ -5633,7 +5633,7 @@ function viewWrong(){
   const ppAll=[];
   const PPY=(SUB&&SUB._pastpaper&&SUB._pastpaper.years)||{};
   Object.keys(PPY).forEach(y=>PPY[y].forEach(q=>{ if(W.has(q.id)) ppAll.push(q); }));
-  ppAll.sort((a,b)=> a.year===b.year? a.qnum-b.qnum : (a.year<b.year?-1:1));
+  ppAll.sort((a,b)=> a.year===b.year? ppQKey(a)-ppQKey(b) : (a.year<b.year?-1:1));
 
   const active=WB_TAB!=='fixed';
   const quizList = quizAll.filter(q=> active ? !FX.has(q.id) : FX.has(q.id));
@@ -5720,7 +5720,8 @@ function ppLvl(p){return p>=80?'容易':(p>=60?'中等':(p>=40?'偏難':'極難'
 function ppCls(p){return p>=80?'e':(p>=60?'m':(p>=40?'h':'vh'));}
 /* 有些科目的真題不用「章號」分類（數學卷二只有甲部／乙部），
    這些 key 的名稱直接寫在這裡，ppChTag 對它們回空字串，避免顯示成 Ch01。 */
-const PP_TOPIC_EXTRA={'ma1':'甲部 · 選擇題 Q1–30','ma2':'乙部 · 選擇題 Q31–45'};
+const PP_TOPIC_EXTRA={'ma1':'甲部 · 選擇題 Q1–30','ma2':'乙部 · 選擇題 Q31–45',
+  'astro':'天文與航天科學','atomic':'原子世界 · 選修','energy':'能量與能源 · 選修','med':'醫學物理 · 選修'};
 function ppTopicName(k){
   if(k==='zz') return '未分類';
   if(Object.prototype.hasOwnProperty.call(PP_TOPIC_EXTRA,k)) return PP_TOPIC_EXTRA[k];
@@ -5770,6 +5771,9 @@ function ppSentences(src){
    排序用 ppChNo（章號）+ ppChTag（章內字母），這樣 1A<1B<1C<2A<…<6<8 才正確。 */
 function ppChTag(k){
   if(k==='zz') return '';
+  /* 物理筆記沒有「章號」概念（課題 id 是 heat1／mech7），
+     硬套 ChNN 會出現 Ch01–Ch10 與化學標籤混淆，這裡直接不加前綴。 */
+  if(typeof SUB!=='undefined'&&SUB&&SUB.id==='phys') return '';
   if(Object.prototype.hasOwnProperty.call(PP_TOPIC_EXTRA,k)) return '';
   const t=(typeof TMAP!=='undefined')&&TMAP[k];
   const pdf=String((t&&t.pdf)||'');
@@ -5791,6 +5795,9 @@ function ppChLab(k){
   const name=ppTopicName(k);
   return tag?tag+' '+name:name;
 }
+/* 物理卷二 MC 的題號是「1.3」（部.題），不能直接做減法排序；
+   用 paper*1000+qnum 做統一排序鍵，卷一在前、卷二在後。 */
+function ppQKey(q){ const p=(q&&q.paper)||1; const n=parseFloat(q&&q.qnum); return p*1000+(isNaN(n)?0:n); }
 function ppYearLab(y){
   return y==='PP'?'PP 練習卷':(y==='SP'?'SP 樣本試卷':y+' 年');
 }
@@ -5798,11 +5805,13 @@ function ppCard(q){
   const opts=q.options||[];
   const qImg=q.qImg?`<div class="ppqimg"><img class="pplazy" data-src="${esc(q.qImg)}" alt="${q.year} Q${q.qnum} 原卷" decoding="async"><div class="ppimgnote">${esc(q.qImgNote||'此題文字 OCR 未能可靠還原，顯示原卷該題區域。')}</div></div>`:'';
   const optImg=q.optImg?`<div class="ppoptimg"><img class="pplazy" data-src="${esc(q.optImg)}" alt="${q.year} Q${q.qnum} 選項圖" decoding="async"></div>`:'';
-  const oh=(q.optImg||q.qImg)
+  const oh=q.deleted
+    ? `<div class="ppfig">此題為考評局當年的「刪除題」，不計分、無官方答案；僅保留原卷題目供參考。</div>`
+    : ((q.optImg||q.qImg)
     ? `<div class="ppopts letters">${['A','B','C','D'].map(k=>`<button class="ppo letter" data-k="${k}" onclick="ppPick(this,'${esc(q.id)}','${k}')"><b>${k}</b></button>`).join('')}</div>`
     : (opts.length
       ? `<div class="ppopts">${opts.map(o=>`<button class="ppo" data-k="${esc(o.k)}" onclick="ppPick(this,'${esc(q.id)}','${esc(o.k)}')"><b>${esc(o.k)}</b><span>${esc(o.v)}</span></button>`).join('')}</div>`
-      : `<div class="ppfig">此題選項為圖片，請對照原卷作答。</div>`);
+      : `<div class="ppfig">此題選項為圖片，請對照原卷作答。</div>`));
   const isSample=(q.year==='PP'||q.year==='SP');
   /* 題解來源徽章：notes＝依筆記整理；self＝本站自編（數學卷二全部是自編，
      因為原卷只給答案表，沒有評卷參考）。 */
@@ -5819,10 +5828,10 @@ function ppCard(q){
   // ⚠️ PP = Practice Paper（練習卷）；SP = Sample Paper（樣本試卷）。別搞反。
   const yrLab=q.year==='PP'?'PP 練習卷':(q.year==='SP'?'SP 樣本試卷':q.year);
   return `<div class="ppq" data-ans="${esc(q.answer||'')}" data-id="${esc(q.id)}">
-    <div class="ppqh"><span class="ppy">${yrLab}</span><span class="ppqn">Q${q.qnum}</span>
+    <div class="ppqh"><span class="ppy">${yrLab}</span><span class="ppqn">${q.paper===2?'卷二 ':''}Q${q.qnum}</span>
       <span class="pptag">${esc(ppTopicName(q.topic))}</span>
       ${q.ocr?'<span class="ppocr" title="此题由 OCR 还原，文字可能有错字">OCR</span>':''}
-      ${q.pct>0?`<span class="pppct ${ppCls(q.pct)}">答對率 ${q.pct}%</span>`:'<span class="pppct">PP／SP · 無官方得分率</span>'}</div>
+      ${q.deleted?'<span class="pppct">官方刪除題</span>':(q.pct>0?`<span class="pppct ${ppCls(q.pct)}">答對率 ${q.pct}%</span>`:'<span class="pppct">PP／SP · 無官方得分率</span>')}</div>
     ${img}
     ${qImg}
     <div class="md ppstem">${mdLite(ppMarks(q.q||''))}</div>
@@ -6661,13 +6670,13 @@ function viewPastPaper(){
 
   let cards='';
   if(PP_TOPIC){
-    const qs=byTopic[PP_TOPIC].slice().sort((a,b)=>a.year===b.year?a.qnum-b.qnum:(a.year>b.year?1:-1));
+    const qs=byTopic[PP_TOPIC].slice().sort((a,b)=>a.year===b.year?ppQKey(a)-ppQKey(b):(a.year>b.year?1:-1));
     const avg=Math.round(qs.reduce((s,q)=>s+(q.pct||0),0)/qs.length);
     cards=`<div class="pcard"><h4>${esc(ppChLab(PP_TOPIC))} <span class="pg">${qs.length} 題 · 平均 ${avg}%</span></h4>
       <div class="pplist">${qs.map(ppCard).join('')}</div></div>`;
   }else{
     cards=tKeys.map(k=>{
-      const qs=byTopic[k].slice().sort((a,b)=>a.year===b.year?a.qnum-b.qnum:(a.year>b.year?1:-1));
+      const qs=byTopic[k].slice().sort((a,b)=>a.year===b.year?ppQKey(a)-ppQKey(b):(a.year>b.year?1:-1));
       const avg=Math.round(qs.reduce((s,q)=>s+(q.pct||0),0)/qs.length);
       return `<div class="pcard"><h4>${esc(ppChLab(k))} <span class="pg">${qs.length} 題 · 平均 ${avg}%</span>
         <button class="qbtn" onclick="ppSetTopic('${esc(k)}')">只看這一類</button></h4>
@@ -6680,15 +6689,16 @@ function viewPastPaper(){
   /* 按年份：年度總覽（統計 + 題號網格），題卡按需展開，避免一次渲染 467 張 */
   PP_ALL_BY_YEAR=years;
   const yearList=yrs.map(y=>{
-    const qs=(years[y]||[]).slice().sort((a,b)=>a.qnum-b.qnum);
+    const qs=(years[y]||[]).slice().sort((a,b)=>ppQKey(a)-ppQKey(b));
     const n=qs.length;
     const rated=qs.filter(q=>q.pct>0);            // PP／SP 無官方得分率，不參與平均
     const avg=rated.length?Math.round(rated.reduce((s,q)=>s+q.pct,0)/rated.length):0;
     const cnt={e:0,m:0,h:0,vh:0};
     rated.forEach(q=>{cnt[ppCls(q.pct)]++;});
     const tset=new Set(qs.map(q=>q.topic||'zz'));
-    const byNum={}; qs.forEach(q=>{byNum[q.qnum]=q;});
-    const span=Math.max(36,...qs.map(q=>q.qnum));
+    const p1=qs.filter(q=>(q.paper||1)===1);
+    const byNum={}; p1.forEach(q=>{byNum[q.qnum]=q;});
+    const span=p1.length?Math.max(...p1.map(q=>+q.qnum)):36;
     let cells='';
     for(let i=1;i<=span;i++){
       const q=byNum[i];
@@ -6780,7 +6790,7 @@ function ppToggleYear(y){
     return;
   }
   if(box.dataset.filled!=='1'){
-    const qs=(PP_ALL_BY_YEAR[y]||[]).slice().sort((a,b)=>a.qnum-b.qnum);
+    const qs=(PP_ALL_BY_YEAR[y]||[]).slice().sort((a,b)=>ppQKey(a)-ppQKey(b));
     box.innerHTML='<div class="pplist">'+qs.map(ppCard).join('')+'</div>';
     box.dataset.filled='1';
   }

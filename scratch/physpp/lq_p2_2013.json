@@ -1,0 +1,64 @@
+[
+ {
+  "year": "2013",
+  "paper": 2,
+  "part": 1,
+  "qnum": "1",
+  "partName": "甲部 · 天文學和航天科學",
+  "imgs": [
+   "img/lq/phys/2013/p21q1p1.webp",
+   "img/lq/phys/2013/p21q1p2.webp"
+  ],
+  "pages": [
+   46,
+   47
+  ],
+  "marks": 10
+ },
+ {
+  "year": "2013",
+  "paper": 2,
+  "part": 2,
+  "qnum": "1",
+  "partName": "乙部 · 原子世界",
+  "imgs": [
+   "img/lq/phys/2013/p22q1p1.webp",
+   "img/lq/phys/2013/p22q1p2.webp"
+  ],
+  "pages": [
+   49,
+   50
+  ],
+  "marks": 10
+ },
+ {
+  "year": "2013",
+  "paper": 2,
+  "part": 3,
+  "qnum": "1",
+  "partName": "丙部 · 能量及能源的使用",
+  "imgs": [
+   "img/lq/phys/2013/p23q1p1.webp",
+   "img/lq/phys/2013/p23q1p2.webp"
+  ],
+  "pages": [
+   52,
+   53
+  ],
+  "marks": 10
+ },
+ {
+  "year": "2013",
+  "paper": 2,
+  "part": 4,
+  "qnum": "1",
+  "partName": "丁部 · 醫學物理學",
+  "imgs": [
+   "img/lq/phys/2013/p24q1p1.webp"
+  ],
+  "pages": [
+   55
+  ],
+  "marks": 10
+ }
+]

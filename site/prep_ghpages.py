@@ -370,17 +370,23 @@ def copy_note_images():
     #    這正是 V0.20.0～V0.24.0 期間線上 PP／SP 題目配圖全 404 的原因。
     # ⚠️ 化學科真題配圖放在 img/pp/chem/<年份>/（與生物同檔名不衝突），
     #    年份段前要容納可選的 chem/，否則這批圖全數漏拷 → 線上 404（V0.25.24 踩過）。
-    # ⚠️ 科目子目錄（chem/、math/）一定要列進來：2026-11-27 數學卷二題圖放在
+    # ⚠️ 科目子目錄（chem/、math/、phys/）一定要列進來：2026-11-27 數學卷二題圖放在
     #    img/pp/math/<年>/qNN.webp，舊 regex 只認 chem/，整批 360 張沒進部署包（線上會 404）。
+    # ⚠️ 物理科同樣有子目錄：img/pp/phys/<年>/（916 張 MC 題圖）與 img/lq/phys/<年>/（366 張長題頁圖）。
+    #    漏了 phys/ 這一層 = 整個物理科題圖在線上全 404（V0.26.3 部署前發現）。
     refs_pp = sorted(set(re.findall(
-        r"img/(pp/(?:(?:chem|math)/)?(?:[0-9]{4}|PP|SP)/[A-Za-z0-9_]+\.webp)", html)))
+        r"img/(pp/(?:(?:chem|math|phys)/)?(?:[0-9]{4}|PP|SP)/[A-Za-z0-9_]+\.webp)", html)))
     # 長題目的原卷頁圖：img/lq/<年份>/（卷二）與 img/lq1/<年份>/（卷一乙部）。
     # 同樣是「payload JSON 裡的引用」，不寫這條線上會整批 404。
     # ⚠️ 化學科的長題圖放在 img/lq1/chem/<年份>/（與生物同檔名不衝突），
     #    這裡必須容許中間的 chem/ 一層——2026-11-24 前漏了它，
     #    導致化學卷一乙部 256 張原卷頁圖從未進過 gh-pages/，線上整批 404。
+    # ⚠️ 物理長題頁圖在 img/lq/phys/<年份>/，同樣要容納 phys/ 這一層（366 張）。
+    # ⚠️ 檔名格式物理有三種：p21q1p1.webp（卷二，p+頁號+小題）、q01p2.webp（卷一乙部）、
+    #    p010.webp（生物／化學）。頁號段必須容納 1～3 位、且可省略 p 前綴，
+    #    只寫 p[0-9]{3} 會漏掉物理全部 366 張。
     refs_lq = sorted(set(re.findall(
-        r"img/(lq1?/(?:chem/)?(?:[0-9]{4}|PP|SP)/p[0-9]{3}[A-Za-z0-9_\-]*\.webp)", html)))
+        r"img/(lq1?/(?:(?:chem|phys)/)?(?:[0-9]{4}|PP|SP)/(?:p[0-9]{1,3}|q[0-9]{2})[A-Za-z0-9_\-]*\.webp)", html)))
     all_refs = refs + refs_gen + refs_pp + refs_lq
     if not all_refs:
         print("  note: index.html 未引用任何 img/*.webp（圖片外置未啟用？）")
