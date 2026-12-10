@@ -2,6 +2,62 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-10",
+      "cat": "phys",
+      "t": "微型晶片創造出新顏色的光並解決了長期存在的物理問題",
+      "x": "研究人員創造了一種微型晶片，可以可靠地將單一顏色的雷射轉換成三種全新的顏色。微觀環的巧妙排列克服了長期存在的工程挑戰，無需主動調諧或額外加熱。該技術可以解鎖更強大、更可靠的基於光的設備，用於量子計算、精密測量和光學",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+      "orig": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+      "origX": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing."
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "bio",
+      "t": "中國是臨床試驗的全球領導者——它正在改變藥物的生產方式",
+      "x": "儘管去年開發的大多數新藥來自北美，但中國正在迎頭趕上。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03918-y",
+      "orig": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+      "origX": "Although most new medicines developed last year came from North America, China is catching up."
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "bio",
+      "t": "人人都有 ADHD？從社群跟風、聰明藥迷思看懂成人晚確診真相｜挺健康",
+      "x": "滑手機看幾支短影音就懷疑自己有注意力不足過動症？當社群上掀起自我診斷潮，甚至衍生出非法開藥與濫用聰明藥的亂象，真正的大腦前額葉運作差異又是什麼？本文解析成人晚確診的原因、藥物迷思與臨床真實風險，帶你認識真正的疾病全貌。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382996"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "chem",
+      "t": "科學家可能終於解開了長達 50 年的氮之謎",
+      "x": "研究人員發現了令人信服的證據，可以解決有關固體氮晶體結構的數十年之久的謎團。這項發現支持了長期以來的理論預測，並為極端條件下物質的驚人行為提供了新的線索。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "orig": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "origX": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions."
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "bio",
+      "t": "古DNA追蹤歐洲犬種的起源",
+      "x": "對歐洲過去 4000 年來的狗遺骸進行的一項古代 DNA 研究開始確定作為現代品種遺傳先驅的狗種群。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03619-6",
+      "orig": "Ancient DNA traces the origins of European dog breeds",
+      "origX": "An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds."
+    },
+    {
+      "date": "2026-12-07",
+      "cat": "phys",
+      "t": "向晶片學習！薄膜疊三層，同樣面積的產氫量竟逼近5倍【泛科學NEWS EP88】",
+      "x": "本週科學新聞帶你看台灣團隊如何借鏡半導體 3D 堆疊技術，讓光觸媒軟膜產氫量逼近五倍；鹿林天文台靠速度搶拍宇宙快閃族 FXT；還有秒轉 230 萬圈的極凍磁浮陀螺、腎臟病與腸道壞菌的惡性循環、血腦障壁簽收肝臟蛋白質包裹的機制，以及台灣野兔狂吃外來種銀合歡的飲食…",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382993"
+    },
+    {
       "date": "2026-12-09",
       "cat": "phys",
       "t": "宇宙中最幽靈般的粒子揭示了量子物理學的隱藏極限",
@@ -13,42 +69,6 @@
     },
     {
       "date": "2026-12-08",
-      "cat": "bio",
-      "t": "人人都有 ADHD？從社群跟風、聰明藥迷思看懂成人晚確診真相｜挺健康",
-      "x": "滑手機看幾支短影音就懷疑自己有注意力不足過動症？當社群上掀起自我診斷潮，甚至衍生出非法開藥與濫用聰明藥的亂象，真正的大腦前額葉運作差異又是什麼？本文解析成人晚確診的原因、藥物迷思與臨床真實風險，帶你認識真正的疾病全貌。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382996"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "bio",
-      "t": "海鮮養殖場滋生了河流中的抗藥性微生物",
-      "x": "在全球水體中採集的近 80% 的樣本中都發現了對包括青黴素在內的一類抗生素產生抗藥性的基因。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03923-1",
-      "orig": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
-      "origX": "Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies."
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "chem",
-      "t": "科學家發現如何銷毀幾乎堅不可摧的“永久化學物質”",
-      "x": "科學家們開發出了一種創新技術，利用氫和鈀奈米粒子來分解眾所周知的持久化學物質。該系統去除了六種測試的 PFAS 化合物中 90% 以上，同時用化學方法拆除了它們大部分極其耐用的結構。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-      "orig": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "origX": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure."
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "phys",
-      "t": "向晶片學習！薄膜疊三層，同樣面積的產氫量竟逼近5倍【泛科學NEWS EP88】",
-      "x": "本週科學新聞帶你看台灣團隊如何借鏡半導體 3D 堆疊技術，讓光觸媒軟膜產氫量逼近五倍；鹿林天文台靠速度搶拍宇宙快閃族 FXT；還有秒轉 230 萬圈的極凍磁浮陀螺、腎臟病與腸道壞菌的惡性循環、血腦障壁簽收肝臟蛋白質包裹的機制，以及台灣野兔狂吃外來種銀合歡的飲食…",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382993"
-    },
-    {
-      "date": "2026-12-08",
       "cat": "chem",
       "t": "遊離胺的 C(sp3)–H 胺化一步合成氮雜環丁烷",
       "x": "氮雜環丁烷是一種特殊的含氮四元雜環，因其改善藥物分子的理化和藥物動力學性質的獨特能力以及作為幾何定義基序1-6而受到廣泛關注。與哌啶和吡咯烷相比，含氮雜環丁烷藥物的開發長期以來一直受到有限的合成可處理性的限制1，",
@@ -56,24 +76,6 @@
       "url": "https://www.nature.com/articles/s41586-026-11516-1",
       "orig": "One-step azetidine synthesis by C(sp3)–H amination of free amines",
       "origX": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6. In contrast to piperidine and pyrrolidine, the development of azetidine-containing pharmaceuticals has long been constrained by limited synthetic tractability1,2. Cyclisation between a C–H bond and a native functional group is an ideal transformation in organic synthesis. However, the challenge of C(sp3)–H amination with free amines as well as the high energy barrier for the four-membered cyclisation has prevented the realisation of this apparently most direct approach for the synthesis of azetidines. Here, we report the development of a palladium-catalysed cyclative methyl C–H amination of free amines, affording a versatile and stereospecific one-step synthesis of azetidines. The triazole-pyridone ligand is crucial for the formation of the azetidine product. The abundance of diverse amines enables rapid access to broad azetidine chemical space, leading to the synthesis of azetidines representing 5 topologies, including fused and spiro azetidine scaffolds. Both chiral synthon and chiral auxiliary approaches to chiral azetidines were developed. The broad applicability of this reaction is demonstrated by the syntheses of 15 scaffolds found in preclinical candidates, as well as a two-step total synthesis of a nonopioid analgesic agent."
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "bio",
-      "t": "土星冰冷的衛星可能使外星生命更容易被發現",
-      "x": "土星的衛星土衛二可能有一種自然機制，可以使尋找外星生命變得更加容易。研究人員發現，來自隱藏海洋的水滴經歷了冷凍和破碎過程，將化學化合物分離並濃縮成單一冰粒。如果月球冰殼下存在生命，它的分子特徵可能集中在一個小碎片中",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "orig": "Saturn’s icy moon may be making alien life easier to find",
-      "origX": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles."
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "phys",
-      "t": "天文台只有9個人？台灣天文研究最難的不是宇宙而是這個！| 思想實驗室 Video Podcast ep135：ft. 國",
-      "x": "台灣鹿林天文台全年無休竟只有9名員工？中央大學天文所講座教授陳文屏分享「跨太平洋兩米望遠鏡（TP2m）」落腳墨西哥的曲折歷程：從沒路可走的工程瓶頸、跨國行政難關，到與魯賓天文台接力捕捉宇宙瞬變現象的科學願景。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382990"
     }
   ]
 }
