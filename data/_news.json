@@ -2,24 +2,42 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "cat": "phys",
-      "t": "微型晶片創造出新顏色的光並解決了長期存在的物理問題",
-      "x": "研究人員創造了一種微型晶片，可以可靠地將單一顏色的雷射轉換成三種全新的顏色。微觀環的巧妙排列克服了長期存在的工程挑戰，無需主動調諧或額外加熱。該技術可以解鎖更強大、更可靠的基於光的設備，用於量子計算、精密測量和光學",
+      "t": "科學家發現如何銷毀幾乎堅不可摧的“永久化學物質”",
+      "x": "科學家們開發出了一種創新技術，利用氫和鈀奈米粒子來分解眾所周知的持久化學物質。該系統去除了六種測試的 PFAS 化合物中 90% 以上，同時用化學方法拆除了它們大部分極其耐用的結構。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-      "orig": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-      "origX": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "orig": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "origX": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure."
     },
     {
-      "date": "2026-12-09",
-      "cat": "bio",
-      "t": "中國是臨床試驗的全球領導者——它正在改變藥物的生產方式",
-      "x": "儘管去年開發的大多數新藥來自北美，但中國正在迎頭趕上。",
+      "date": "2026-12-10",
+      "cat": "chem",
+      "t": "每天喝的水真的你放心嗎？ft. Amway",
+      "x": "兩百年前，法國醫師與藥劑師曾吞下劇毒並喝下木炭水活命。如今我們家中的淨水器依然高度依賴活性碳原理，但它真的是安全的嗎？本文帶你從美國弗林特市的自來水鉛污染事件談起，揭開活性碳吸附污染物的奈米迷宮，以及淨水器如何透過多重關卡與全機認證，確保每天喝下肚的水真正乾淨…",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382999"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "phys",
+      "t": "透過跳台滑雪了解你的聖誕老人爪子嗎？参加《自然》的节日科学测验",
+      "x": "測試您對天文偽裝、冠軍機器人、編織難題等的了解！",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03918-y",
-      "orig": "China is the global leader in clinical trials — and it’s changing what drugs get made",
-      "origX": "Although most new medicines developed last year came from North America, China is catching up."
+      "url": "https://www.nature.com/articles/d41586-026-03855-w",
+      "orig": "Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz",
+      "origX": "Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!"
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "chem",
+      "t": "現代汽車排放的污染較少，但其廢氣卻含有令人驚訝的有毒物質",
+      "x": "研究人員發現了清潔汽車技術中隱藏的權衡：隨著整體排放量的下降，潛在有害的化學物質在廢氣中所佔的比例越來越大。令人驚訝的是，在特定的駕駛條件下，與同類傳統汽車相比，經過測試的混合動力車產生的某些有毒污染物要多得多，估計的健康風險也更高。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "orig": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+      "origX": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions."
     },
     {
       "date": "2026-12-08",
@@ -31,23 +49,23 @@
     },
     {
       "date": "2026-12-10",
-      "cat": "chem",
-      "t": "科學家可能終於解開了長達 50 年的氮之謎",
-      "x": "研究人員發現了令人信服的證據，可以解決有關固體氮晶體結構的數十年之久的謎團。這項發現支持了長期以來的理論預測，並為極端條件下物質的驚人行為提供了新的線索。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-      "orig": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-      "origX": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions."
+      "cat": "bio",
+      "t": "癌症影響的大腦會對全身造成損害",
+      "x": "單一突變會引發腫瘤與大腦的交流，進而幫助癌症生長。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-04009-8",
+      "orig": "Brains co-opted by cancer can unleash damage across the body",
+      "origX": "A single mutation sparks tumour–brain communication that helps cancer to grow."
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "cat": "bio",
-      "t": "古DNA追蹤歐洲犬種的起源",
-      "x": "對歐洲過去 4000 年來的狗遺骸進行的一項古代 DNA 研究開始確定作為現代品種遺傳先驅的狗種群。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03619-6",
-      "orig": "Ancient DNA traces the origins of European dog breeds",
-      "origX": "An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds."
+      "t": "一種流行的超級食物可以幫助對抗維生素 B12 缺乏症",
+      "x": "透過控制光照條件，科學家將螺旋藻轉化為可與牛肉媲美的生物活性維生素 B12 的可持續來源。這項突破可能有助於解決影響超過十億人的普遍營養缺乏問題，同時減少對肉類和乳製品的依賴。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "orig": "A popular superfood could help fight vitamin B12 deficiency",
+      "origX": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy."
     },
     {
       "date": "2026-12-07",
@@ -56,26 +74,6 @@
       "x": "本週科學新聞帶你看台灣團隊如何借鏡半導體 3D 堆疊技術，讓光觸媒軟膜產氫量逼近五倍；鹿林天文台靠速度搶拍宇宙快閃族 FXT；還有秒轉 230 萬圈的極凍磁浮陀螺、腎臟病與腸道壞菌的惡性循環、血腦障壁簽收肝臟蛋白質包裹的機制，以及台灣野兔狂吃外來種銀合歡的飲食…",
       "src": "泛科學",
       "url": "https://pansci.asia/archives/382993"
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "phys",
-      "t": "宇宙中最幽靈般的粒子揭示了量子物理學的隱藏極限",
-      "x": "一項雄心勃勃的提議，即利用中微子這種幽靈般的粒子製造激光，這一提議與物理學的兩個基本障礙發生了衝突。麻省理工學院的研究人員發現，放射性原子反沖得太猛烈，無法維持放大中微子所需的量子效應。更有趣的是，中微子擁有一種量子“反記憶”，不利於集中束流的形成。這",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-      "orig": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "origX": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve."
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "chem",
-      "t": "遊離胺的 C(sp3)–H 胺化一步合成氮雜環丁烷",
-      "x": "氮雜環丁烷是一種特殊的含氮四元雜環，因其改善藥物分子的理化和藥物動力學性質的獨特能力以及作為幾何定義基序1-6而受到廣泛關注。與哌啶和吡咯烷相比，含氮雜環丁烷藥物的開發長期以來一直受到有限的合成可處理性的限制1，",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/s41586-026-11516-1",
-      "orig": "One-step azetidine synthesis by C(sp3)–H amination of free amines",
-      "origX": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6. In contrast to piperidine and pyrrolidine, the development of azetidine-containing pharmaceuticals has long been constrained by limited synthetic tractability1,2. Cyclisation between a C–H bond and a native functional group is an ideal transformation in organic synthesis. However, the challenge of C(sp3)–H amination with free amines as well as the high energy barrier for the four-membered cyclisation has prevented the realisation of this apparently most direct approach for the synthesis of azetidines. Here, we report the development of a palladium-catalysed cyclative methyl C–H amination of free amines, affording a versatile and stereospecific one-step synthesis of azetidines. The triazole-pyridone ligand is crucial for the formation of the azetidine product. The abundance of diverse amines enables rapid access to broad azetidine chemical space, leading to the synthesis of azetidines representing 5 topologies, including fused and spiro azetidine scaffolds. Both chiral synthon and chiral auxiliary approaches to chiral azetidines were developed. The broad applicability of this reaction is demonstrated by the syntheses of 15 scaffolds found in preclinical candidates, as well as a two-step total synthesis of a nonopioid analgesic agent."
     }
   ]
 }
