@@ -2,6 +2,62 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-12",
+      "cat": "phys",
+      "t": "這種金屬通常需要 1,800°F 才能重組。研究人員在室溫下完成了這項工作",
+      "x": "研究人員意外地發現，微小的鑽石尖端可以在室溫下重組極耐熱的金屬，從而完成通常需要高溫的任務。這項突破可能會開啟修復材料的新方法，並有助於推動下一代微晶片的開發。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "orig": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "origX": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips."
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "bio",
+      "t": "座頭鯨如何在熱帶水域抵禦炎熱",
+      "x": "巨大的鰭狀肢和尾巴可以幫助這些充滿脂肪的動物保持涼爽。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "orig": "How humpback whales beat the heat in tropical waters",
+      "origX": "Large flippers and tails help the blubber-laden animals to keep their cool."
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "chem",
+      "t": "每天喝的水真的你放心嗎？ft. Amway",
+      "x": "兩百年前，法國醫師與藥劑師曾吞下劇毒並喝下木炭水活命。如今我們家中的淨水器依然高度依賴活性碳原理，但它真的是安全的嗎？本文帶你從美國弗林特市的自來水鉛污染事件談起，揭開活性碳吸附污染物的奈米迷宮，以及淨水器如何透過多重關卡與全機認證，確保每天喝下肚的水真正乾淨…",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382999"
+    },
+    {
+      "date": "2026-12-12",
+      "cat": "chem",
+      "t": "地球的存在可能歸功於垂死恆星上的巨大磁暴",
+      "x": "强大的磁暴和红巨星米拉的巨大喷发揭示了一种先前被忽视的机制，该机制将恒星、行星和生命的组成部分传播到整个银河系。這項發現挑戰了數十年的天文學思維，並可能改寫我們宇宙起源的部分故事。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "orig": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "origX": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins."
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "bio",
+      "t": "世界上生長最快的細菌正在向生物學家傳授進化論",
+      "x": "在專門的容器中持續生長的細菌的細胞複製速度變得非常快。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-04030-x",
+      "orig": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+      "origX": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication."
+    },
+    {
+      "date": "2026-12-08",
+      "cat": "bio",
+      "t": "人人都有 ADHD？從社群跟風、聰明藥迷思看懂成人晚確診真相｜挺健康",
+      "x": "滑手機看幾支短影音就懷疑自己有注意力不足過動症？當社群上掀起自我診斷潮，甚至衍生出非法開藥與濫用聰明藥的亂象，真正的大腦前額葉運作差異又是什麼？本文解析成人晚確診的原因、藥物迷思與臨床真實風險，帶你認識真正的疾病全貌。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382996"
+    },
+    {
       "date": "2026-12-11",
       "cat": "phys",
       "t": "科學家發現如何銷毀幾乎堅不可摧的“永久化學物質”",
@@ -13,14 +69,6 @@
     },
     {
       "date": "2026-12-10",
-      "cat": "chem",
-      "t": "每天喝的水真的你放心嗎？ft. Amway",
-      "x": "兩百年前，法國醫師與藥劑師曾吞下劇毒並喝下木炭水活命。如今我們家中的淨水器依然高度依賴活性碳原理，但它真的是安全的嗎？本文帶你從美國弗林特市的自來水鉛污染事件談起，揭開活性碳吸附污染物的奈米迷宮，以及淨水器如何透過多重關卡與全機認證，確保每天喝下肚的水真正乾淨…",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382999"
-    },
-    {
-      "date": "2026-12-10",
       "cat": "phys",
       "t": "透過跳台滑雪了解你的聖誕老人爪子嗎？参加《自然》的节日科学测验",
       "x": "測試您對天文偽裝、冠軍機器人、編織難題等的了解！",
@@ -28,52 +76,6 @@
       "url": "https://www.nature.com/articles/d41586-026-03855-w",
       "orig": "Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz",
       "origX": "Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!"
-    },
-    {
-      "date": "2026-12-11",
-      "cat": "chem",
-      "t": "現代汽車排放的污染較少，但其廢氣卻含有令人驚訝的有毒物質",
-      "x": "研究人員發現了清潔汽車技術中隱藏的權衡：隨著整體排放量的下降，潛在有害的化學物質在廢氣中所佔的比例越來越大。令人驚訝的是，在特定的駕駛條件下，與同類傳統汽車相比，經過測試的混合動力車產生的某些有毒污染物要多得多，估計的健康風險也更高。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-      "orig": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-      "origX": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions."
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "bio",
-      "t": "人人都有 ADHD？從社群跟風、聰明藥迷思看懂成人晚確診真相｜挺健康",
-      "x": "滑手機看幾支短影音就懷疑自己有注意力不足過動症？當社群上掀起自我診斷潮，甚至衍生出非法開藥與濫用聰明藥的亂象，真正的大腦前額葉運作差異又是什麼？本文解析成人晚確診的原因、藥物迷思與臨床真實風險，帶你認識真正的疾病全貌。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382996"
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "bio",
-      "t": "癌症影響的大腦會對全身造成損害",
-      "x": "單一突變會引發腫瘤與大腦的交流，進而幫助癌症生長。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04009-8",
-      "orig": "Brains co-opted by cancer can unleash damage across the body",
-      "origX": "A single mutation sparks tumour–brain communication that helps cancer to grow."
-    },
-    {
-      "date": "2026-12-11",
-      "cat": "bio",
-      "t": "一種流行的超級食物可以幫助對抗維生素 B12 缺乏症",
-      "x": "透過控制光照條件，科學家將螺旋藻轉化為可與牛肉媲美的生物活性維生素 B12 的可持續來源。這項突破可能有助於解決影響超過十億人的普遍營養缺乏問題，同時減少對肉類和乳製品的依賴。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
-      "orig": "A popular superfood could help fight vitamin B12 deficiency",
-      "origX": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy."
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "phys",
-      "t": "向晶片學習！薄膜疊三層，同樣面積的產氫量竟逼近5倍【泛科學NEWS EP88】",
-      "x": "本週科學新聞帶你看台灣團隊如何借鏡半導體 3D 堆疊技術，讓光觸媒軟膜產氫量逼近五倍；鹿林天文台靠速度搶拍宇宙快閃族 FXT；還有秒轉 230 萬圈的極凍磁浮陀螺、腎臟病與腸道壞菌的惡性循環、血腦障壁簽收肝臟蛋白質包裹的機制，以及台灣野兔狂吃外來種銀合歡的飲食…",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382993"
     }
   ]
 }
