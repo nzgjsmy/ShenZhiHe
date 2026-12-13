@@ -2,14 +2,14 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "cat": "phys",
-      "t": "這種金屬通常需要 1,800°F 才能重組。研究人員在室溫下完成了這項工作",
-      "x": "研究人員意外地發現，微小的鑽石尖端可以在室溫下重組極耐熱的金屬，從而完成通常需要高溫的任務。這項突破可能會開啟修復材料的新方法，並有助於推動下一代微晶片的開發。",
+      "t": "五千分之一的希格斯玻色子衰變可能揭示自然的基本秘密",
+      "x": "物理學家發現了迄今為止最有力的證據，證明極為罕見的希格斯玻色子衰變可能有助於解開基本粒子如何獲得質量的秘密。這些發現強化了粒子物理學的標準模型，並使科學家更接近證實長期尋求的預測。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
-      "orig": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-      "origX": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "orig": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "origX": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction."
     },
     {
       "date": "2026-12-11",
@@ -30,24 +30,24 @@
       "url": "https://pansci.asia/archives/382999"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "cat": "chem",
-      "t": "地球的存在可能歸功於垂死恆星上的巨大磁暴",
-      "x": "强大的磁暴和红巨星米拉的巨大喷发揭示了一种先前被忽视的机制，该机制将恒星、行星和生命的组成部分传播到整个银河系。這項發現挑戰了數十年的天文學思維，並可能改寫我們宇宙起源的部分故事。",
+      "t": "新型塑膠利用原子混沌來阻擋熱而不犧牲強度",
+      "x": "研究人員發現了一種透過破壞原子層面的振動來減緩塑膠中熱量運動的方法，從而在不犧牲所需機械性能的情況下創造出阻燃材料。這項突破可能會導致從太空衣到節能住宅等各種產品的先進隔熱技術。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "orig": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "origX": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "orig": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "origX": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to energy-efficient homes."
     },
     {
       "date": "2026-12-10",
       "cat": "bio",
-      "t": "世界上生長最快的細菌正在向生物學家傳授進化論",
-      "x": "在專門的容器中持續生長的細菌的細胞複製速度變得非常快。",
+      "t": "癌症影響的大腦會對全身造成損害",
+      "x": "單一突變會引發腫瘤與大腦的交流，進而幫助癌症生長。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04030-x",
-      "orig": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-      "origX": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication."
+      "url": "https://www.nature.com/articles/d41586-026-04009-8",
+      "orig": "Brains co-opted by cancer can unleash damage across the body",
+      "origX": "A single mutation sparks tumour–brain communication that helps cancer to grow."
     },
     {
       "date": "2026-12-08",
@@ -58,14 +58,14 @@
       "url": "https://pansci.asia/archives/382996"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "cat": "phys",
-      "t": "科學家發現如何銷毀幾乎堅不可摧的“永久化學物質”",
-      "x": "科學家們開發出了一種創新技術，利用氫和鈀奈米粒子來分解眾所周知的持久化學物質。該系統去除了六種測試的 PFAS 化合物中 90% 以上，同時用化學方法拆除了它們大部分極其耐用的結構。",
+      "t": "這種金屬通常需要 1,800°F 才能重組。研究人員在室溫下完成了這項工作",
+      "x": "研究人員意外地發現，微小的鑽石尖端可以在室溫下重組極耐熱的金屬，從而完成通常需要高溫的任務。這項突破可能會開啟修復材料的新方法，並有助於推動下一代微晶片的開發。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-      "orig": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "origX": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "orig": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "origX": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips."
     },
     {
       "date": "2026-12-10",
