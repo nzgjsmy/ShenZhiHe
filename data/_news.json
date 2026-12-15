@@ -2,24 +2,32 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-14",
-      "cat": "phys",
-      "t": "時間本身可能存在任何時鐘都無法逃脫的微小缺陷",
-      "x": "物理學家發現了一個令人驚訝的可能性：時間本身可能本質上是不確定的。兩個非常規量子理論表明，即使是可以想像到的最完美的時鐘，時空的微小波動也可能對精度造成根本性的限制。儘管這些波動太小，不足以影響現代計時，但它們可以揭示量子機械之間隱藏的聯繫",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "orig": "Time itself may have a tiny flaw that no clock can escape",
-      "origX": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity."
+      "date": "2026-12-15",
+      "cat": "bio",
+      "t": "不是無病呻吟！連輕觸都會痛的「纖維肌痛症」：解密全身性偏頭痛與自救指南",
+      "x": "纖維肌痛症起因於神經系統失調，大腦會異常放大痛覺與觸覺，猶如「全身性偏頭痛」。患者除了全身肌肉廣泛性疼痛，更伴隨睡眠障礙與記憶衰退，需透過壓力管理來緩解症狀。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382602"
     },
     {
-      "date": "2026-12-11",
-      "cat": "bio",
-      "t": "座頭鯨如何在熱帶水域抵禦炎熱",
-      "x": "巨大的鰭狀肢和尾巴可以幫助這些充滿脂肪的動物保持涼爽。",
+      "date": "2026-12-15",
+      "cat": "phys",
+      "t": "鑽石不可能永遠維持八倍音速",
+      "x": "科學家們用時速約 6,500 英里的鋁彈丸轟擊鑽石複合材料，發現了驚人的轉變。在幾微秒內，部分鑽石轉化為石墨，有助於吸收和消散衝擊能量。這種意想不到的行為可能會激發新一代能夠承受極端條件的防護材料",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "orig": "Diamonds aren’t forever at eight times the speed of sound",
+      "origX": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions."
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "phys",
+      "t": "2027年人工智慧會做什麼？模型崩潰、網路安全駭客和實體革命",
+      "x": "我們在世界上最大的人工智慧研究會議上向科學家詢問了他們的預測。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03995-z",
-      "orig": "How humpback whales beat the heat in tropical waters",
-      "origX": "Large flippers and tails help the blubber-laden animals to keep their cool."
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "orig": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "origX": "We asked scientists at the world’s biggest AI research conference for their predictions."
     },
     {
       "date": "2026-12-10",
@@ -30,24 +38,24 @@
       "url": "https://pansci.asia/archives/382999"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "cat": "chem",
-      "t": "地球的存在可能歸功於垂死恆星上的巨大磁暴",
-      "x": "強大的磁暴和紅巨星米拉的巨大噴發揭示了一種先前被忽視的機制，該機制將恆星、行星和生命的組成部分傳播到整個銀河系。這項發現挑戰了數十年的天文學思維，並可能改寫我們宇宙起源的部分故事。",
+      "t": "科學家挑戰百年概念後化學教科書可能需要重寫",
+      "x": "近一個世紀以來，世界各地化學課堂上教授的一個基本概念可能有缺陷。使用現代電腦建模，澳大利亞-英國。研究小組發現，對電子在分子內部行為的傳統解釋（稱為感應效應）在重要情況下與當前證據不符。研究人員提出了一個更簡單、更一致的解釋",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "orig": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "origX": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "orig": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "origX": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions."
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "cat": "bio",
-      "t": "世界上生長最快的細菌正在向生物學家傳授進化論",
-      "x": "在專門的容器中持續生長的細菌的細胞複製速度變得非常快。",
+      "t": "CRISPR 旨在改變醫學。是什麼阻礙了它？",
+      "x": "研究人員相信，基因編輯療法的新時代即將到來，但存在一些障礙。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04030-x",
-      "orig": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-      "origX": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication."
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "orig": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "origX": "Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way."
     },
     {
       "date": "2026-12-08",
@@ -58,24 +66,14 @@
       "url": "https://pansci.asia/archives/382996"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "cat": "phys",
-      "t": "五千分之一的希格斯玻色子衰變可能揭示自然的基本秘密",
-      "x": "物理學家發現了迄今為止最有力的證據，證明極為罕見的希格斯玻色子衰變可能有助於解開基本粒子如何獲得質量的秘密。這些發現強化了粒子物理學的標準模型，並使科學家更接近證實長期尋求的預測。",
+      "t": "時間本身可能存在任何時鐘都無法逃脫的微小缺陷",
+      "x": "物理學家發現了一個令人驚訝的可能性：時間本身可能本質上是不確定的。兩個非常規量子理論表明，即使是可以想像到的最完美的時鐘，時空的微小波動也可能對精度造成根本性的限制。儘管這些波動太小，不足以影響現代計時，但它們可以揭示量子機械之間隱藏的聯繫",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-      "orig": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-      "origX": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction."
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "phys",
-      "t": "透過跳台滑雪了解你的聖誕老人爪子嗎？参加《自然》的节日科学测验",
-      "x": "測試您對天文偽裝、冠軍機器人、編織難題等的了解！",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03855-w",
-      "orig": "Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz",
-      "origX": "Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "orig": "Time itself may have a tiny flaw that no clock can escape",
+      "origX": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity."
     }
   ]
 }
