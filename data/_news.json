@@ -2,6 +2,26 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-16",
+      "cat": "phys",
+      "t": "性能優於銅的微小電線可能會徹底改變電腦晶片",
+      "x": "史丹佛大學的研究人員發現，磷化鈮在縮小時導電性能變得更好，突破了傳統銅線的限制。這項突破可能會催生新一代更小、更強大、更節能的電腦晶片。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "orig": "Tiny wires that outperform copper could revolutionize computer chips",
+      "origX": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "bio",
+      "t": "生物人工智慧是最大的挑戰嗎？",
+      "x": "生物醫學科學家正在擁抱人工智慧。他們需要確定這些工具在哪裡可以增加最大價值，以及如何保留培養優秀科學家的推理和知識。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03979-z",
+      "orig": "Is biology AI’s biggest challenge?",
+      "origX": "Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists."
+    },
+    {
       "date": "2026-12-15",
       "cat": "bio",
       "t": "不是無病呻吟！連輕觸都會痛的「纖維肌痛症」：解密全身性偏頭痛與自救指南",
@@ -10,14 +30,14 @@
       "url": "https://pansci.asia/archives/382602"
     },
     {
-      "date": "2026-12-15",
-      "cat": "phys",
-      "t": "鑽石不可能永遠維持八倍音速",
-      "x": "科學家們用時速約 6,500 英里的鋁彈丸轟擊鑽石複合材料，發現了驚人的轉變。在幾微秒內，部分鑽石轉化為石墨，有助於吸收和消散衝擊能量。這種意想不到的行為可能會激發新一代能夠承受極端條件的防護材料",
+      "date": "2026-12-16",
+      "cat": "chem",
+      "t": "地球的存在可能歸功於垂死恆星上的巨大磁暴",
+      "x": "強大的磁暴和紅巨星米拉的巨大噴發揭示了一種先前被忽視的機制，該機制將恆星、行星和生命的組成部分傳播到整個銀河系。這項發現挑戰了數十年的天文學思維，並可能改寫我們宇宙起源的部分故事。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "orig": "Diamonds aren’t forever at eight times the speed of sound",
-      "origX": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "orig": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "origX": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins."
     },
     {
       "date": "2026-12-15",
@@ -38,42 +58,22 @@
       "url": "https://pansci.asia/archives/382999"
     },
     {
-      "date": "2026-12-15",
-      "cat": "chem",
-      "t": "科學家挑戰百年概念後化學教科書可能需要重寫",
-      "x": "近一個世紀以來，世界各地化學課堂上教授的一個基本概念可能有缺陷。使用現代電腦建模，澳大利亞-英國。研究小組發現，對電子在分子內部行為的傳統解釋（稱為感應效應）在重要情況下與當前證據不符。研究人員提出了一個更簡單、更一致的解釋",
+      "date": "2026-12-16",
+      "cat": "bio",
+      "t": "在樹木出現之前，一隻咖啡桌大小的蝎子就在地球上漫遊",
+      "x": "科學家證實，一公尺長的史前掠食者是迄今為止已知存在的最大的蝎子，解開了持續 150 多年的化石之謎。這種巨大的生物生活在 4.15 億年前，甚至在樹木進化之前。化石證據表明它可能在水和陸地之間移動。它的驚人規模挑戰了長期以來關於是什麼讓 prehis 實現的假…",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "orig": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "origX": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "orig": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "origX": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants."
     },
     {
-      "date": "2026-12-15",
-      "cat": "bio",
-      "t": "CRISPR 旨在改變醫學。是什麼阻礙了它？",
-      "x": "研究人員相信，基因編輯療法的新時代即將到來，但存在一些障礙。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04036-5",
-      "orig": "CRISPR was meant to transform medicine. What’s holding it back?",
-      "origX": "Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way."
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "bio",
-      "t": "人人都有 ADHD？從社群跟風、聰明藥迷思看懂成人晚確診真相｜挺健康",
-      "x": "滑手機看幾支短影音就懷疑自己有注意力不足過動症？當社群上掀起自我診斷潮，甚至衍生出非法開藥與濫用聰明藥的亂象，真正的大腦前額葉運作差異又是什麼？本文解析成人晚確診的原因、藥物迷思與臨床真實風險，帶你認識真正的疾病全貌。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382996"
-    },
-    {
-      "date": "2026-12-14",
+      "date": "2026-12-07",
       "cat": "phys",
-      "t": "時間本身可能存在任何時鐘都無法逃脫的微小缺陷",
-      "x": "物理學家發現了一個令人驚訝的可能性：時間本身可能本質上是不確定的。兩個非常規量子理論表明，即使是可以想像到的最完美的時鐘，時空的微小波動也可能對精度造成根本性的限制。儘管這些波動太小，不足以影響現代計時，但它們可以揭示量子機械之間隱藏的聯繫",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "orig": "Time itself may have a tiny flaw that no clock can escape",
-      "origX": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity."
+      "t": "向晶片學習！薄膜疊三層，同樣面積的產氫量竟逼近5倍【泛科學NEWS EP88】",
+      "x": "本週科學新聞帶你看台灣團隊如何借鏡半導體 3D 堆疊技術，讓光觸媒軟膜產氫量逼近五倍；鹿林天文台靠速度搶拍宇宙快閃族 FXT；還有秒轉 230 萬圈的極凍磁浮陀螺、腎臟病與腸道壞菌的惡性循環、血腦障壁簽收肝臟蛋白質包裹的機制，以及台灣野兔狂吃外來種銀合歡的飲食…",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382993"
     }
   ]
 }
