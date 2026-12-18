@@ -2,24 +2,32 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-17",
-      "cat": "phys",
-      "t": "鑽石不會永遠維持八倍音速",
-      "x": "科學家們用時速約 6,500 英里的鋁彈丸轟擊鑽石複合材料，發現了驚人的轉變。在幾微秒內，部分鑽石轉化為石墨，有助於吸收和消散衝擊能量。這種意想不到的行為可能會激發新一代能夠承受極端條件的防護材料",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "orig": "Diamonds aren’t forever at eight times the speed of sound",
-      "origX": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions."
+      "date": "2026-12-18",
+      "cat": "bio",
+      "t": "失智症不只有阿茲海默！中風、水腦症、飲酒過量也會致病，醫師解析常見失智類型與症狀",
+      "x": "失智症不只有阿茲海默症！中風、帕金森氏症、常壓性水腦症及過量飲酒等也是常見原因。不同類型在記憶、語言與行為變化上表現各異，部分甚至可預防或藉手術改善。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382927"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "cat": "phys",
-      "t": "來自一顆孤獨星球的光暗示著三顆系外衛星",
-      "x": "年輕的恆星形成區域可能是探測難以捉摸的太陽系外衛星的好地方。",
+      "t": "性能優於銅的微小電線可能會徹底改變電腦晶片",
+      "x": "史丹佛大學的研究人員發現，磷化鈮在縮小時導電性能變得更好，突破了傳統銅線的限制。這項突破可能會催生新一代更小、更強大、更節能的電腦晶片。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "orig": "Tiny wires that outperform copper could revolutionize computer chips",
+      "origX": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "chem",
+      "t": "勝肽可以減輕體重和食慾—沒有 GLP-1 藥物的副作用",
+      "x": "給予天然分子的肥胖小鼠減少了食物攝取量並減少了體內脂肪，但沒有表現出被認為表明噁心的行為。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04075-y",
-      "orig": "Light from a lonely planet hints at a trio of exomoons",
-      "origX": "Young, star-forming regions might be a good place to detect elusive extrasolar satellites."
+      "url": "https://www.nature.com/articles/d41586-026-04072-1",
+      "orig": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+      "origX": "Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
     },
     {
       "date": "2026-12-15",
@@ -30,24 +38,24 @@
       "url": "https://pansci.asia/archives/382602"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "cat": "chem",
-      "t": "科學家挑戰百年概念後化學教科書可能需要重寫",
-      "x": "近一個世紀以來，世界各地化學課堂上教授的一個基本概念可能有缺陷。使用現代電腦建模，澳大利亞-英國。研究小組發現，對電子在分子內部行為的傳統解釋（稱為感應效應）在重要情況下與當前證據不符。研究人員提出了一個更簡單、更一致的解釋",
+      "t": "再見塑膠？科學家培育出強度可與金屬媲美的超級材料",
+      "x": "科學家們對細菌進行了改造，以培育出可生物降解的材料，這種材料與某些金屬一樣堅固，但仍保持柔韌、透明和可折疊。這項突破可能會帶來新一代永續塑膠替代品，其應用範圍從日常包裝到先進電子產品。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "orig": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "origX": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "orig": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "origX": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics."
     },
     {
-      "date": "2026-12-16",
-      "cat": "phys",
-      "t": "路上輪胎一圈圈地轉，遠處的冰雪都變暗了",
-      "x": "輪胎磨損產生的顆粒會降低阿爾卑斯山、喜馬拉雅山及其他地區的冰反射率。",
+      "date": "2026-12-17",
+      "cat": "bio",
+      "t": "沒有氧氣？沒問題！簡化厭氧蛋白質的合成",
+      "x": "研究人員擴展了無細胞蛋白質表現工具箱，以涵蓋對氧敏感的勝肽。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04076-x",
-      "orig": "Tyres on the road going round and round darken distant ice and snow",
-      "origX": "Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond."
+      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "orig": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "origX": "Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen."
     },
     {
       "date": "2026-12-10",
@@ -59,23 +67,13 @@
     },
     {
       "date": "2026-12-17",
-      "cat": "bio",
-      "t": "科學家使用我們通常丟掉的原料製作出更健康的麵包",
-      "x": "由新加坡國立大學理學院食品科學與技術系週偉標教授領導的研究小組表明，從紅火龍果皮中提取的化合物可以融入麵包中，以提高抗氧化活性並減緩澱粉消化，為生產更健康的主食和減少食物浪費提供了潛在途徑。",
+      "cat": "phys",
+      "t": "鑽石不會永遠維持八倍音速",
+      "x": "科學家們用時速約 6,500 英里的鋁彈丸轟擊鑽石複合材料，發現了驚人的轉變。在幾微秒內，部分鑽石轉化為石墨，有助於吸收和消散衝擊能量。這種意想不到的行為可能會激發新一代能夠承受極端條件的防護材料",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
-      "orig": "Scientists make healthier bread using an ingredient we usually throw away",
-      "origX": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion, offering a potential pathway to healthier staple foods and reduced food waste."
-    },
-    {
-      "date": "2026-12-15",
-      "cat": "bio",
-      "t": "生物人工智慧是最大的挑戰嗎？",
-      "x": "生物醫學科學家正在擁抱人工智慧。他們需要確定這些工具在哪裡可以增加最大價值，以及如何保留培養優秀科學家的推理和知識。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03979-z",
-      "orig": "Is biology AI’s biggest challenge?",
-      "origX": "Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "orig": "Diamonds aren’t forever at eight times the speed of sound",
+      "origX": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions."
     }
   ]
 }
