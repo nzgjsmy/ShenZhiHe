@@ -2,12 +2,60 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-19",
+      "cat": "phys",
+      "t": "時間本身可能存在任何時鐘都無法逃脫的微小缺陷",
+      "x": "物理學家發現了一個令人驚訝的可能性：時間本身可能本質上是不確定的。兩個非常規量子理論表明，即使是可以想像到的最完美的時鐘，時空的微小波動也可能對精度造成根本性的限制。儘管這些波動太小，不足以影響現代計時，但它們可以揭示量子機械之間隱藏的聯繫",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "orig": "Time itself may have a tiny flaw that no clock can escape",
+      "origX": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity."
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "bio",
+      "t": "「亞軍」計畫面臨預算削減，歐洲研究經費受到威脅",
+      "x": "旨在挽救那些錯過歐洲研究理事會資助的優秀研究的資助計劃正面臨壓力。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-03912-4",
+      "orig": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "origX": "Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure."
+    },
+    {
       "date": "2026-12-18",
       "cat": "bio",
       "t": "失智症不只有阿茲海默！中風、水腦症、飲酒過量也會致病，醫師解析常見失智類型與症狀",
       "x": "失智症不只有阿茲海默症！中風、帕金森氏症、常壓性水腦症及過量飲酒等也是常見原因。不同類型在記憶、語言與行為變化上表現各異，部分甚至可預防或藉手術改善。",
       "src": "泛科學",
       "url": "https://pansci.asia/archives/382927"
+    },
+    {
+      "date": "2026-12-19",
+      "cat": "chem",
+      "t": "科學家挑戰百年概念後化學教科書可能需要重寫",
+      "x": "近一個世紀以來，世界各地化學課堂上教授的一個基本概念可能有缺陷。使用現代電腦建模，澳大利亞-英國。研究小組發現，對電子在分子內部行為的傳統解釋（稱為感應效應）在重要情況下與當前證據不符。研究人員提出了一個更簡單、更一致的解釋",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "orig": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "origX": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions."
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "chem",
+      "t": "每日簡報：20 年土壤樣本中的「獨角獸」抗生素",
+      "x": "一種形狀奇特的分子針對引起結核病的細菌。另外，這是超導性和創造「數位地獄」道德的里程碑。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-04168-8",
+      "orig": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "origX": "An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in superconductivity and the morality of creating ‘digital hells’."
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "bio",
+      "t": "不是無病呻吟！連輕觸都會痛的「纖維肌痛症」：解密全身性偏頭痛與自救指南",
+      "x": "纖維肌痛症起因於神經系統失調，大腦會異常放大痛覺與觸覺，猶如「全身性偏頭痛」。患者除了全身肌肉廣泛性疼痛，更伴隨睡眠障礙與記憶衰退，需透過壓力管理來緩解症狀。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/382602"
     },
     {
       "date": "2026-12-18",
@@ -28,52 +76,6 @@
       "url": "https://www.nature.com/articles/d41586-026-04072-1",
       "orig": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
       "origX": "Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
-    },
-    {
-      "date": "2026-12-15",
-      "cat": "bio",
-      "t": "不是無病呻吟！連輕觸都會痛的「纖維肌痛症」：解密全身性偏頭痛與自救指南",
-      "x": "纖維肌痛症起因於神經系統失調，大腦會異常放大痛覺與觸覺，猶如「全身性偏頭痛」。患者除了全身肌肉廣泛性疼痛，更伴隨睡眠障礙與記憶衰退，需透過壓力管理來緩解症狀。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382602"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "chem",
-      "t": "再見塑膠？科學家培育出強度可與金屬媲美的超級材料",
-      "x": "科學家們對細菌進行了改造，以培育出可生物降解的材料，這種材料與某些金屬一樣堅固，但仍保持柔韌、透明和可折疊。這項突破可能會帶來新一代永續塑膠替代品，其應用範圍從日常包裝到先進電子產品。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "orig": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-      "origX": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics."
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "bio",
-      "t": "沒有氧氣？沒問題！簡化厭氧蛋白質的合成",
-      "x": "研究人員擴展了無細胞蛋白質表現工具箱，以涵蓋對氧敏感的勝肽。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04022-x",
-      "orig": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
-      "origX": "Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen."
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "chem",
-      "t": "每天喝的水真的你放心嗎？ft. Amway",
-      "x": "兩百年前，法國醫師與藥劑師曾吞下劇毒並喝下木炭水活命。如今我們家中的淨水器依然高度依賴活性碳原理，但它真的是安全的嗎？本文帶你從美國弗林特市的自來水鉛污染事件談起，揭開活性碳吸附污染物的奈米迷宮，以及淨水器如何透過多重關卡與全機認證，確保每天喝下肚的水真正乾淨…",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382999"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "phys",
-      "t": "鑽石不會永遠維持八倍音速",
-      "x": "科學家們用時速約 6,500 英里的鋁彈丸轟擊鑽石複合材料，發現了驚人的轉變。在幾微秒內，部分鑽石轉化為石墨，有助於吸收和消散衝擊能量。這種意想不到的行為可能會激發新一代能夠承受極端條件的防護材料",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "orig": "Diamonds aren’t forever at eight times the speed of sound",
-      "origX": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions."
     }
   ]
 }
