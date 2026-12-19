@@ -21,6 +21,22 @@ PART_LETTER = {1: "A", 2: "B", 3: "C", 4: "D"}
 EXPECT_MARKS = 84
 
 
+def load_prev(path):
+    """保留已寫好的 guide／guideSrc／guideKind：重建只更新題目與分值，不能抹掉題解。"""
+    if not os.path.exists(path):
+        return {}
+    d = json.load(open(path, encoding="utf-8"))
+    return {(y, q["id"]): q for y, qs in (d.get("years") or {}).items() for q in qs}
+
+
+def keep_guide(q, prev):
+    old = prev.get((q["year"], q["id"]))
+    if old:
+        for k in ("guide", "guideSrc", "guideKind"):
+            if old.get(k):
+                q[k] = old[k]
+
+
 def main():
     years = {}
     for y in ["2012", "2013", "2014", "2015", "2016", "2017", "2018",
@@ -89,6 +105,16 @@ def main():
             })
         years2[y] = items
         print("%s 卷二：%d 道、%d 頁圖" % (y, len(items), sum(len(r["imgs"]) for r in rows)))
+
+    # 保留既有 guide（否則每次重建都會抹走題解）
+    prev2 = load_prev(OUT2)
+    for y in years2:
+        for q in years2[y]:
+            keep_guide(q, prev2)
+    prev1 = load_prev(OUT)
+    for y in years:
+        for q in years[y]:
+            keep_guide(q, prev1)
 
     doc2 = {
         "id": "lq_phys",
