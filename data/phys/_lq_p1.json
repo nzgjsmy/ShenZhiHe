@@ -219,8 +219,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 24,
-    "needsReview": true
+    "page": 24
    },
    {
     "id": "lq_phys_2013_q2",
@@ -238,8 +237,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 26,
-    "needsReview": true
+    "page": 26
    },
    {
     "id": "lq_phys_2013_q3",
@@ -257,8 +255,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 8,
-    "page": 28,
-    "needsReview": true
+    "page": 28
    },
    {
     "id": "lq_phys_2013_q4",
@@ -276,8 +273,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 7,
-    "page": 30,
-    "needsReview": true
+    "page": 30
    },
    {
     "id": "lq_phys_2013_q5",
@@ -294,8 +290,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 5,
-    "page": 31,
-    "needsReview": true
+    "page": 31
    },
    {
     "id": "lq_phys_2013_q6",
@@ -313,8 +308,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 9,
-    "page": 32,
-    "needsReview": true
+    "page": 32
    },
    {
     "id": "lq_phys_2013_q7",
@@ -332,8 +326,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 10,
-    "page": 34,
-    "needsReview": true
+    "page": 34
    },
    {
     "id": "lq_phys_2013_q8",
@@ -350,8 +343,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 9,
-    "page": 36,
-    "needsReview": true
+    "page": 36
    },
    {
     "id": "lq_phys_2013_q9",
@@ -368,8 +360,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 37,
-    "needsReview": true
+    "page": 37
    },
    {
     "id": "lq_phys_2013_q10",
@@ -387,8 +378,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 11,
-    "page": 38,
-    "needsReview": true
+    "page": 38
    },
    {
     "id": "lq_phys_2013_q11",
@@ -405,9 +395,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 4,
-    "page": 40,
-    "needsReview": true
+    "marksTotal": 7,
+    "page": 40
    }
   ],
   "2014": [
@@ -1775,8 +1764,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 8,
-    "page": 24,
-    "needsReview": true
+    "page": 24
    },
    {
     "id": "lq_phys_2022_q2",
@@ -1794,8 +1782,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 10,
-    "page": 26,
-    "needsReview": true
+    "page": 26
    },
    {
     "id": "lq_phys_2022_q3",
@@ -1813,8 +1800,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 12,
-    "page": 28,
-    "needsReview": true
+    "page": 28
    },
    {
     "id": "lq_phys_2022_q4",
@@ -1832,8 +1818,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 30,
-    "needsReview": true
+    "page": 30
    },
    {
     "id": "lq_phys_2022_q5",
@@ -1851,8 +1836,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 8,
-    "page": 32,
-    "needsReview": true
+    "page": 32
    },
    {
     "id": "lq_phys_2022_q6",
@@ -1869,9 +1853,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 8,
-    "page": 34,
-    "needsReview": true
+    "marksTotal": 9,
+    "page": 34
    },
    {
     "id": "lq_phys_2022_q7",
@@ -1889,8 +1872,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 9,
-    "page": 36,
-    "needsReview": true
+    "page": 36
    },
    {
     "id": "lq_phys_2022_q8",
@@ -1908,8 +1890,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 10,
-    "page": 38,
-    "needsReview": true
+    "page": 38
    },
    {
     "id": "lq_phys_2022_q9",
@@ -1926,8 +1907,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 40,
-    "needsReview": true
+    "page": 40
    },
    {
     "id": "lq_phys_2022_q10",
@@ -1944,8 +1924,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 41,
-    "needsReview": true
+    "page": 41
    }
   ],
   "2023": [
@@ -1965,8 +1944,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 8,
-    "page": 16,
-    "needsReview": true
+    "page": 16
    },
    {
     "id": "lq_phys_2023_q2",
@@ -1983,9 +1961,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 9,
-    "page": 18,
-    "needsReview": true
+    "marksTotal": 11,
+    "page": 18
    },
    {
     "id": "lq_phys_2023_q3",
@@ -2003,8 +1980,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 12,
-    "page": 20,
-    "needsReview": true
+    "page": 20
    },
    {
     "id": "lq_phys_2023_q4",
@@ -2021,9 +1997,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 8,
-    "page": 22,
-    "needsReview": true
+    "marksTotal": 10,
+    "page": 22
    },
    {
     "id": "lq_phys_2023_q5",
@@ -2040,9 +2015,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 6,
-    "page": 24,
-    "needsReview": true
+    "marksTotal": 8,
+    "page": 24
    },
    {
     "id": "lq_phys_2023_q6",
@@ -2060,8 +2034,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 9,
-    "page": 26,
-    "needsReview": true
+    "page": 26
    },
    {
     "id": "lq_phys_2023_q7",
@@ -2079,8 +2052,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 8,
-    "page": 28,
-    "needsReview": true
+    "page": 28
    },
    {
     "id": "lq_phys_2023_q8",
@@ -2097,9 +2069,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 9,
-    "page": 30,
-    "needsReview": true
+    "marksTotal": 11,
+    "page": 30
    },
    {
     "id": "lq_phys_2023_q9",
@@ -2117,8 +2088,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 7,
-    "page": 32,
-    "needsReview": true
+    "page": 32
    }
   ],
   "2024": [
@@ -2349,9 +2319,8 @@
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 0,
-    "page": 18,
-    "needsReview": true
+    "marksTotal": 5,
+    "page": 17
    },
    {
     "id": "lq_phys_2025_q2",
@@ -2368,8 +2337,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 18,
-    "needsReview": true
+    "page": 18
    },
    {
     "id": "lq_phys_2025_q3",
@@ -2382,15 +2350,29 @@
     "stem": "",
     "imgs": [
      "img/lq/phys/2025/q03p1.webp",
-     "img/lq/phys/2025/q03p2.webp",
-     "img/lq/phys/2025/q03p3.webp",
-     "img/lq/phys/2025/q03p4.webp"
+     "img/lq/phys/2025/q03p2.webp"
     ],
     "figRefs": [],
     "subqs": [],
-    "marksTotal": 10,
-    "page": 19,
-    "needsReview": true
+    "marksTotal": 6,
+    "page": 19
+   },
+   {
+    "id": "lq_phys_2025_q4",
+    "year": "2025",
+    "paper": 1,
+    "qnum": "4",
+    "part": "B",
+    "partName": "乙部 · 結構式題目",
+    "chapter": "",
+    "stem": "",
+    "imgs": [
+     "img/lq/phys/2025/q04p1.webp"
+    ],
+    "figRefs": [],
+    "subqs": [],
+    "marksTotal": 4,
+    "page": 21
    },
    {
     "id": "lq_phys_2025_q5",
@@ -2407,8 +2389,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 4,
-    "page": 22,
-    "needsReview": true
+    "page": 22
    },
    {
     "id": "lq_phys_2025_q6",
@@ -2426,8 +2407,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 8,
-    "page": 23,
-    "needsReview": true
+    "page": 23
    },
    {
     "id": "lq_phys_2025_q7",
@@ -2445,8 +2425,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 25,
-    "needsReview": true
+    "page": 25
    },
    {
     "id": "lq_phys_2025_q8",
@@ -2463,8 +2442,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 27,
-    "needsReview": true
+    "page": 27
    },
    {
     "id": "lq_phys_2025_q9",
@@ -2481,8 +2459,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 6,
-    "page": 28,
-    "needsReview": true
+    "page": 28
    },
    {
     "id": "lq_phys_2025_q10",
@@ -2500,8 +2477,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 12,
-    "page": 29,
-    "needsReview": true
+    "page": 29
    },
    {
     "id": "lq_phys_2025_q11",
@@ -2522,8 +2498,7 @@
     "figRefs": [],
     "subqs": [],
     "marksTotal": 21,
-    "page": 31,
-    "needsReview": true
+    "page": 31
    }
   ]
  }
