@@ -6,12 +6,10 @@
   "qnum": "1",
   "partName": "甲部 · 天文學和航天科學",
   "imgs": [
-   "img/lq/phys/2024/p21q1p1.webp",
-   "img/lq/phys/2024/p21q1p2.webp"
+   "img/lq/phys/2024/p21q1p1.webp"
   ],
   "pages": [
-   39,
-   40
+   39
   ],
   "marks": 10
  },
@@ -22,12 +20,10 @@
   "qnum": "1",
   "partName": "乙部 · 原子世界",
   "imgs": [
-   "img/lq/phys/2024/p22q1p1.webp",
-   "img/lq/phys/2024/p22q1p2.webp"
+   "img/lq/phys/2024/p22q1p1.webp"
   ],
   "pages": [
-   43,
-   44
+   43
   ],
   "marks": 10
  },
@@ -38,12 +34,10 @@
   "qnum": "1",
   "partName": "丙部 · 能量及能源的使用",
   "imgs": [
-   "img/lq/phys/2024/p23q1p1.webp",
-   "img/lq/phys/2024/p23q1p2.webp"
+   "img/lq/phys/2024/p23q1p1.webp"
   ],
   "pages": [
-   47,
-   48
+   47
   ],
   "marks": 10
  },
@@ -54,14 +48,10 @@
   "qnum": "1",
   "partName": "丁部 · 醫學物理學",
   "imgs": [
-   "img/lq/phys/2024/p24q1p1.webp",
-   "img/lq/phys/2024/p24q1p2.webp",
-   "img/lq/phys/2024/p24q1p3.webp"
+   "img/lq/phys/2024/p24q1p1.webp"
   ],
   "pages": [
-   51,
-   52,
-   53
+   51
   ],
   "marks": 10
  }

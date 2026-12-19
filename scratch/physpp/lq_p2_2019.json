@@ -6,12 +6,10 @@
   "qnum": "1",
   "partName": "甲部 · 天文學和航天科學",
   "imgs": [
-   "img/lq/phys/2019/p21q1p1.webp",
-   "img/lq/phys/2019/p21q1p2.webp"
+   "img/lq/phys/2019/p21q1p1.webp"
   ],
   "pages": [
-   46,
-   47
+   46
   ],
   "marks": 10
  },
@@ -22,12 +20,10 @@
   "qnum": "1",
   "partName": "乙部 · 原子世界",
   "imgs": [
-   "img/lq/phys/2019/p22q1p1.webp",
-   "img/lq/phys/2019/p22q1p2.webp"
+   "img/lq/phys/2019/p22q1p1.webp"
   ],
   "pages": [
-   49,
-   50
+   49
   ],
   "marks": 10
  },
@@ -38,12 +34,10 @@
   "qnum": "1",
   "partName": "丙部 · 能量及能源的使用",
   "imgs": [
-   "img/lq/phys/2019/p23q1p1.webp",
-   "img/lq/phys/2019/p23q1p2.webp"
+   "img/lq/phys/2019/p23q1p1.webp"
   ],
   "pages": [
-   52,
-   53
+   52
   ],
   "marks": 10
  },
