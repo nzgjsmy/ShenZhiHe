@@ -14,6 +14,10 @@
 用法：
   python scripts/pastpaper/phys_mc_dataset.py            # 全部年份
   python scripts/pastpaper/phys_mc_dataset.py 2012
+
+⚠️ 跑完此腳本後要再跑 `python scratch/physpp/mc_topic_apply.py --apply`：
+  本腳本內以 OCR 文字計分的 classify() 很粗（zz 77 題、大量誤判）；
+  2026-12-20 起 topic 以題解文字的強特徵詞分類為準（卷一 468 題，無 zz）。
 """
 import json
 import os

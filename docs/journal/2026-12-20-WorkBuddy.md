@@ -34,3 +34,13 @@
 - 分值：照原卷 OCR/圖修正（2018 Q8 b(ii)=2、2020 Q6 b(i)(ii) 併計 3、2022 Q6 a=1、2023 Q2 a=2、2023 Q5 b(iii)=2、2023 Q8 d(i)=2）；2022 Q2 補 (a)(ii)(I)「N、Ek 與 A 相等」m_B=m_A/5、原 (a)(ii) 改 (II)；2012 Q10 整題重寫為 7 分實驗設計。
 - 驗證：build 8.58 MB → verify 17 綠 → guard 0 → V0.26.3.26 → 部署 `4ae0698`。
 - 追加：MC 題解（`_pastpaper.json` 354 題 explanation）也同樣 LaTeX 轉換（{\rm}/{\bf} 剝殼、\mathrm 剝殼、空 {} 剝除、\log_{10}→log₁₀、\odot→⊙、\ell→ℓ、\mum→μm、\ddot/\overline/\binom/\pmod/\arcsin/\cdotCOP 等）；全量模擬渲染殘留 0；只改 explanation 欄，guard_data 綠；重新部署 `2bb9a96`。
+
+---
+
+## V0.26.3.27 · 物理 MC 課題粗分重做
+
+- 舊：`phys_mc_dataset.py` 用 OCR 題面關鍵詞 `classify()`，zz 77 題、大量誤判。
+- 新：`scratch/physpp/mc_topic_apply.py` —— 對每題 `explanation` 用強特徵詞詞表（STRONG，30 個核心課題）評分取最高，無命中→zz，另加人工 FIX 表（38 條，兩輪各抽 25 題後修正）。
+- 結果：卷一 468 題全部有課題、zz=0；改動 305 題；卷二 448 題（astro/atomic/energy/med）不變。
+- 重建提醒已寫進 `phys_mc_dataset.py` 檔頭。
+- 驗證：build 8.56 MB、verify 17 綠、guard 0；V0.26.3.27，部署 `204a99e`。
