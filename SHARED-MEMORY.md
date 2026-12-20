@@ -1980,7 +1980,8 @@ SP 三張卡帶「自編題解」徽章、頁圖 1000×1415 正常、**0 個 4xx
 ### [2026-12-20 23:20] WorkBuddy · V0.26.3.26 物理 LQ 題解 LaTeX 渲染修復＋分值標注糾正
 - **渲染**：`mdLite` 的 `tex2html` 只認 `\frac`/`\text`/`\left` 與少量符號；物理 LQ 題解裡大量 `\sqrt`/`\Rightarrow`/`\propto`/`^\circ`/`\phi`/`\varepsilon` 等外露。寫 `scratch/physpp/fix_tex_guides.py` 把 `_lq_p1.json`、`_lq.json` 全部題解 + 各 `p1_*.md`/`p2_*.md` 稿轉成 Unicode（⇒→⇒、√(...)、∝、°、φ、ε…），並處理 `\frac12`、`\cos75`、`\lnN`、`\mu\text{Ci}`、`\log_2` 等粘連寫法；模擬 tex2html 後反斜杠殘留 0。
 - **分值**：修 8 題標注不符 —— 2018 Q8 (b)(ii) 4→2、2020 Q6 (b)(i)(ii) 合 3 分、2022 Q6 (a) 2→1、2023 Q2 (a) 1→2、2023 Q5 (b)(iii) 1→2、2023 Q8 (d)(i) 3→2；2022 Q2 補回 (a)(ii)(I)（N、Ek 與 A 相等；m_B=m_A/5）並拆 (II)；2012 Q10 重寫成單一 7 分實驗設計（原誤分 4 小問）。
-- 版本 **V0.26.3.26**（用戶裁定）；build 8.58 MB → verify 17 綠 → guard 0；部署 `4ae0698`。
+- 順帶把 `data/phys/_pastpaper.json` 354 題 MC 題解的 `explanation` 也同樣轉換（含 `{\rm}`、`\mathrm{}` 剝殼、`\log_{10}`→log₁₀ 等；只動 explanation 欄）；全量模擬渲染殘留 0。
+- 版本 **V0.26.3.26**（用戶裁定）；build 8.56 MB → verify 17 綠 → guard 0；部署 `4ae0698`→`2bb9a96`。
 
 ---
 
