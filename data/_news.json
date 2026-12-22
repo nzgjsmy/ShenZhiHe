@@ -2,14 +2,42 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "cat": "phys",
-      "t": "性能優於銅的微小電線可能會徹底改變電腦晶片",
-      "x": "史丹佛大學的研究人員發現，磷化鈮在縮小時導電性能變得更好，突破了傳統銅線的限制。這項突破可能會催生新一代更小、更強大、更節能的電腦晶片。",
+      "t": "科學家發現了地球上生命可能起源的微小火花背後的秘密",
+      "x": "物理學家發現，環境碳基分子的極薄塗層可以控制碰撞粒子之間的電荷流動方式，從而解決了一個長期存在的科學謎團。這項突破可能有助於解釋微小的電火花，這些火花可能啟動了地球上的生命並促進了行星的形成。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "orig": "Tiny wires that outperform copper could revolutionize computer chips",
-      "origX": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "orig": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "origX": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets."
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "bio",
+      "t": "心情差是上網害的？雙胞胎研究發現，原因竟也和家庭與基因有關？【泛科學NEWS EP90】",
+      "x": "青少年憂鬱真的是滑手機害的嗎？最新雙胞胎研究發現，家庭與基因也是背後推手！本集《泛科學NEWS》還將帶你揭開高血壓對退化性關節炎的「雙重打擊」機制、一窺活體斑馬魚全身細胞級的即時成像技術，以及檢視十五萬份貓咪便便中，梨形鞭毛蟲傳染給貓奴的真實風險。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/383065"
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "bio",
+      "t": "通用人工智慧即將到來：馴服它需要民主改革",
+      "x": "人工智慧對社會的影響令人擔憂。但技术也可以为公民做出集体决策开辟新途径。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-04045-4",
+      "orig": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "origX": "AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions."
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "chem",
+      "t": "科學家發現一種更好的方法讓材料在黑暗中發光",
+      "x": "研究人員發現了在不依賴稀土元素的情況下製造更有效率、持久的有機夜光材料的分子秘密。這項突破可以為安全、保全和感測技術帶來新一代可客製化發光材料。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "orig": "Scientists discover a better way to make materials glow in the dark",
+      "origX": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies."
     },
     {
       "date": "2026-12-20",
@@ -18,34 +46,6 @@
       "x": "主動脈根部病變常見於年輕族群，需透過主動脈根部重建手術治療。新型「帶人工血管生物瓣」能縮短手術時間、免終身服抗凝血劑，更保留未來微創治療可能，落實終身瓣膜管理。",
       "src": "泛科學",
       "url": "https://pansci.asia/archives/382975"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "bio",
-      "t": "「亞軍」計畫面臨預算削減，歐洲研究經費受到威脅",
-      "x": "旨在挽救那些錯過歐洲研究理事會資助的優秀研究的資助計劃正面臨壓力。",
-      "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03912-4",
-      "orig": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-      "origX": "Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure."
-    },
-    {
-      "date": "2026-12-21",
-      "cat": "chem",
-      "t": "科學家挑戰百年概念後化學教科書可能需要重寫",
-      "x": "近一個世紀以來，世界各地化學課堂上教授的一個基本概念可能有缺陷。使用現代電腦建模，澳大利亞-英國。研究小組發現，對電子在分子內部行為的傳統解釋（稱為感應效應）在重要情況下與當前證據不符。研究人員提出了一個更簡單、更一致的解釋",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "orig": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "origX": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions."
-    },
-    {
-      "date": "2026-12-19",
-      "cat": "phys",
-      "t": "手機放床頭會致癌嗎？基地台搬遠，手機電磁波反而更強？| 思想實驗室 Video Podcast ep137：ft.北榮光",
-      "x": "社區樓頂要裝基地台，你會投贊成還是反對票？每天用輻射治療癌症的臺北榮總光子治療科主任陳一瑋醫師，解析醫院放射線與3C電磁波的本質差異、WHO將電磁波列為2B可能致癌物的真實意義，以及為什麼把基地台趕遠，反而會讓你口袋裡的手機發出更強的電磁波。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/383050"
     },
     {
       "date": "2026-12-17",
@@ -59,21 +59,21 @@
     },
     {
       "date": "2026-12-21",
-      "cat": "bio",
-      "t": "蜜蜂精液含有對抗致命寄生蟲的秘密武器",
-      "x": "科學家發現了一種令人驚訝的自然防禦機制，可以幫助保護蜜蜂免受​​致命真菌寄生蟲的威脅，這種寄生蟲威脅著全世界的蜂群。加州大學河濱分校的研究人員發現，雄性蜜蜂在精液中產生保護性酸，以防止微孢子蟲的傳播，微孢子蟲是一種會損害腸道並導致蜜蜂從內到外挨餓的寄生蟲。",
+      "cat": "phys",
+      "t": "性能優於銅的微小電線可能會徹底改變電腦晶片",
+      "x": "史丹佛大學的研究人員發現，磷化鈮在縮小時導電性能變得更好，突破了傳統銅線的限制。這項突破可能會催生新一代更小、更強大、更節能的電腦晶片。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-      "orig": "Honeybee semen contains a secret weapon against a deadly parasite",
-      "origX": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "orig": "Tiny wires that outperform copper could revolutionize computer chips",
+      "origX": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
     },
     {
-      "date": "2026-12-10",
-      "cat": "chem",
-      "t": "每天喝的水你真的放心嗎？ft. Amway",
-      "x": "兩百年前，法國醫師與藥劑師曾吞下劇毒並喝下木炭水活命。如今我們家中的淨水器依然高度依賴活性碳原理，但它真的是安全的嗎？本文帶你從美國弗林特市的自來水鉛污染事件談起，揭開活性碳吸附污染物的奈米迷宮，以及淨水器如何透過多重關卡與全機認證，確保每天喝下肚的水真正乾淨…",
+      "date": "2026-12-19",
+      "cat": "phys",
+      "t": "手機放床頭會致癌嗎？基地台搬遠，手機電磁波反而更強？| 思想實驗室 Video Podcast ep137：ft.北榮光",
+      "x": "社區樓頂要裝基地台，你會投贊成還是反對票？每天用輻射治療癌症的臺北榮總光子治療科主任陳一瑋醫師，解析醫院放射線與3C電磁波的本質差異、WHO將電磁波列為2B可能致癌物的真實意義，以及為什麼把基地台趕遠，反而會讓你口袋裡的手機發出更強的電磁波。",
       "src": "泛科學",
-      "url": "https://pansci.asia/archives/382999"
+      "url": "https://pansci.asia/archives/383050"
     }
   ]
 }
