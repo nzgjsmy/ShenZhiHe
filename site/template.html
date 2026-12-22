@@ -418,7 +418,7 @@ nav#nav{view-transition-name:apptabbar}
 .quick button:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
 /* 目前選中的那一個（用於設定頁的「外觀模式」三顆按鈕） */
 .quick button.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:700}
-html[data-theme="dark"] .quick button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+html[data-theme="dark"] .quick button.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 /* ---------- topic ---------- */
 .thead{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:6px}
 .thead h2{margin:0;font-size:30px;font-weight:700}
@@ -1930,6 +1930,12 @@ html[data-theme="dark"] .dse-lq .tx span{color:#b19c78}
 /* 「自編題解」徽章：官方評卷參考沒有收錄這一卷（如 2012／2013 卷二、SP），
    題解是本站按評分慣例寫的 —— 必須一眼看得出來，不能讓學生當成考評局標準答案。 */
 .lq-flag-self{background:var(--accent-soft);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,transparent);font-weight:600}
+/* 課題標籤：與 MC 的 .pptag 同一用途（By topic 分組／卡片辨識），用語義變數以兼容深色模式 */
+.lq-topic{
+  font-size:11.5px;color:var(--accent);background:var(--accent-soft);
+  border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);
+  border-radius:5px;padding:1px 7px;line-height:1.6;
+}
 
 .lq-stem{font-size:14px;line-height:1.75;color:var(--ink);margin-bottom:12px}
 .lq-stem-empty{color:var(--muted);font-style:italic}
@@ -5890,7 +5896,9 @@ function ppSetTopic(k){ PP_TOPIC=k; viewPastPaper(); }
    由本站依題目與 DSE 生物科評分慣例整理，**不是考評局的官方評分指引**。
    所以按鈕文字用「參考答案」而不是「評分指引」，展開後底部另附來源聲明。
    沒有 `guide` 的題目照舊顯示待整提示，不假裝有答案。 */
-let LQ_YEAR='', LQ_PART='', LQ_PAPER=1;   // LQ_PAPER：1 = 卷一乙部，2 = 卷二（甲–丁部）
+let LQ_YEAR='', LQ_PART='', LQ_PAPER=1, LQ_TOPIC='', LQ_VIEW='year';
+  // LQ_PAPER：1 = 卷一乙部，2 = 卷二（甲–丁部）
+  // LQ_VIEW：'year' = 按年份（原樣），'topic' = 按課題（與 MC 的「🏷️ 按話題」一致）
 /* 兩份長題目資料完全分開：SUB._lq_p1（卷一乙部）與 SUB._lq（卷二）。
    不分開的話「N 道大題」這個數字會失真，題號體系也對不上（卷一 1–11、卷二 1–4）。 */
 function lqData(p){ const k=((p||LQ_PAPER)===1)?'_lq_p1':'_lq'; return (SUB&&SUB[k])||null; }
@@ -5956,6 +5964,7 @@ function lqCard(q){
     <div class="lq-head">
       <span class="lq-qid">${esc(q.qnum)}</span>
       <span class="lq-part">${esc(q.partName || lqPartName(q.part, q.paper))}</span>
+      ${q.topic?`<span class="lq-topic" title="所屬課題">${esc(ppChLab(q.topic))}</span>`:''}
       ${q.marksTotal?`<span class="lq-total">${q.marksTotal} 分</span>`:''}
       <span class="lq-pg">p${esc(q.page)}</span>
       ${flags.join('')}
@@ -6256,9 +6265,11 @@ function lqHint(btn){
 }
 function lqSetYear(y){ LQ_YEAR=y; viewLQ(); }
 function lqSetPart(p){ LQ_PART=(LQ_PART===p?'':p); viewLQ(); }
-/* 卷一／卷二切換：年份與分部篩選一律重置 —— 兩卷的年份範圍與分部都不一樣，
+function lqSetTopic(k){ LQ_TOPIC=(LQ_TOPIC===k?'':k); viewLQ(); }
+function lqSetView(v){ LQ_VIEW=v; viewLQ(); }
+/* 卷一／卷二切換：年份、分部、課題篩選一律重置 —— 兩卷的年份範圍與分部都不一樣，
    沿用舊篩選會出現「選了 2019 乙部卻在看卷二」這種空畫面。 */
-function lqSetPaper(p){ LQ_PAPER=p; LQ_YEAR=''; LQ_PART=''; viewLQ(); }
+function lqSetPaper(p){ LQ_PAPER=p; LQ_YEAR=''; LQ_PART=''; LQ_TOPIC=''; viewLQ(); }
 function viewLQ(){
   navOn('pastpaper');
   if(needsContent())return;
@@ -6297,6 +6308,42 @@ function viewLQ(){
     return `<button class="ppchip${LQ_PART===p?' on':''}" onclick="lqSetPart('${p}')">${esc(lqPartName(p).split(' · ')[0])} <span>${n}</span></button>`;
   }).join('');
 
+  /* 按課題：與 MC 的 bytopic 同一套課題 id（bio02–bio29）與標籤、chip 樣式。
+     題庫沒有 topic 欄位時（化學／物理 LQ）不顯示空的「未分類」分組。 */
+  const hasTopic=all.some(q=>q.topic);
+  const byTopic={};
+  all.forEach(q=>{const k=q.topic||'zz';(byTopic[k]=byTopic[k]||[]).push(q);});
+  const tKeys=Object.keys(byTopic).sort((a,b)=>
+    ppChNo(a)-ppChNo(b)||String(ppChTag(a)).localeCompare(String(ppChTag(b)))||String(a).localeCompare(String(b)));
+  if(LQ_TOPIC&&!byTopic[LQ_TOPIC]) LQ_TOPIC='';
+  const tChips=`<div class="ppchips">
+    <button class="ppchip${LQ_TOPIC===''?' on':''}" onclick="lqSetTopic('')">全部課題 <span>${all.length}</span></button>
+    ${tKeys.map(k=>`<button class="ppchip${LQ_TOPIC===k?' on':''}" onclick="lqSetTopic('${esc(k)}')">${esc(ppChLab(k))} <span>${byTopic[k].length}</span></button>`).join('')}
+  </div>`;
+  const lqSortQ=(a,b)=>{
+    const y=String(a.year).localeCompare(String(b.year),'zh',{numeric:true});
+    return y!==0?y:String(a.qnum).localeCompare(String(b.qnum),'zh',{numeric:true});
+  };
+  let topicBody='';
+  if(hasTopic){
+    if(LQ_TOPIC){
+      const qs=byTopic[LQ_TOPIC].slice().sort(lqSortQ);
+      const mk=qs.reduce((a,q)=>a+(q.marksTotal||0),0);
+      topicBody=`<div class="pcard"><h4>${esc(ppChLab(LQ_TOPIC))} <span class="pg">${qs.length} 道大題 · ${mk} 分</span></h4>
+        <div class="lqlist">${qs.map(lqCard).join('')}</div></div>`;
+    }else{
+      topicBody=tKeys.map(k=>{
+        const qs=byTopic[k].slice().sort(lqSortQ);
+        const mk=qs.reduce((a,q)=>a+(q.marksTotal||0),0);
+        return `<div class="pcard"><h4>${esc(ppChLab(k))} <span class="pg">${qs.length} 道大題 · ${mk} 分</span>
+          <button class="qbtn" onclick="lqSetTopic('${esc(k)}')">只看這一類</button></h4>
+          <div class="lqlist">${qs.slice(0,3).map(lqCard).join('')}</div>
+          ${qs.length>3?`<div style="text-align:center;margin-top:8px"><button class="ppmore" onclick="lqSetTopic('${esc(k)}')">展開全部 ${qs.length} 題 ▾</button></div>`:''}
+        </div>`;
+      }).join('');
+    }
+  }
+
   const byYear={};
   pool.forEach(q=>{ (byYear[q.year]=byYear[q.year]||[]).push(q); });
   const groups=Object.keys(byYear).sort().map(y=>{
@@ -6331,12 +6378,20 @@ function viewLQ(){
         : '評分指引尚未收錄。'}
       ${nSelf?`其中 <b>${nSelf}</b> 道的官方評卷參考未收錄此卷，題解由本站按 DSE 評分慣例自編（卡片標有「自編題解」），並非考評局標準答案。`:''}
     </div>
-    <div class="ppchips">
-      <button class="ppchip${LQ_YEAR===''?' on':''}" onclick="lqSetYear('')">全部年份 <span>${all.length}</span></button>
-      ${yrChips}
+    <div class="quick" style="margin:10px 0 4px">
+      <button class="${LQ_VIEW==='year'?'on':''}" onclick="lqSetView('year')">📅 按年份</button>
+      <button class="${LQ_VIEW==='topic'?'on':''}" onclick="lqSetView('topic')">🏷️ 按課題</button>
     </div>
-    ${parts.length>1?`<div class="ppchips" style="margin-top:6px">${partChips}</div>`:''}
-    <div id="lq-body" style="margin-top:10px">${groups||'<div class="emptybox"><p>此篩選條件下沒有題目。</p></div>'}</div>
+    ${LQ_VIEW==='topic'
+      ? (hasTopic?tChips:'<div class="tmeta">此科長題目尚未標註課題，請先用「📅 按年份」瀏覽。</div>')
+      : `<div class="ppchips">
+          <button class="ppchip${LQ_YEAR===''?' on':''}" onclick="lqSetYear('')">全部年份 <span>${all.length}</span></button>
+          ${yrChips}
+        </div>
+        ${parts.length>1?`<div class="ppchips" style="margin-top:6px">${partChips}</div>`:''}`}
+    <div id="lq-body" style="margin-top:10px">${LQ_VIEW==='topic'
+      ? (topicBody||'<div class="emptybox"><p>此篩選條件下沒有題目。</p></div>')
+      : (groups||'<div class="emptybox"><p>此篩選條件下沒有題目。</p></div>')}</div>
   </div>`;
   // 回填筆記
   document.querySelectorAll('.lq-note').forEach(t=>{
