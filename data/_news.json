@@ -2,14 +2,24 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "cat": "phys",
-      "t": "科學家發現了地球上生命可能起源的微小火花背後的秘密",
-      "x": "物理學家發現，環境碳基分子的極薄塗層可以控制碰撞粒子之間的電荷流動方式，從而解決了一個長期存在的科學謎團。這項突破可能有助於解釋微小的電火花，這些火花可能啟動了地球上的生命並促進了行星的形成。",
+      "t": "一項已有 72 年歷史的發明可以解鎖更強大的量子計算機",
+      "x": "在雷射出現之前發明的一項幾乎被遺忘的技術可以幫助克服量子計算的最大挑戰之一。科學家們開發了一種基於鑽石的微波放大器，可以將微弱訊號增強 1000 倍以上，同時增加的噪音卻非常少。該設備克服了現有放大器的一些限制，有可能使量子電腦更加準確、可靠和",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-      "orig": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-      "origX": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "orig": "A 72-year-old invention could unlock more powerful quantum computers",
+      "origX": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and scalable."
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "bio",
+      "t": "修補脊椎動物演化史中的缺口",
+      "x": "脊椎動物的腦下垂體會分泌荷爾蒙並影響臉部發育。化石數據揭示了這種圖案作用如何進化，從而賦予早期有頜魚類面部。",
+      "src": "Nature（譯）",
+      "url": "https://www.nature.com/articles/d41586-026-04097-6",
+      "orig": "Fixing a hole in vertebrate evolution",
+      "origX": "The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces."
     },
     {
       "date": "2026-12-21",
@@ -20,32 +30,42 @@
       "url": "https://pansci.asia/archives/383065"
     },
     {
+      "date": "2026-12-23",
+      "cat": "chem",
+      "t": "科學家發現「永久化學物質」隱藏的弱點",
+      "x": "科學家捕捉了以前難以捉摸的化學反應，揭示了「永久化學物質」如何在極熱下分解。這項發現可以找到更有效的方法來銷毀 PFAS，同時減少有害副產品、能源消耗和處理成本。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "orig": "Scientists discover a hidden weakness in “forever chemicals”",
+      "origX": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs."
+    },
+    {
       "date": "2026-12-21",
       "cat": "bio",
-      "t": "通用人工智慧即將到來：馴服它需要民主改革",
-      "x": "人工智慧對社會的影響令人擔憂。但技术也可以为公民做出集体决策开辟新途径。",
+      "t": "微生物大頭照：畫漫畫教會了我如何傳播科學",
+      "x": "瑪爾塔·塔菲特 (Marta Tufet) 利用她在全球健康領域數十年的經驗創作了一些插圖，這些插圖迅速走紅。",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-04045-4",
-      "orig": "Artifical general intelligence is coming: taming it will require democratic reforms",
-      "origX": "AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions."
+      "url": "https://www.nature.com/articles/d41586-026-03477-2",
+      "orig": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "origX": "Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit."
+    },
+    {
+      "date": "2026-12-19",
+      "cat": "phys",
+      "t": "手機放床頭會致癌嗎？基地台搬遠，手機電磁波反而更強？| 思想實驗室 Video Podcast ep137：ft.北榮光",
+      "x": "社區樓頂要裝基地台，你會投贊成還是反對票？每天用輻射治療癌症的臺北榮總光子治療科主任陳一瑋醫師，解析醫院放射線與3C電磁波的本質差異、WHO將電磁波列為2B可能致癌物的真實意義，以及為什麼把基地台趕遠，反而會讓你口袋裡的手機發出更強的電磁波。",
+      "src": "泛科學",
+      "url": "https://pansci.asia/archives/383050"
     },
     {
       "date": "2026-12-22",
-      "cat": "chem",
-      "t": "科學家發現一種更好的方法讓材料在黑暗中發光",
-      "x": "研究人員發現了在不依賴稀土元素的情況下製造更有效率、持久的有機夜光材料的分子秘密。這項突破可以為安全、保全和感測技術帶來新一代可客製化發光材料。",
+      "cat": "phys",
+      "t": "科學家發現了地球上生命可能起源的微小火花背後的秘密",
+      "x": "物理學家發現，環境碳基分子的極薄塗層可以控制碰撞粒子之間的電荷流動方式，從而解決了一個長期存在的科學謎團。這項突破可能有助於解釋微小的電火花，這些火花可能啟動了地球上的生命並促進了行星的形成。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "orig": "Scientists discover a better way to make materials glow in the dark",
-      "origX": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies."
-    },
-    {
-      "date": "2026-12-20",
-      "cat": "bio",
-      "t": "主動脈根部病變恐危及性命！一次搞懂「主動脈根部重建」手術，新型帶人工血管生物瓣如何兼顧生活品質與終身瓣膜管理？",
-      "x": "主動脈根部病變常見於年輕族群，需透過主動脈根部重建手術治療。新型「帶人工血管生物瓣」能縮短手術時間、免終身服抗凝血劑，更保留未來微創治療可能，落實終身瓣膜管理。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/382975"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "orig": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "origX": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets."
     },
     {
       "date": "2026-12-17",
@@ -56,24 +76,6 @@
       "url": "https://www.nature.com/articles/d41586-026-04072-1",
       "orig": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
       "origX": "Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
-    },
-    {
-      "date": "2026-12-21",
-      "cat": "phys",
-      "t": "性能優於銅的微小電線可能會徹底改變電腦晶片",
-      "x": "史丹佛大學的研究人員發現，磷化鈮在縮小時導電性能變得更好，突破了傳統銅線的限制。這項突破可能會催生新一代更小、更強大、更節能的電腦晶片。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "orig": "Tiny wires that outperform copper could revolutionize computer chips",
-      "origX": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
-    },
-    {
-      "date": "2026-12-19",
-      "cat": "phys",
-      "t": "手機放床頭會致癌嗎？基地台搬遠，手機電磁波反而更強？| 思想實驗室 Video Podcast ep137：ft.北榮光",
-      "x": "社區樓頂要裝基地台，你會投贊成還是反對票？每天用輻射治療癌症的臺北榮總光子治療科主任陳一瑋醫師，解析醫院放射線與3C電磁波的本質差異、WHO將電磁波列為2B可能致癌物的真實意義，以及為什麼把基地台趕遠，反而會讓你口袋裡的手機發出更強的電磁波。",
-      "src": "泛科學",
-      "url": "https://pansci.asia/archives/383050"
     }
   ]
 }
