@@ -2031,6 +2031,7 @@ SP 三張卡帶「自編題解」徽章、頁圖 1000×1415 正常、**0 個 4xx
 - 原卷頁圖 34 張 → `site/img/lq/2024..2026/`（1000px webp，2026 用 p040–p053）；lq 共 154 張。
 - 驗證：`build.py`（V0.26.4.2，8.93 MB）→ `verify_build.py` 17 項全綠 → `guard_data.py` 611 題 0 改動 → prep_ghpages（img 3966）→ 部署包 push → 線上驗收。
 - 備註：2024–2026 未有 `points`（自動評分用），只附 `guide` 完整題解 + `hasPoints:True`；如要補 points 可後續做。
+- 上線驗收：线上 SW `V0.26.4.2-60cef22e`；index 含 lq_2024／2025／2026 各 8 題；`img/lq/2024/p002.webp` 64.7 KB、`img/lq/2026/p040.webp` 85.2 KB HTTP 200。
 
 
 ## 6. 标准流程（照抄即可）
