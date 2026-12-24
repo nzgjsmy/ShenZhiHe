@@ -2041,6 +2041,7 @@ SP 三張卡帶「自編題解」徽章、頁圖 1000×1415 正常、**0 個 4xx
 - 寫法：`scratch/_bio2326/add_points_lq2.py`（PTS 表＋驗證器：候選詞規範化長度≥2、pointRel 長度與取值、marks 對齊）→ 回寫 `scratch/_bio2326/lq2_*.json` → 合併 `data/bio/_lq.json`。
 - 驗證：`build.py`（V0.26.4.3，8.96 MB）→ `verify_build.py` 17 項全綠 → `guard_data.py` 611 題 0 改動 → prep_ghpages（img 3966）→ 部署包 push → 線上驗收。
 - 注：判定仍為離線關鍵詞比對（非 AI 改卷）；`guide` 題解原文 10 小問未全中（措辭不同，屬正常）。
+- 上線驗收：线上 SW `V0.26.4.3-19d22db2`；index（8.95 MB）含 V0.26.4.3、`lq_2024_q1_a`／`lq_2025_q4_b`／`lq_2026_q4_b` 均帶 `points`＋`pointRel`（全站 `pointRel` 407 處）。
 
 
 ## 6. 标准流程（照抄即可）
