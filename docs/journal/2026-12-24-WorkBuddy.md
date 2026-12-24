@@ -60,3 +60,12 @@
 - 頁圖 34 張 → `site/img/lq/2024..2026/`（1000px webp）；lq 全 154 張。
 - 合併 `data/bio/_lq.json`（17 年 134 題）→ build → verify 17/17 → guard 611 題 0 改 → prep_ghpages（img 3966）→ 部署包 → 上線 V0.26.4.2。
 - 未做：points／pointRel（自動評分用）尚未補；生物 2023–2026 全套（MC＋卷一 LQ＋卷二 LQ）現已齊。
+
+## 同日（第四轮）· 卷二 LQ 2024–2026 补逐小问得分点（V0.26.4.3）
+
+- 用户：「2024–2026 的逐小问得分点补上」。
+- 读 2024/2025/2026 三份 lq2 草稿（scratch/_bio2326）逐题 guide，按 2023 年 points 写法（候选词数组 + pointRel）为 106 个有分小问写 240 个得分点。
+- 脚本 `scratch/_bio2326/add_points_lq2.py`：PTS 字典（(qid,index) → (points, rel)）＋ lqNorm 复刻验证（候选词归一化后≥2 字、pointRel 平行且取值合法、marks>0 必有 points、wrapper 无 points）。
+- 干跑修 3 处：删 1 字候选「瘦」→「瘦弱」；公式题补无「減去」写法候选；补「物種多樣性降低/增加」等变体。
+- 结果：106/106 有分小问、240 点（= 80 分/年 ×3）、1897 候选词；回写草稿并合并 `data/bio/_lq.json`。
+- 构建：version V0.26.4.3 → build.py 8.96 MB → verify 17/17 → guard 611 题 0 改动 → prep_ghpages → 部署包 → 上线。
