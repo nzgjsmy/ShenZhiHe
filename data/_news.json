@@ -2,22 +2,22 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cat": "phys",
-      "t": "圍繞黑洞飛馳的恆星可能揭示愛因斯坦理論的失敗之處",
-      "x": "一顆新發現的圍繞銀河系超大質量黑洞飛馳的恆星可能會將愛因斯坦的引力理論推向極限。它的極端軌道可能有助於科學家發現我們對重力理解中的微妙缺陷，並使他們更接近解決物理學中最大的謎團之一。",
+      "t": "科學家發現了地球上生命可能起源的微小火花背後的秘密",
+      "x": "物理学家发现，环境碳基分子的极薄涂层可以控制碰撞粒子之间的电荷流动方式，从而解决了一个长期存在的科学谜团。這項突破可能有助於解釋微小的電火花，這些火花可能啟動了地球上的生命並促進了行星的形成。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-      "orig": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-      "origX": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "orig": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "origX": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets."
     },
     {
-      "date": "2026-12-23",
-      "cat": "bio",
-      "t": "以為是小感冒卻害寶寶呼吸暫停進加護！無特效藥的RSV有多危險？兒科醫揭4大送醫警訊與預防關鍵",
-      "x": "呼吸道融合病毒初期像感冒，卻可能讓嬰兒演變成呼吸衰竭，且目前無特效藥。兒科醫師解析呼吸費力、食量驟降等四大送醫警訊，並說明單株抗體與孕婦疫苗等預防關鍵。",
+      "date": "2026-12-24",
+      "cat": "phys",
+      "t": "臺灣地震那麼多，橋還安全嗎？ft.中華顧問工程司",
+      "x": "2024年0403花蓮強震後，太魯閣山區的橋梁沒垮，但螺栓斷裂、伸縮縫錯位，這樣的橋還能安全通行嗎？本文帶你從吉他弦波物理、混凝土預力與中性軸實驗，一路揭開工程師如何替全台兩萬六千多座橋梁把脈聽診，抓出肉眼看不見的內傷！",
       "src": "泛科學",
-      "url": "https://pansci.asia/archives/382981"
+      "url": "https://pansci.asia/archives/383100"
     },
     {
       "date": "2026-12-23",
@@ -30,22 +30,22 @@
       "origX": "Low-work-function zinc oxide or titanium oxide is widely used as electron transport layer in thin-film optoelectronic devices.1-3 However, surface oxygen adsorption elevates the work function and deteriorates electron transport properties.4-6 Reliance on ultraviolet (UV) or deep blue light activation to lower the work function restricts the practical applications of organic photovoltaics (OPVs). Here we report a molecule of cyano-substituted ethyl ferulate (denoted as cEF) is able to stabilize the work function of these metal oxides at low values (3.6 – 3.8 eV). Under alkaline environment, cEF produces phenoxides that assemble on the surface of metal oxides, which suppresses surface oxygen adsorption. In addition to stabilizing low work function, the cEF treatment enhanced electrical conductance of zinc oxide by over three orders of magnitude. The cEF treatment eliminates the need of UV or deep blue light activation for OPV devices. Under 1-sun illumination, flexible OPV cells and modules showed efficiencies of 19.25% (area: 0.039 cm2) and 16.03% (certified, area: 32.8 cm2). Under UV-free indoor illumination, flexible OPV devices showed efficiencies of 23.43% for cells and 20.77% for modules. This method will also be promising for other optoelectronic devices with n-type metal oxides electron transport layers."
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "cat": "chem",
-      "t": "科學家發現一種更好的方法讓材料在黑暗中發光",
-      "x": "研究人員發現了在不依賴稀土元素的情況下製造更有效率、持久的有機夜光材料的分子秘密。這項突破可以為安全、保全和感測技術帶來新一代可客製化發光材料。",
+      "t": "科學家發現「永久化學物質」隱藏的弱點",
+      "x": "科學家捕捉了以前難以捉摸的化學反應，揭示了「永久化學物質」如何在極熱下分解。這項發現可以找到更有效的方法來銷毀 PFAS，同時減少有害副產品、能源消耗和處理成本。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "orig": "Scientists discover a better way to make materials glow in the dark",
-      "origX": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "orig": "Scientists discover a hidden weakness in “forever chemicals”",
+      "origX": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "cat": "bio",
-      "t": "心情差是上網害的？雙胞胎研究發現，原因竟也和家庭與基因有關？【泛科學NEWS EP90】",
-      "x": "青少年憂鬱真的是滑手機害的嗎？最新雙胞胎研究發現，家庭與基因也是背後推手！本集《泛科學NEWS》還將帶你揭開高血壓對退化性關節炎的「雙重打擊」機制、一窺活體斑馬魚全身細胞級的即時成像技術，以及檢視十五萬份貓咪便便中，梨形鞭毛蟲傳染給貓奴的真實風險。",
+      "t": "以為是小感冒卻害寶寶呼吸暫停進加護！無特效藥的RSV有多危險？兒科醫揭4大送醫警訊與預防關鍵",
+      "x": "呼吸道融合病毒初期像感冒，卻可能讓嬰兒演變成呼吸衰竭，且目前無特效藥。兒科醫師解析呼吸費力、食量驟降等四大送醫警訊，並說明單株抗體與孕婦疫苗等預防關鍵。",
       "src": "泛科學",
-      "url": "https://pansci.asia/archives/383065"
+      "url": "https://pansci.asia/archives/382981"
     },
     {
       "date": "2026-12-23",
@@ -58,14 +58,14 @@
       "origX": "HOX genes encode key transcription factors that regionalize the vertebrate body. In mammals, they are organized in four clusters containing 39 genes1. However, our understanding of HOX functions in vertebrate development remains limited due to their significant functional redundancy. So far, only partial loss of HOX function has been achieved in vertebrates, providing limited insights into their developmental roles. We recently developed human pluripotent stem cell-based models recapitulating somite development in vitro which exhibit collinear HOX expression. Here, we created a series of homozygous HOX cluster deletions in a human pluripotent stem cell line, including a complete deletion of all HOX clusters (HOXKO). HOXKO cells undergo premature epithelial–mesenchymal transition (EMT) associated with paraxial mesoderm formation. Although HOXKO cells can generate presomitic mesoderm, they fail to form epithelial somites, despite a functional clock and wavefront system. This phenotype is associated with downregulation of retinoic acid (RA) signaling and can be rescued by re-expression of a single HOX gene or by RA treatment. Our work thus uncovers core functions of HOX genes in the control of RA signaling in somitogenesis. It also suggests a critical role of HOX genes in regulating transitions between mesenchymal and epithelial states during development."
     },
     {
-      "date": "2026-12-23",
-      "cat": "phys",
-      "t": "一項已有 72 年歷史的發明可以解鎖更強大的量子計算機",
-      "x": "在雷射出現之前發明的一項幾乎被遺忘的技術可以幫助克服量子計算的最大挑戰之一。科學家們開發了一種基於鑽石的微波放大器，可以將微弱訊號增強 1000 倍以上，同時增加的噪音卻非常少。該設備克服了現有放大器的一些限制，有可能使量子電腦更加準確、可靠和",
+      "date": "2026-12-25",
+      "cat": "bio",
+      "t": "一種奇怪的傳染性癌症正在魚與魚之間傳播",
+      "x": "科學家發現了一種非常不尋常的癌症，可以在鯰魚之間直接傳播，活腫瘤細胞的行為就像傳染性寄生蟲一樣。這種疾病可能已經存在了幾個世紀，這表明傳染性癌症在自然界中的傳播範圍可能比之前想像的更廣泛。",
       "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-      "orig": "A 72-year-old invention could unlock more powerful quantum computers",
-      "origX": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and scalable."
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "orig": "A bizarre contagious cancer is spreading from fish to fish",
+      "origX": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought."
     },
     {
       "date": "2026-12-19",
