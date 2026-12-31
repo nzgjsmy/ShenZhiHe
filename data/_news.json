@@ -2,6 +2,16 @@
   "_note": "科研時事（站點級，跨科目）。顯示在三科總覽頁。cat 用 bio/chem/phys/math，只影響標籤顏色。越新的排越前。內容必須來自可靠來源並附連結——時事不是常識，寧可少寫也不要編。每天從泛科學、ScienceDaily、Nature 主刊精選 8 篇（單一來源最多 3 篇、單一科目最多 3 篇），本檔由 scripts/fetch_news.py 自動產生，可手動補充。",
   "items": [
     {
+      "date": "2026-12-31",
+      "cat": "phys",
+      "t": "微小的磁旋風揭示了量子設備中隱藏的缺陷",
+      "x": "物理學家發現，微小的磁旋風可以暴露量子設備內部隱藏的缺陷，而無需將其拆開。這項意外發現可能會帶來更好的電腦記憶體和更強大的感測器，而成本只是傳統檢查方法的一小部分。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+      "orig": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+      "origX": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods."
+    },
+    {
       "date": "2026-12-30",
       "cat": "bio",
       "t": "下午喝咖啡恐干擾生理節律？4萬人研究揭曉：中午前喝才有助降低心血管死亡率",
@@ -10,24 +20,24 @@
       "url": "https://pansci.asia/archives/383008"
     },
     {
-      "date": "2026-12-30",
-      "cat": "phys",
-      "t": "宇宙光的奇怪扭曲可能會揭露暗物質",
-      "x": "天文物理學家開發了突破性的模擬，展示了波浪暗物質如何在遙遠宇宙物體的光中留下隱藏的指紋。他們的發現表明，重力透鏡可以幫助揭示宇宙神秘的不可見物質的真實本質。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "orig": "Strange distortions in cosmic light could unmask dark matter",
-      "origX": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter."
-    },
-    {
       "date": "2026-12-23",
       "cat": "bio",
-      "t": "人工智慧可以使用智慧手錶訊號來檢測高血壓",
-      "x": "智慧手錶系統在識別高血壓患者方面與臨床測量一樣有效。",
+      "t": "HOX基因缺失時人類體節發生缺陷",
+      "x": "HOX 基因編碼對脊椎動物身體進行區域化的關鍵轉錄因子。在哺乳動物中，它們被組織成四個簇，包含 39 個基因1。然而，由於 HOX 功能存在顯著的功能冗餘，我們對脊椎動物發育中 HOX 功能的理解仍然有限。到目前為止，脊椎動物中僅實現了 HOX 功能的部分喪失…",
       "src": "Nature（譯）",
-      "url": "https://www.nature.com/articles/d41586-026-03871-w",
-      "orig": "AI can use smartwatch signals to detect high blood pressure",
-      "origX": "The smartwatch system is as good as clinical measurements at identifying people with hypertension."
+      "url": "https://www.nature.com/articles/s41586-026-11564-7",
+      "orig": "Defective human somitogenesis in the absence of HOX genes",
+      "origX": "HOX genes encode key transcription factors that regionalize the vertebrate body. In mammals, they are organized in four clusters containing 39 genes1. However, our understanding of HOX functions in vertebrate development remains limited due to their significant functional redundancy. So far, only partial loss of HOX function has been achieved in vertebrates, providing limited insights into their developmental roles. We recently developed human pluripotent stem cell-based models recapitulating somite development in vitro which exhibit collinear HOX expression. Here, we created a series of homozygous HOX cluster deletions in a human pluripotent stem cell line, including a complete deletion of all HOX clusters (HOXKO). HOXKO cells undergo premature epithelial–mesenchymal transition (EMT) associated with paraxial mesoderm formation. Although HOXKO cells can generate presomitic mesoderm, they fail to form epithelial somites, despite a functional clock and wavefront system. This phenotype is associated with downregulation of retinoic acid (RA) signaling and can be rescued by re-expression of a single HOX gene or by RA treatment. Our work thus uncovers core functions of HOX genes in the control of RA signaling in somitogenesis. It also suggests a critical role of HOX genes in regulating transitions between mesenchymal and epithelial states during development."
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "chem",
+      "t": "科學家發現一種更好的方法讓材料在黑暗中發光",
+      "x": "研究人員發現了在不依賴稀土元素的情況下製造更有效率、持久的有機夜光材料的分子秘密。這項突破可以為安全、保全和感測技術帶來新一代可客製化發光材料。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "orig": "Scientists discover a better way to make materials glow in the dark",
+      "origX": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies."
     },
     {
       "date": "2026-12-27",
@@ -36,16 +46,6 @@
       "x": "泛視神經脊髓炎是高復發率的罕見神經自體免疫疾病，反覆發作恐損害病童視力與行動功能。兒科醫籲健保給付應納入兒童生命歷程，調降復發門檻及早預防失能。",
       "src": "泛科學",
       "url": "https://pansci.asia/archives/383004"
-    },
-    {
-      "date": "2026-12-30",
-      "cat": "chem",
-      "t": "「不可能」的 LED 突破可能會改變一切",
-      "x": "科學家們透過使用微小的分子天線使電絕緣奈米顆粒發出異常純淨的光，克服了電子學中的一個基本障礙。這項突破可以為癌症檢測、深層組織成像和高速資料傳輸帶來強大的新技術。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-      "orig": "The “impossible” LED breakthrough that could change everything",
-      "origX": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission."
     },
     {
       "date": "2026-12-23",
@@ -58,22 +58,22 @@
       "origX": "Low-work-function zinc oxide or titanium oxide is widely used as electron transport layer in thin-film optoelectronic devices.1-3 However, surface oxygen adsorption elevates the work function and deteriorates electron transport properties.4-6 Reliance on ultraviolet (UV) or deep blue light activation to lower the work function restricts the practical applications of organic photovoltaics (OPVs). Here we report a molecule of cyano-substituted ethyl ferulate (denoted as cEF) is able to stabilize the work function of these metal oxides at low values (3.6 – 3.8 eV). Under alkaline environment, cEF produces phenoxides that assemble on the surface of metal oxides, which suppresses surface oxygen adsorption. In addition to stabilizing low work function, the cEF treatment enhanced electrical conductance of zinc oxide by over three orders of magnitude. The cEF treatment eliminates the need of UV or deep blue light activation for OPV devices. Under 1-sun illumination, flexible OPV cells and modules showed efficiencies of 19.25% (area: 0.039 cm2) and 16.03% (certified, area: 32.8 cm2). Under UV-free indoor illumination, flexible OPV devices showed efficiencies of 23.43% for cells and 20.77% for modules. This method will also be promising for other optoelectronic devices with n-type metal oxides electron transport layers."
     },
     {
+      "date": "2026-12-30",
+      "cat": "phys",
+      "t": "宇宙光的奇怪扭曲可能會揭露暗物質",
+      "x": "天文物理學家開發了突破性的模擬，展示了波浪暗物質如何在遙遠宇宙物體的光中留下隱藏的指紋。他們的發現表明，重力透鏡可以幫助揭示宇宙神秘的不可見物質的真實本質。",
+      "src": "ScienceDaily（譯）",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "orig": "Strange distortions in cosmic light could unmask dark matter",
+      "origX": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter."
+    },
+    {
       "date": "2026-12-24",
       "cat": "phys",
       "t": "臺灣地震那麼多，橋還安全嗎？ft.中華顧問工程司",
       "x": "2024年0403花蓮強震後，太魯閣山區的橋梁沒垮，但螺栓斷裂、伸縮縫錯位，這樣的橋還能安全通行嗎？本文帶你從吉他弦波物理、混凝土預力與中性軸實驗，一路揭開工程師如何替全台兩萬六千多座橋梁把脈聽診，抓出肉眼看不見的內傷！",
       "src": "泛科學",
       "url": "https://pansci.asia/archives/383100"
-    },
-    {
-      "date": "2026-12-29",
-      "cat": "phys",
-      "t": "科學家發現一種僅存在於一個維度的奇怪形式的磁性",
-      "x": "科學家在超氧化鈉中發現了一種奇怪的量子磁性形式，它僅在一個維度上有效地起作用。當冷卻到極低的溫度時，隨著相鄰電子自旋配對，材料似乎進入不尋常的非磁性狀態。",
-      "src": "ScienceDaily（譯）",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-      "orig": "Scientists discover a strange form of magnetism that exists in just one dimension",
-      "origX": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up."
     }
   ]
 }
